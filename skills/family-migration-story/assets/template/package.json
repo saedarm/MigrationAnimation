@@ -30,7 +30,8 @@
     "vo": "node scripts/gen-vo.mjs",
     "render": "remotion render FamilyStory out/master.mp4 --codec=h264 --crf=18 --log=error",
     "still": "remotion still FamilyStory",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "asr": "node scripts/py.mjs scripts/asr_check.py ."
   },
   "allowScripts": {
     "esbuild": false

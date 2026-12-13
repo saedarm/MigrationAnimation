@@ -1,10 +1,10 @@
-#!/bin/zsh
+#!/usr/bin/env bash
 # Encode the delivery copies from the Remotion master with broadcast loudness (-16 LUFS, -1.5 dBTP):
 #   <name>.mp4      1080p, for desktop / YouTube
-#   <name>-720p.mp4 small enough for messaging apps (aim under ~30 MB for a 10-minute film)
+#   <name>-720p.mp4 small enough for texting and email (aim under ~30 MB for a 10-minute film)
 # loudnorm resamples internally (to 192 kHz); -ar 48000 brings the audio back to a rate every player
-# and upload site (X, WhatsApp, YouTube) accepts.
-# usage: zsh deliver.sh out/master.mp4 out/<name>
+# and upload site accepts.
+# usage: bash deliver.sh out/master.mp4 out/<name>
 set -euo pipefail
 src=$1; base=$2
 ffmpeg -y -v error -nostats -i "$src" -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p -movflags +faststart \

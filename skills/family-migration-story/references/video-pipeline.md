@@ -7,11 +7,12 @@ Contents: 1. Set up · 2. Fill the data · 3. Map and checks · 4. Voice · 5. P
 ## 1. Set up
 
 ```bash
-zsh $SKILL/scripts/new_project.sh <workdir>/video     # copies assets/template, runs npm ci (Remotion 4)
-zsh $SKILL/scripts/setup_tts.sh                       # once per machine: ~/.cache/family-migration-story/venv
+bash $SKILL/scripts/new_project.sh <workdir>/video    # copies assets/template, runs npm ci (Remotion 4)
+bash $SKILL/scripts/setup_tts.sh                      # once per machine: ~/.cache/family-migration-story/venv
+bash $SKILL/scripts/setup_tts.sh --turkish            # adds yazgi-tts for Turkish narration
 ```
 
-Requirements: Node 20+, ffmpeg/ffprobe, uv (for the Python venv). The yazgi model (~1.2 GB) downloads on the first synthesis; faster-whisper "small" (~0.5 GB) on the first ASR check. Check free disk space first (`df -h ~`); keep at least 5 GB free.
+Requirements: Node 20+, ffmpeg/ffprobe, uv (for the Python venv). On Windows run the scripts in Git Bash (installed with Git for Windows; Claude Code uses it). The Piper voice (~120 MB) downloads on the first synthesis, faster-whisper "small" (~0.5 GB) on the first ASR check, the yazgi model (~1.2 GB, Turkish only) on its first synthesis, and Remotion's headless browser on the first render. Keep at least 3 GB free (5 GB with Turkish).
 
 ## 2. Fill the data
 
@@ -39,21 +40,27 @@ npm run check    # story <-> data consistency (missing places/routes/images, lon
 
 ## 4. Voice
 
-Turkish, best quality (default):
+Default (any language but Turkish): Piper, local and free, on Windows, macOS and Linux.
+```bash
+npm run vo                                    # en_US-ryan-high (male, calm; the default)
+npm run vo -- --voice en_US-lessac-high       # female; also en_GB-alan-medium, en_US-amy-medium, ...
+npm run vo -- --voice de_DE-thorsten-high     # ~40 languages: https://huggingface.co/rhasspy/piper-voices
+```
+Turkish, best quality (needs `setup_tts.sh --turkish`; it is the default when meta.json says `"lang": "tr"`):
 ```bash
 npm run vo -- --engine yazgi --voice male-01
 ```
-Other languages (macOS built-in voices, e.g. `say -v '?'` lists them; English "Samantha", German "Anna", Greek "Melina"):
+macOS built-in voices (`say -v '?'` lists them):
 ```bash
 npm run vo -- --engine say --voice Samantha
 ```
-Then check every line by ear-proxy (local Whisper):
+Then check every line by ear-proxy (local Whisper; language from meta.json):
 ```bash
-~/.cache/family-migration-story/venv/bin/python -I $SKILL/scripts/asr_check.py . --lang tr
+npm run asr
 ```
-For each flagged line, add a seed to `scripts/seeds.json` (`{"scene-2": 11}`) and run `npm run vo -- --engine yazgi --only scene-2`. After editing narration text: `npm run vo -- --engine yazgi --only <changed lines>`; after editing anything else only: `npm run vo -- --timeline-only`.
+For each flagged line: with Piper, reword or respell the line in story.json (or slow it with `scripts/speed.json`, `{"flood-2": 0.95}`); with yazgi, add a seed to `scripts/seeds.json` (`{"flood-2": 11}`). Then `npm run vo -- --only flood-2`. After editing narration text: `npm run vo -- --only <changed lines>`; after editing anything else only: `npm run vo -- --timeline-only`. `--all` re-synthesizes everything (after changing the voice).
 
-yazgi voices: male-01 … male-04, female-01 … female-04. male-01 held up best over long narration in testing; offer the user a short sample of two voices if they care.
+Offer the user a short sample of two voices if they care; ryan held up well over long English narration, yazgi male-01 over Turkish.
 
 ## 5. Preview and render
 
@@ -63,15 +70,15 @@ npx remotion still FamilyStory out/check/s-<n>.jpg --frame=<frame> --scale=0.5
 ```
 Take frames from `src/data/timeline.json` (scene `from` + ~120): a scene with a photo card, one with many facts, the closing origins scene, the credits. Read the JPGs and fix overlaps, then:
 ```bash
-npm run render        # out/master.mp4, h264 CRF 18. On an M-series Mac 2:15 of video took 1-5 min depending on machine load; budget ~0.5x-2x the video length.
+npm run render        # out/master.mp4, h264 CRF 18. On an M-series Mac 2:15 of video took 1-5 min; on a 2-core cloud machine 3:45 took about RENDER_TIME. Budget ~0.5x-5x the video length.
 ```
 Run long renders in the background. Remotion Studio (`npm run dev`) is useful when the user wants to scrub through it live.
 
 ## 6. Deliver and QA
 
 ```bash
-zsh $SKILL/scripts/deliver.sh out/master.mp4 out/<name>     # <name>.mp4 (1080p) + <name>-720p.mp4, loudness -16 LUFS
-zsh $SKILL/scripts/qa_video.sh out/<name>.mp4 20 95 240     # loudness, long silences, subtitle-band jitter
+bash $SKILL/scripts/deliver.sh out/master.mp4 out/<name>     # <name>.mp4 (1080p) + <name>-720p.mp4, loudness -16 LUFS
+bash $SKILL/scripts/qa_video.sh out/<name>.mp4 20 95 240     # loudness, long silences, subtitle-band jitter
 ```
 Expect: integrated loudness about -16 LUFS; silences over 3.5 s only at chapter cards and the end; jitter PSNR `inf` (or > 45 dB) on still text.
 
@@ -87,4 +94,6 @@ Expect: integrated loudness about -16 LUFS; silences over 3.5 s only at chapter 
 | subtitle wraps to 3 lines | split the line in `story.json` (≤ 200 chars) |
 | narration too quiet | the delivery encode normalises to -16 LUFS; the master is not normalised |
 | a line mispronounces a name | respell it phonetically in `say` (keep the real spelling in facts) and resynthesize that line |
+| `no speech venv` error | run `bash $SKILL/scripts/setup_tts.sh` once; on Windows the venv python is `venv/Scripts/python.exe`, which `scripts/py.mjs` finds by itself |
+| Windows: `bash` not found | install Git for Windows and run the scripts from Git Bash (Claude Code on Windows already uses it) |
 | `npm run check` says timeline stale | text changed after synthesis: `npm run vo -- --engine … --only <ids>` |

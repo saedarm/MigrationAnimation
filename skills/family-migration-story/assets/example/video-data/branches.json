@@ -1,14 +1,14 @@
 {
- "selanik": {
-  "label": "Baba tarafı · Selanik",
+ "mayo": {
+  "label": "Father's side · Mayo",
   "color": "#7fb1e6"
  },
- "of": {
-  "label": "Anne tarafı · Of",
+ "hazard": {
+  "label": "Mother's side · Kentucky",
   "color": "#78cf95"
  },
- "ist": {
-  "label": "İstanbul",
+ "dayton": {
+  "label": "Dayton",
   "color": "#e9a25a"
  }
 }

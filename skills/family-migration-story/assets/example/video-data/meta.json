@@ -1,12 +1,12 @@
 {
- "lang": "tr",
- "title": "Selanik'ten Of'a (örnek)",
+ "lang": "en",
+ "title": "From Mayo and Hazard to Dayton (example)",
  "ui": {
-  "route": "temsili güzergâh",
-  "sources": "Kaynaklar",
-  "publicDomain": "kamu malı",
-  "noRestrictions": "kısıtlama yok",
+  "route": "representative route",
+  "sources": "Sources",
+  "publicDomain": "public domain",
+  "noRestrictions": "no known restrictions",
   "commons": "Wikimedia Commons"
  },
- "sourcesText": "Bu örnekteki aile kurgusaldır; yerlerle ilgili tarih bilgileri gerçektir ve raporda kaynaklarıyla verilmiştir.\nSeslendirme: yerel olarak üretildi. Harita: Natural Earth (bugünkü sınırlar). Noktalı yollar temsilidir."
+ "sourcesText": "The family in this example is fictional; the history of the places is real and cited in the research report.\nNarration: Piper TTS, generated locally. Map: Natural Earth (present-day borders). Dotted routes are representative."
 }

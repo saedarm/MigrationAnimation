@@ -2,7 +2,7 @@
 # other languages and scripts (old names matter: Karaferye = Βέροια, Veria), the administrative
 # chain, population and the Wikipedia articles to read next.
 #
-# usage: python3 -I places.py "Karaferye" [--lang tr] [--n 5] [--near 22.2,40.52]
+# usage: python3 -I places.py "Castlebar" [--lang en] [--n 5] [--near -9.3,53.86]   (--near picks the right namesake)
 #        python3 -I places.py --qid Q1018427
 #
 # Send only the place name. Never put a person's name in a query.
@@ -10,7 +10,7 @@ import json, sys, time, urllib.parse, urllib.request
 
 UA = {"User-Agent": "family-history-research/1.0 (personal, non-commercial)"}
 API = "https://www.wikidata.org/w/api.php?"
-LANGS = ["tr", "en", "el", "bg", "sr", "bs", "hr", "mk", "sq", "ro", "hu", "ru", "uk", "hy", "ka", "az", "ar", "fa", "de", "fr", "it", "pl", "he", "yi"]
+LANGS = ["tr", "en", "el", "bg", "sr", "bs", "hr", "mk", "sq", "ro", "hu", "ru", "uk", "hy", "ka", "az", "ar", "fa", "de", "fr", "it", "pl", "he", "yi", "ga", "es", "pt", "nl", "sv", "nb", "da", "fi", "cs", "sk", "lt", "lv", "sl"]
 
 
 def get(params):
@@ -75,7 +75,7 @@ def describe(qids, lang):
             "country": [names.get(v["id"], v["id"]) for v, _ in claim_vals(e, "P17") if isinstance(v, dict)][:3],
             "located_in": in_admin[:6],
             "names": {l: v["value"] for l, v in e.get("labels", {}).items()},
-            "aliases": {l: [a["value"] for a in v] for l, v in e.get("aliases", {}).items() if l in ("tr", "en", "el", "bg", "sr", "ota", "de")},
+            "aliases": {l: [a["value"] for a in v] for l, v in e.get("aliases", {}).items() if l in ("en", "tr", "el", "bg", "sr", "ota", "de", "ga", "it", "pl")},
             "official_names": official,
             "population": pops[-3:],
             "wikipedia": {k[:-4]: f"https://{k[:-4]}.wikipedia.org/wiki/" + urllib.parse.quote(v["title"].replace(" ", "_"))
@@ -88,7 +88,7 @@ def describe(qids, lang):
 def main():
     a = sys.argv[1:]
     opt = lambda k, d=None: a[a.index(k) + 1] if k in a else d
-    lang, n = opt("--lang", "tr"), int(opt("--n", "5"))
+    lang, n = opt("--lang", "en"), int(opt("--n", "5"))
     if "--qid" in a:
         print(json.dumps(describe([opt("--qid")], lang), ensure_ascii=False, indent=1))
         return

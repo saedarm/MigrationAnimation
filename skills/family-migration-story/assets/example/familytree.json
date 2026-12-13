@@ -1,188 +1,271 @@
 {
- "subject": "p0",
+ "subject": "pI1",
  "source": {
-  "type": "example (fictional family)",
-  "file": null,
-  "imported": "2026-11-26"
+  "type": "GEDCOM (Ancestry-style export of a fictional family)",
+  "file": "family.ged",
+  "imported": "2026-12-13"
  },
  "people": [
   {
-   "id": "p0",
-   "given": "Deniz",
-   "surname": "Örnek",
-   "sex": "F",
-   "relation": "Kendisi",
-   "birth": {
-    "date": "1992-04-11",
-    "place": "Kadıköy"
-   },
-   "death": null,
-   "living": true,
-   "father": "pF",
-   "mother": "pM"
-  },
-  {
-   "id": "pF",
-   "given": "Murat",
-   "surname": "Örnek",
+   "id": "pI1",
+   "given": "Jordan",
+   "surname": "Sample",
    "sex": "M",
-   "relation": "Babası",
    "birth": {
-    "date": "1960-09-02",
-    "place": "İzmir"
+    "date": "1995-06-14",
+    "place": "Kettering, Montgomery, Ohio, USA"
    },
    "death": null,
    "living": true,
-   "father": "pFF",
-   "mother": "pFM"
+   "father": "pI2",
+   "mother": "pI3",
+   "residences": [],
+   "notes": null
   },
   {
-   "id": "pM",
-   "given": "Ayşe",
-   "surname": "Örnek",
-   "sex": "F",
-   "relation": "Annesi",
-   "birth": {
-    "date": "1964-03-18",
-    "place": "Of"
-   },
-   "death": null,
-   "living": true,
-   "father": "pMF",
-   "mother": "pMM"
-  },
-  {
-   "id": "pFF",
-   "given": "Hasan",
-   "surname": "Örnek",
+   "id": "pI2",
+   "given": "Michael James",
+   "surname": "Sample",
    "sex": "M",
-   "relation": "Babasının Babası",
+   "birth": {
+    "date": "1950-02-02",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "death": null,
+   "living": true,
+   "father": "pI4",
+   "mother": "pI5",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI3",
+   "given": "Linda",
+   "surname": "Hollins",
+   "sex": "F",
+   "birth": {
+    "date": "1956-09-11",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "death": null,
+   "living": true,
+   "father": "pI8",
+   "mother": "pI9",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI4",
+   "given": "James Patrick",
+   "surname": "Sample",
+   "sex": "M",
+   "birth": {
+    "date": "1920-08-09",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "death": {
+    "date": "1994",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "living": false,
+   "father": "pI6",
+   "mother": "pI7",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI5",
+   "given": "Margaret",
+   "surname": "Brennan",
+   "sex": "F",
+   "birth": {
+    "date": "~1923",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "death": {
+    "date": "2008",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI6",
+   "given": "Patrick",
+   "surname": "Sample",
+   "sex": "M",
+   "birth": {
+    "date": "1888-03-03",
+    "place": "Castlebar, Mayo, Ireland"
+   },
+   "death": {
+    "date": "1961",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [
+    {
+     "type": "emig",
+     "label": "Departure",
+     "date": "1907",
+     "place": "Queenstown, Cork, Ireland"
+    },
+    {
+     "type": "immi",
+     "label": "Arrival",
+     "date": "1907",
+     "place": "New York, New York, USA"
+    },
+    {
+     "type": "resi",
+     "date": "1910",
+     "place": "Dayton Ward 3, Montgomery, Ohio, USA"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "pI7",
+   "given": "Bridget",
+   "surname": "Walsh",
+   "sex": "F",
+   "birth": {
+    "date": "~1890",
+    "place": "Castlebar, Mayo, Ireland"
+   },
+   "death": {
+    "date": "1968",
+    "place": "Dayton, Montgomery, Ohio, USA"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [
+    {
+     "type": "immi",
+     "label": "Arrival",
+     "date": "1910",
+     "place": "New York, New York, USA"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "pI8",
+   "given": "Earl",
+   "surname": "Hollins",
+   "sex": "M",
    "birth": {
     "date": "1925",
-    "place": "İzmir"
+    "place": "Hazard, Perry, Kentucky, USA"
    },
    "death": {
-    "date": "1998-01-07"
-   },
-   "living": false,
-   "father": "pFFF",
-   "mother": "pFFM"
-  },
-  {
-   "id": "pFM",
-   "given": "Fatma",
-   "surname": "Örnek",
-   "sex": "F",
-   "relation": "Babasının Annesi",
-   "birth": {
-    "date": "1930",
-    "place": "İzmir"
-   },
-   "death": {
-    "date": "2010-05-30"
-   },
-   "living": false,
-   "father": null,
-   "mother": null
-  },
-  {
-   "id": "pFFF",
-   "given": "Ali",
-   "surname": "Örnek",
-   "sex": "M",
-   "relation": "Babasının Babasının Babası",
-   "birth": {
-    "date": "1895",
-    "place": "Selanik"
-   },
-   "death": {
-    "date": "1961-11-12"
+    "date": "2003",
+    "place": "Dayton, Montgomery, Ohio, USA"
    },
    "living": false,
    "father": null,
    "mother": null,
-   "registry": {
-    "province": "İzmir",
-    "district": "Karşıyaka",
-    "locality": "Bahariye Mahallesi"
-   }
+   "residences": [
+    {
+     "type": "resi",
+     "date": "1950",
+     "place": "Hazard, Perry, Kentucky, USA"
+    },
+    {
+     "type": "resi",
+     "date": "1960",
+     "place": "Dayton, Montgomery, Ohio, USA"
+    }
+   ],
+   "notes": null
   },
   {
-   "id": "pFFM",
-   "given": "Emine",
-   "surname": "Örnek",
+   "id": "pI9",
+   "given": "Ruby",
+   "surname": "Combs",
    "sex": "F",
-   "relation": "Babasının Babasının Annesi",
    "birth": {
-    "date": "1900",
-    "place": "Selanik"
+    "date": "1928",
+    "place": "Hazard, Perry, Kentucky, USA"
    },
    "death": {
-    "date": "1975-02-03"
+    "date": "2015",
+    "place": "Kettering, Montgomery, Ohio, USA"
    },
    "living": false,
    "father": null,
    "mother": null,
-   "registry": {
-    "province": "İzmir",
-    "district": "Karşıyaka",
-    "locality": "Bahariye Mahallesi"
-   }
-  },
-  {
-   "id": "pMF",
-   "given": "Mehmet",
-   "surname": "Yılmaz",
-   "sex": "M",
-   "relation": "Annesinin Babası",
-   "birth": {
-    "date": "1935",
-    "place": "Of"
-   },
-   "death": {
-    "date": "2004-08-21"
-   },
-   "living": false,
-   "father": null,
-   "mother": null
-  },
-  {
-   "id": "pMM",
-   "given": "Zehra",
-   "surname": "Yılmaz",
-   "sex": "F",
-   "relation": "Annesinin Annesi",
-   "birth": {
-    "date": "1938",
-    "place": "Of"
-   },
-   "death": {
-    "date": "2015-12-09"
-   },
-   "living": false,
-   "father": null,
-   "mother": null
+   "residences": [],
+   "notes": null
   }
  ],
  "events": [
   {
    "type": "marriage",
    "people": [
-    "pF",
-    "pM"
+    "pI2",
+    "pI3"
    ],
-   "date": "1988",
-   "place": "İstanbul"
+   "date": "1978",
+   "place": "Dayton, Montgomery, Ohio, USA"
+  },
+  {
+   "type": "marriage",
+   "people": [
+    "pI4",
+    "pI5"
+   ],
+   "date": "1947",
+   "place": "Dayton, Montgomery, Ohio, USA"
+  },
+  {
+   "type": "marriage",
+   "people": [
+    "pI8",
+    "pI9"
+   ],
+   "date": "1947",
+   "place": "Hazard, Perry, Kentucky, USA"
+  },
+  {
+   "type": "marriage",
+   "people": [
+    "pI6",
+    "pI7"
+   ],
+   "date": "1911",
+   "place": "Dayton, Montgomery, Ohio, USA"
   }
  ],
  "oral_history": [
   {
    "about": [
-    "pFFF",
-    "pFFM"
+    "pI6"
    ],
-   "text": "1924'te tek bir sandıkla bir vapura binip İzmir'e gelmişler.",
-   "from": "example"
+   "text": "Patrick left from Queenstown in 1907 with one cousin's address in Dayton in his pocket.",
+   "from": "the user's aunt"
+  },
+  {
+   "about": [
+    "pI6",
+    "pI7"
+   ],
+   "text": "During the 1913 flood they waited on the upstairs floor until boats came down the street.",
+   "from": "the user's aunt"
+  },
+  {
+   "about": [
+    "pI8",
+    "pI9"
+   ],
+   "text": "Earl drove the family north in 1953 after the mine where he worked laid men off.",
+   "from": "the user's mother"
   }
  ],
  "review": []

@@ -1,253 +1,112 @@
 {
- "title": "Selanik'ten Of'a: bir ailenin yüz yılı (örnek)",
- "lang": "tr",
- "summary": "Kurgusal bir aile üzerinde becerinin çıktısını gösteren örnek. Kişiler uydurmadır; yerlerle ilgili tarih bilgileri gerçektir ve kaynaklıdır.",
+ "title": "From Mayo and the Kentucky Coalfields to Dayton: the Sample family (example)",
+ "lang": "en",
+ "summary": "The father's line left County Mayo, a county emptied by a century of emigration, sailed from Queenstown in Ellis Island's busiest year, and settled in Dayton two years before the city's worst disaster, the flood of March 1913. The mother's line came out of Hazard, Kentucky, when coal-mining jobs fell away after 1948, joining tens of thousands of eastern Kentuckians who drove north to Ohio's factory towns. The two lines met in Dayton.",
  "places": {
-  "selanik": {
-   "name": "Selanik",
-   "qid": "Q17151",
-   "names": {
-    "el": "Θεσσαλονίκη",
-    "en": "Thessaloniki",
-    "bg": "Солун"
-   },
-   "raw": [
-    "Selanik"
-   ],
-   "c": [
-    22.9356,
-    40.6403
-   ],
-   "then": "Selanik vilayetinin merkezi, Osmanlı İmparatorluğu (1912'ye kadar)",
-   "now": "Thessaloniki, Yunanistan",
-   "people": [
-    "pFFF",
-    "pFFM"
-   ],
-   "summary": "Yüzyıl başında Osmanlı'nın en hareketli limanlarından biri; Yahudi, Müslüman, Rum ve Bulgar toplulukların birlikte yaşadığı bir kent."
+  "castlebar": {
+   "name": "Castlebar", "qid": "Q749196",
+   "names": {"ga": "Caisleán an Bharraigh", "en": "Castlebar"},
+   "raw": ["Castlebar, Mayo, Ireland"],
+   "c": [-9.2988, 53.8558],
+   "then": "County town of Mayo, Ireland, then part of the United Kingdom",
+   "now": "Castlebar, County Mayo, Republic of Ireland",
+   "people": ["pI6", "pI7"],
+   "summary": "The market and county town of Mayo, in a county that lost almost a third of its people in the Famine decade and kept losing them to emigration for a century."
   },
-  "izmir": {
-   "name": "İzmir",
-   "qid": "Q35997",
-   "names": {
-    "en": "Izmir",
-    "el": "Σμύρνη"
-   },
-   "raw": [
-    "İzmir"
-   ],
-   "c": [
-    27.1384,
-    38.4127
-   ],
-   "then": "Mübadil ailelerin yerleştirildiği şehirlerden biri (1924)",
-   "now": "İzmir, Türkiye",
-   "people": [
-    "pFF",
-    "pFM",
-    "pF"
-   ]
+  "queenstown": {
+   "name": "Queenstown (Cobh)", "qid": "Q733093",
+   "names": {"ga": "An Cóbh", "en": "Cobh"},
+   "raw": ["Queenstown, Cork, Ireland"],
+   "c": [-8.2943, 51.8503],
+   "then": "Queenstown, the port of Cork and Ireland's main emigrant port",
+   "now": "Cobh, County Cork, Republic of Ireland",
+   "people": ["pI6"]
   },
-  "of": {
-   "name": "Of",
-   "qid": "Q988069",
-   "names": {
-    "en": "Of"
-   },
-   "raw": [
-    "Of"
-   ],
-   "c": [
-    40.2644,
-    40.945
-   ],
-   "then": "Trabzon vilayetine bağlı kaza",
-   "now": "Trabzon'un ilçesi, Türkiye",
-   "people": [
-    "pMF",
-    "pMM",
-    "pM"
-   ]
+  "newyork": {
+   "name": "New York (Ellis Island)", "qid": "Q60",
+   "names": {"en": "New York"},
+   "raw": ["New York, New York, USA"],
+   "c": [-74.0396, 40.6995],
+   "then": "Port of entry; immigrants were inspected at Ellis Island (1892-1954)",
+   "now": "New York City, New York, USA",
+   "people": ["pI6", "pI7"]
   },
-  "kadikoy": {
-   "name": "Kadıköy",
-   "qid": "Q932886",
-   "names": {
-    "en": "Kadıköy"
-   },
-   "raw": [
-    "Kadıköy"
-   ],
-   "c": [
-    29.0367,
-    40.9869
-   ],
-   "then": "İstanbul",
-   "now": "İstanbul'un ilçesi",
-   "people": [
-    "p0"
-   ]
+  "dayton": {
+   "name": "Dayton", "qid": "Q34739",
+   "names": {"en": "Dayton"},
+   "raw": ["Dayton, Montgomery, Ohio, USA", "Dayton Ward 3, Montgomery, Ohio, USA"],
+   "c": [-84.1916, 39.7589],
+   "then": "Industrial city on the Great Miami River, Montgomery County, Ohio",
+   "now": "Dayton, Ohio, USA",
+   "people": ["pI6", "pI7", "pI4", "pI5", "pI8", "pI9", "pI2", "pI3"],
+   "summary": "Built on the flood plain where four rivers meet; flooded in March 1913, then protected from 1922 by the Miami Conservancy District's dry dams. After the Second World War it drew migrants from eastern Kentucky to its factories."
+  },
+  "hazard": {
+   "name": "Hazard", "qid": "Q1144366",
+   "names": {"en": "Hazard"},
+   "raw": ["Hazard, Perry, Kentucky, USA"],
+   "c": [-83.1932, 37.2493],
+   "then": "Coal town and seat of Perry County, Kentucky",
+   "now": "Hazard, Kentucky, USA",
+   "people": ["pI8", "pI9"],
+   "summary": "A mountain coal town whose county lost a quarter of its people between 1950 and 1960 as mechanised mines needed fewer men."
+  },
+  "kettering": {
+   "name": "Kettering", "qid": "Q866307",
+   "names": {"en": "Kettering"},
+   "raw": ["Kettering, Montgomery, Ohio, USA"],
+   "c": [-84.1688, 39.6895],
+   "then": "Suburb south of Dayton",
+   "now": "Kettering, Ohio, USA",
+   "people": ["pI1"]
   }
  },
  "claims": [
-  {
-   "id": "c1",
-   "place": "selanik",
-   "when": "1900",
-   "topic": "population",
-   "text": "Yüzyıl başında Selanik'in en kalabalık topluluğu Yahudilerdi; şehirde Müslümanlar, Rumlar ve Bulgarlar da yaşıyordu.",
-   "confidence": "documented",
-   "sources": [
-    "s1"
-   ],
-   "people": [
-    "pFFF"
-   ]
-  },
-  {
-   "id": "c2",
-   "place": "selanik",
-   "when": "1912-11-08",
-   "topic": "war",
-   "text": "Birinci Balkan Savaşı'nda Yunan ordusu 8 Kasım 1912'de Selanik'e girdi; şehir Osmanlı yönetiminden çıktı.",
-   "confidence": "documented",
-   "sources": [
-    "s1"
-   ]
-  },
-  {
-   "id": "c3",
-   "place": "selanik",
-   "when": "1917-08-18",
-   "topic": "disaster",
-   "text": "18 Ağustos 1917'de çıkan büyük yangın şehrin tarihî merkezinin büyük bölümünü yaktı.",
-   "confidence": "documented",
-   "sources": [
-    "s1",
-    "s5"
-   ]
-  },
-  {
-   "id": "c4",
-   "place": "selanik",
-   "when": "1923-01-30",
-   "topic": "migration",
-   "text": "Lozan'da imzalanan sözleşmeyle Yunanistan'daki Müslümanlar ile Türkiye'deki Rumlar zorunlu mübadeleye tabi tutuldu; mübadele bir plana göre yürütüldü.",
-   "confidence": "documented",
-   "sources": [
-    "s2",
-    "s3"
-   ]
-  },
-  {
-   "id": "c5",
-   "place": "izmir",
-   "when": "1924",
-   "topic": "migration",
-   "text": "Ailede anlatılana göre Ali ile Emine 1924'te tek bir sandıkla vapura binip İzmir'e geldi.",
-   "confidence": "tradition",
-   "sources": [
-    "s6"
-   ],
-   "people": [
-    "pFFF",
-    "pFFM"
-   ]
-  },
-  {
-   "id": "c6",
-   "place": "izmir",
-   "when": "1934-06-21",
-   "topic": "law",
-   "text": "21 Haziran 1934 tarihli Soyadı Kanunu ile herkes bir soyadı almak zorunda oldu.",
-   "confidence": "documented",
-   "sources": [
-    "s4"
-   ]
-  }
+  {"id": "c1", "place": "castlebar", "when": "1841/1851", "topic": "population", "text": "County Mayo's population fell from 388,887 in 1841 to 274,830 in 1851, and kept falling for decades.", "confidence": "documented", "sources": ["s1"]},
+  {"id": "c2", "place": "castlebar", "when": "1891", "topic": "migration", "text": "By 1891 Mayo had 219,034 people, 57 per cent of its 1841 total; emigration, not only the Famine, drove the decline.", "confidence": "documented", "sources": ["s2"], "people": ["pI6", "pI7"]},
+  {"id": "c3", "place": "queenstown", "when": "1848/1950", "topic": "migration", "text": "About 2.5 million of the 6 million people who emigrated from Ireland to North America between 1848 and 1950 left from Queenstown (Cobh), the town's name from 1849 to 1920.", "confidence": "documented", "sources": ["s3"], "people": ["pI6"]},
+  {"id": "c4", "place": "queenstown", "when": "1907", "topic": "migration", "text": "The family says Patrick sailed from Queenstown in 1907 with a cousin's address in Dayton.", "confidence": "tradition", "sources": ["s0"], "people": ["pI6"]},
+  {"id": "c5", "place": "newyork", "when": "1907", "topic": "migration", "text": "1907 was Ellis Island's busiest year: 1,004,756 immigrants, about 5,000 a day, and 11,747 on the record day of 17 April.", "confidence": "documented", "sources": ["s4"], "people": ["pI6"]},
+  {"id": "c6", "place": "dayton", "when": "1913-03-25", "topic": "disaster", "text": "On 25 March 1913 the Great Miami River broke Dayton's levees; downtown was flooded up to 20 feet deep.", "confidence": "documented", "sources": ["s5", "s6"], "people": ["pI6", "pI7"]},
+  {"id": "c7", "place": "dayton", "when": "1913", "topic": "disaster", "text": "The flood killed about 360 people in the region, destroyed some 20,000 homes and displaced 65,000 residents.", "confidence": "documented", "sources": ["s7"]},
+  {"id": "c8", "place": "dayton", "when": "1913", "topic": "family", "text": "The family says Patrick and Bridget waited upstairs until rescue boats came down their street.", "confidence": "tradition", "sources": ["s0"], "people": ["pI6", "pI7"]},
+  {"id": "c9", "place": "dayton", "when": "1915-06-28", "topic": "institutions", "text": "The Miami Conservancy District was created in June 1915; between 1918 and 1922 it built five dry dams and 43 miles of levees.", "confidence": "documented", "sources": ["s8"]},
+  {"id": "c10", "place": "hazard", "when": "1948", "topic": "economy", "text": "Perry County's coal production began a long decline in 1948, and mechanisation cut the number of miners needed.", "confidence": "documented", "sources": ["s9"], "people": ["pI8"]},
+  {"id": "c11", "place": "hazard", "when": "1950/1960", "topic": "migration", "text": "Between the 1950 and 1960 censuses more than 20,000 people left Perry County, a quarter of its population; Hazard itself fell from 6,985 to 5,958.", "confidence": "documented", "sources": ["s9", "s10"], "people": ["pI8", "pI9"]},
+  {"id": "c12", "place": "dayton", "when": "1950s", "topic": "migration", "text": "Eastern Kentuckians followed US 23 and US 27 north to Cincinnati, Dayton and Hamilton, Ohio.", "confidence": "documented", "sources": ["s11"], "people": ["pI8", "pI9"]},
+  {"id": "c13", "place": "hazard", "when": "1953", "topic": "family", "text": "The family says Earl drove the family north in 1953 after his mine laid men off; the 1950 residence is Hazard and the 1960 residence is Dayton.", "confidence": "probable", "sources": ["s0", "s9"], "people": ["pI8", "pI9"]}
  ],
  "world": [
-  {
-   "date": "1912-11-08",
-   "scope": "region",
-   "text": "Yunan ordusu Selanik'e girdi",
-   "sources": [
-    "s1"
-   ]
-  },
-  {
-   "date": "1917-08-18",
-   "scope": "region",
-   "text": "Selanik'te büyük yangın",
-   "sources": [
-    "s5"
-   ]
-  },
-  {
-   "date": "1923-01-30",
-   "scope": "country",
-   "text": "Lozan'da nüfus mübadelesi sözleşmesi",
-   "sources": [
-    "s2"
-   ]
-  },
-  {
-   "date": "1934-06-21",
-   "scope": "country",
-   "text": "Soyadı Kanunu",
-   "sources": [
-    "s4"
-   ]
-  }
+  {"date": "1907-04-17", "scope": "country", "text": "Ellis Island's busiest day: 11,747 immigrants.", "sources": ["s4"]},
+  {"date": "1912-04-11", "scope": "region", "text": "Titanic calls at Queenstown, her last port before the Atlantic.", "sources": ["s3"]},
+  {"date": "1913-03-25", "scope": "region", "text": "Dayton's levees fail; the Great Dayton Flood.", "sources": ["s5"]},
+  {"date": "1915-06-28", "scope": "region", "text": "The Miami Conservancy District is created.", "sources": ["s8"]},
+  {"date": "1917-04-06", "scope": "country", "text": "The United States enters the First World War.", "sources": ["s12"]},
+  {"date": "1922", "scope": "region", "text": "The five dry dams protecting Dayton are finished.", "sources": ["s8"]},
+  {"date": "1941-12-08", "scope": "country", "text": "The United States enters the Second World War.", "sources": ["s13"]},
+  {"date": "1948", "scope": "region", "text": "Perry County coal production starts to decline.", "sources": ["s9"]},
+  {"date": "1956-06-29", "scope": "country", "text": "The Federal-Aid Highway Act funds the Interstate system.", "sources": ["s14"]}
  ],
  "sources": {
-  "s1": {
-   "kind": "book",
-   "author": "Mark Mazower",
-   "title": "Salonica, City of Ghosts: Christians, Muslims and Jews 1430-1950",
-   "where": "HarperCollins, London",
-   "year": "2004"
-  },
-  "s2": {
-   "kind": "web",
-   "title": "Population exchange between Greece and Turkey",
-   "where": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey",
-   "accessed": "2026-11-26",
-   "note": "Orientation; the convention was signed at Lausanne on 30 January 1923."
-  },
-  "s3": {
-   "kind": "paper",
-   "author": "Metin Kopar",
-   "title": "Erken Cumhuriyet Döneminde Demografik Restorasyon: Lozan Mübadilleri",
-   "where": "Kilis 7 Aralık Üniversitesi Sosyal Bilimler Dergisi",
-   "year": "2018",
-   "doi": "10.31834/kilissbd.452999",
-   "accessed": "2026-11-26",
-   "note": "Abstract: the exchange was carried out under a plan set by the convention and protocol; uses Republican Archive documents."
-  },
-  "s4": {
-   "kind": "web",
-   "title": "Surname Law (Turkey)",
-   "where": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Surname_Law_(Turkey)",
-   "accessed": "2026-11-26"
-  },
-  "s5": {
-   "kind": "image",
-   "author": "Agence Rol",
-   "title": "Aftermath of the Thessaloniki Fire of 1917",
-   "where": "Wikimedia Commons (public domain)",
-   "year": "1917",
-   "url": "https://commons.wikimedia.org/wiki/File:Aftermath_of_the_Thessaloniki_Fire_of_1917.jpg"
-  },
-  "s6": {
-   "kind": "oral",
-   "title": "Aile anlatısı (örnek)",
-   "where": "familytree.json oral_history"
-  }
+  "s0": {"kind": "oral", "title": "Family tradition (fictional example)", "where": "familytree.json oral_history", "year": "2026"},
+  "s1": {"kind": "web", "author": "Mayo County Library", "title": "Emigration from Mayo", "where": "mayo.ie", "url": "https://www.mayo.ie/library/local-history/historical-events/emigration", "accessed": "2026-12-13", "note": "Population 388,887 (1841) to 274,830 (1851)."},
+  "s2": {"kind": "paper", "author": "T. W. Freeman", "title": "The Changing Distribution of Population in County Mayo", "where": "Journal of the Statistical and Social Inquiry Society of Ireland, read 29 January 1943", "year": "1943", "url": "https://www.tara.tcd.ie/items/29a6b99c-d603-45ad-ba53-64f3e1b3b4b4", "accessed": "2026-12-13", "note": "1891 population 219,034, 57 per cent of 1841; 1936 = 41.5 per cent of the 1841 peak."},
+  "s3": {"kind": "web", "title": "Cobh", "where": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Cobh", "accessed": "2026-12-13", "note": "Orientation: 2.5 million of 6 million emigrants 1848-1950; named Queenstown 1849-1920; Titanic's last port, 11 April 1912. Same figure at the Cobh Heritage Centre."},
+  "s4": {"kind": "paper", "author": "Henry P. Guzda", "title": "Ellis Island a Welcome Site?", "where": "Monthly Labor Review, July 1986, Table 1", "year": "1986", "url": "https://www.bls.gov/opub/mlr/1986/07/art4full.pdf", "accessed": "2026-12-13", "note": "1907: 1,004,756 at Ellis Island; average 5,000 a day; 11,747 on the record day."},
+  "s5": {"kind": "web", "title": "Great Dayton Flood", "where": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Great_Dayton_Flood", "accessed": "2026-12-13", "note": "Levees failed; downtown flooded up to 20 ft; flood of record for the watershed."},
+  "s6": {"kind": "web", "author": "Midwest Regional Climate Center", "title": "1913 Flood community profile: Dayton, Ohio", "where": "Purdue University / Silver Jackets", "url": "https://mrcc.purdue.edu/1913Flood/communities/dayton", "accessed": "2026-12-13", "note": "Crest of 29 ft at Dayton on 26 March 1913, against the 1866 record of 21.3 ft."},
+  "s7": {"kind": "web", "author": "University of Dayton Libraries", "title": "The 1913 Flood", "where": "University of Dayton Libraries blog, 15 March 2021", "url": "https://udayton.edu/blogs/libraries/2021-03-15-flood.php", "accessed": "2026-12-13", "note": "About 360 deaths, 20,000 homes destroyed, 65,000 displaced (after the Dayton Daily News, 2013)."},
+  "s8": {"kind": "web", "author": "Miami Conservancy District", "title": "The History of MCD", "where": "mcdwater.org", "url": "https://www.mcdwater.org/about-mcd/the-history-of-mcd", "accessed": "2026-12-13", "note": "Conservancy Act Feb 1914; MCD created June 1915; five dry dams and 43 miles of levees built 1918-1922."},
+  "s9": {"kind": "archive", "author": "Richard Greenberg (ERAP)", "title": "Problems Relating to Unemployment in the Vicinity of Hazard, Kentucky", "where": "Economic Research and Action Project, September 1963 (Civil Rights Movement Archive)", "year": "1963", "url": "https://www.crmvet.org/docs/630900_erap_ky.pdf", "accessed": "2026-12-13", "note": "Coal production decline from 1948; mechanisation; over 20,000 people left Perry County 1950-1960."},
+  "s10": {"kind": "census", "title": "Hazard, Kentucky: historical population (US census 1950, 1960)", "where": "Wikipedia census table", "url": "https://en.wikipedia.org/wiki/Hazard,_Kentucky", "accessed": "2026-12-13", "note": "1950: 6,985; 1960: 5,958."},
+  "s11": {"kind": "paper", "author": "Anthony Harkins", "title": "The Other Southern Exodus", "where": "Reviews in American History 53(4): 355-361", "year": "2025", "url": "https://muse.jhu.edu/article/978418", "accessed": "2026-12-13", "note": "Eastern Kentuckians followed US 23 and US 27 to Cincinnati, Dayton and Hamilton."},
+  "s12": {"kind": "web", "title": "American entry into World War I", "where": "Wikipedia", "url": "https://en.wikipedia.org/wiki/American_entry_into_World_War_I", "accessed": "2026-12-13"},
+  "s13": {"kind": "web", "title": "United States declaration of war on Japan", "where": "Wikipedia", "url": "https://en.wikipedia.org/wiki/United_States_declaration_of_war_on_Japan", "accessed": "2026-12-13"},
+  "s14": {"kind": "web", "title": "Federal-Aid Highway Act of 1956", "where": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Federal-Aid_Highway_Act_of_1956", "accessed": "2026-12-13"}
  },
  "open_questions": [
-  "Hangi vapur? 1924 yolcu listeleri çevrimiçi değil; Lozan Mübadilleri Vakfı'nın yerleşim kayıtları ipucu verebilir."
+  "Which ship did Patrick sail on in 1907? The Ellis Island passenger lists are searchable by name; that search needs the family's OK because it sends his name to an outside site.",
+  "Where exactly in Dayton's 3rd Ward did the family live in 1913, and was that street under water? The 1910 census sheet gives the street; the flood-extent maps of the Miami Conservancy District show the flooded blocks.",
+  "Which mine did Earl work at before 1953? Kentucky mine-employment reports and the Perry County newspapers (Hazard Herald) are the place to look."
  ]
 }

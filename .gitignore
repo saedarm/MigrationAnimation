@@ -6,3 +6,4 @@ node_modules/
 *.ged
 !evals/**/*.ged
 soyagaci*.pdf
+!skills/family-migration-story/assets/example/*.ged

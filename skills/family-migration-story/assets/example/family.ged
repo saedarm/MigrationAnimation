@@ -1,0 +1,173 @@
+0 HEAD
+1 SOUR Ancestry.com Family Trees
+2 NAME Ancestry.com Member Trees
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Fictional example family for the family-migration-story skill. The people are invented; the places, dates of historical events and sources are real.
+0 @I1@ INDI
+1 NAME Jordan /Sample/
+2 GIVN Jordan
+2 SURN Sample
+1 SEX M
+1 BIRT
+2 DATE 14 Jun 1995
+2 PLAC Kettering, Montgomery, Ohio, USA
+1 FAMC @F1@
+0 @I2@ INDI
+1 NAME Michael James /Sample/
+2 GIVN Michael James
+2 SURN Sample
+1 SEX M
+1 BIRT
+2 DATE 2 Feb 1950
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 FAMC @F2@
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Linda /Hollins/
+2 GIVN Linda
+2 SURN Hollins
+1 SEX F
+1 BIRT
+2 DATE 11 Sep 1956
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 FAMC @F3@
+1 FAMS @F1@
+0 @I4@ INDI
+1 NAME James Patrick /Sample/
+2 GIVN James Patrick
+2 SURN Sample
+1 SEX M
+1 BIRT
+2 DATE 9 Aug 1920
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 DEAT
+2 DATE 1994
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 EVEN
+2 TYPE Military
+2 DATE 1943
+1 FAMC @F4@
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME Margaret /Brennan/
+2 GIVN Margaret
+2 SURN Brennan
+1 SEX F
+1 BIRT
+2 DATE Abt. 1923
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 DEAT
+2 DATE 2008
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 FAMS @F2@
+0 @I6@ INDI
+1 NAME Patrick /Sample/
+2 GIVN Patrick
+2 SURN Sample
+1 SEX M
+1 BIRT
+2 DATE 3 Mar 1888
+2 PLAC Castlebar, Mayo, Ireland
+1 DEAT
+2 DATE 1961
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 EVEN
+2 TYPE Departure
+2 DATE 1907
+2 PLAC Queenstown, Cork, Ireland
+1 EVEN
+2 TYPE Arrival
+2 DATE 1907
+2 PLAC New York, New York, USA
+1 RESI
+2 DATE 1910
+2 PLAC Dayton Ward 3, Montgomery, Ohio, USA
+1 FAMS @F4@
+0 @I7@ INDI
+1 NAME Bridget /Walsh/
+2 GIVN Bridget
+2 SURN Walsh
+1 SEX F
+1 BIRT
+2 DATE Abt. 1890
+2 PLAC Castlebar, Mayo, Ireland
+1 DEAT
+2 DATE 1968
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 EVEN
+2 TYPE Arrival
+2 DATE 1910
+2 PLAC New York, New York, USA
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Earl /Hollins/
+2 GIVN Earl
+2 SURN Hollins
+1 SEX M
+1 BIRT
+2 DATE 1925
+2 PLAC Hazard, Perry, Kentucky, USA
+1 DEAT
+2 DATE 2003
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 RESI
+2 DATE 1950
+2 PLAC Hazard, Perry, Kentucky, USA
+1 RESI
+2 DATE 1960
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 FAMS @F3@
+0 @I9@ INDI
+1 NAME Ruby /Combs/
+2 GIVN Ruby
+2 SURN Combs
+1 SEX F
+1 BIRT
+2 DATE 1928
+2 PLAC Hazard, Perry, Kentucky, USA
+1 DEAT
+2 DATE 2015
+2 PLAC Kettering, Montgomery, Ohio, USA
+1 FAMS @F3@
+0 @I10@ INDI
+1 NAME Sarah /Sample/
+2 GIVN Sarah
+2 SURN Sample
+1 SEX F
+1 BIRT
+2 DATE 1915
+2 PLAC Dayton, Montgomery, Ohio, USA
+1 FAMC @F4@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+1 MARR
+2 DATE 1978
+2 PLAC Dayton, Montgomery, Ohio, USA
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+1 MARR
+2 DATE 1947
+2 PLAC Dayton, Montgomery, Ohio, USA
+0 @F3@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I3@
+1 MARR
+2 DATE 1947
+2 PLAC Hazard, Perry, Kentucky, USA
+0 @F4@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I10@
+1 CHIL @I4@
+1 MARR
+2 DATE 1911
+2 PLAC Dayton, Montgomery, Ohio, USA
+0 TRLR

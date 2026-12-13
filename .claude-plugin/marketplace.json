@@ -1,19 +1,19 @@
 {
   "name": "family-migration-story",
-  "owner": { "name": "Fatih Kadir Akın", "url": "https://github.com/f" },
+  "owner": { "name": "saedarm", "url": "https://github.com/saedarm" },
   "metadata": {
-    "description": "Soy ağacından kaynaklı aile tarihi raporu ve seslendirmeli göç haritası videosu.",
-    "version": "1.0.0"
+    "description": "Cited family-history report and narrated migration-map video from a family tree. English-first fork of f/family-migration-story.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "family-migration-story",
       "source": "./",
-      "description": "Soy ağacından kaynaklı bir aile tarihi araştırması, HTML rapor ve Türkçe seslendirmeli, animasyonlu harita videosu üretir.",
-      "version": "1.0.0",
+      "description": "Researches every place in your family tree in its own time, writes a cited HTML report, and makes a narrated, animated map video of how your family moved.",
+      "version": "2.0.0",
       "license": "MIT",
       "category": "productivity",
-      "keywords": ["soyağacı", "genealogy", "family-history", "e-devlet", "gedcom", "mübadele"]
+      "keywords": ["genealogy", "family-history", "ancestry", "gedcom", "immigration"]
     }
   ]
 }

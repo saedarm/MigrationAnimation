@@ -1,88 +1,98 @@
 {
  "labels": [
   {
-   "n": "İstanbul",
+   "n": "Dublin",
    "c": [
-    28.98,
-    41.03
+    -6.26,
+    53.35
    ],
-   "dx": -14,
-   "dy": -12,
-   "anchor": "end",
-   "hideIn": [
-    "istanbul",
-    "hepsi"
-   ]
+   "dx": 12,
+   "dy": 8
   },
   {
-   "n": "Trabzon",
+   "n": "Cincinnati",
    "c": [
-    39.72,
-    41.0
+    -84.51,
+    39.1
    ],
    "dx": -12,
-   "dy": -12,
+   "dy": 12,
    "anchor": "end"
   },
   {
-   "n": "Atina",
+   "n": "Columbus",
    "c": [
-    23.73,
-    37.98
+    -82.99,
+    39.96
    ],
    "dx": 12,
    "dy": 8
   },
   {
-   "n": "Ankara",
+   "n": "Lexington",
    "c": [
-    32.85,
-    39.93
+    -84.5,
+    38.04
+   ],
+   "dx": -12,
+   "dy": 8,
+   "anchor": "end"
+  },
+  {
+   "n": "Pittsburgh",
+   "c": [
+    -79.99,
+    40.44
    ],
    "dx": 12,
    "dy": 8
   },
   {
-   "n": "Samsun",
+   "n": "Boston",
    "c": [
-    36.33,
-    41.29
+    -71.06,
+    42.36
+   ],
+   "dx": 12,
+   "dy": 8,
+   "minor": true
+  },
+  {
+   "n": "OHIO",
+   "c": [
+    -82.6,
+    40.45
    ],
    "dx": 0,
-   "dy": -14,
-   "anchor": "middle"
+   "dy": 0,
+   "anchor": "middle",
+   "minor": true
   },
   {
-   "n": "Çanakkale Boğazı",
+   "n": "KENTUCKY",
    "c": [
-    26.4,
-    40.15
+    -85.3,
+    37.55
    ],
-   "dx": 12,
-   "dy": 24,
+   "dx": 0,
+   "dy": 0,
+   "anchor": "middle",
    "minor": true
   }
  ],
  "seas": [
   {
-   "n": "Karadeniz",
+   "n": "Atlantic Ocean",
    "c": [
-    34.5,
-    42.6
+    -40.0,
+    46.0
    ]
   },
   {
-   "n": "Ege Denizi",
+   "n": "Lake Erie",
    "c": [
-    25.0,
-    39.0
-   ]
-  },
-  {
-   "n": "Akdeniz",
-   "c": [
-    30.0,
-    35.4
+    -81.3,
+    42.2
    ]
   }
  ]

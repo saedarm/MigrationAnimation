@@ -1,267 +1,384 @@
 [
  {
-  "id": "selanik",
-  "part": "Baba tarafı · Selanik",
-  "b": "selanik",
-  "years": "1895",
-  "title": "Bir liman kenti",
+  "id": "castlebar",
+  "part": "Father's side · Mayo",
+  "b": "mayo",
+  "years": "1888",
+  "title": "A county emptying out",
   "cam": [
-   20.67,
-   39.9,
-   23.07,
-   41.3
+   -19.0,
+   51.2,
+   -5.5,
+   55.6
   ],
-  "cardKick": "Bölüm I",
-  "card": "Selanik",
-  "cardSub": "1895 – 1917",
+  "cardKick": "Part I",
+  "card": "Mayo",
+  "cardSub": "1888 – 1907",
   "places": [
-   "selanik"
+   "castlebar"
   ],
   "focus": [
-   "selanik"
+   "castlebar"
   ],
   "facts": [
-   "#Baba tarafı",
-   "Ali · d. 1895, Selanik",
-   "Emine · d. 1900, Selanik"
+   "#Father's side",
+   "Patrick · b. 1888, Castlebar",
+   "Bridget · b. c. 1890, Castlebar",
+   "W|1891 · Mayo down to 57% of its 1841 people"
   ],
   "say": [
-   "Hikâyen 1895'te, Osmanlı'nın en hareketli limanlarından Selanik'te başlıyor. Büyük deden Ali burada doğdu.",
-   "Yüzyıl başında şehrin en kalabalık topluluğu Yahudilerdi; Müslümanlar, Rumlar ve Bulgarlarla aynı çarşıyı paylaşıyorlardı.",
-   "Beş yıl sonra, 1900'de, büyük annen Emine de aynı şehirde dünyaya geldi."
-  ],
-  "imgs": [
-   [
-    1,
-    "selanik1910",
-    "Selanik, 1910'lar"
-   ]
-  ]
- },
- {
-  "id": "balkan",
-  "part": "Baba tarafı · Selanik",
-  "b": "selanik",
-  "years": "1912",
-  "title": "Sınır yer değiştiriyor",
-  "cam": [
-   19.15,
-   39.3,
-   23.15,
-   41.6
-  ],
-  "focus": [
-   "selanik"
-  ],
-  "facts": [
-   "W|8 Kasım 1912 · Yunan ordusu Selanik'te",
-   "W|18 Ağustos 1917 · Büyük yangın"
-  ],
-  "say": [
-   "1912 sonbaharında Balkan Savaşı şehrin kapısına dayandı. 8 Kasım'da Yunan ordusu Selanik'e girdi.",
-   "Ali on yedi yaşındaydı ve doğduğu şehir artık başka bir devletin şehriydi.",
-   "Beş yıl sonra, Ağustos 1917'de çıkan büyük yangın şehrin tarihî merkezini kül etti."
-  ],
-  "imgs": [
-   [
-    2,
-    "yangin1917",
-    "Yangından sonra Selanik, 1917"
-   ]
-  ]
- },
- {
-  "id": "mubadele",
-  "part": "Baba tarafı · Selanik",
-  "b": "selanik",
-  "years": "1923 – 1924",
-  "title": "Bir vapur, bir sandık",
-  "cam": [
-   21.2,
-   37.6,
-   27.8,
-   41.5
-  ],
-  "cardKick": "Bölüm II",
-  "card": "Mübadele",
-  "cardSub": "1923 – 1924",
-  "places": [
-   "izmir"
-  ],
-  "focus": [
-   "selanik",
-   "izmir"
-  ],
-  "routes": [
-   [
-    "sel-izm",
-    0.12,
-    0.88
-   ]
-  ],
-  "facts": [
-   "#Selanik → İzmir",
-   "W|30 Ocak 1923 · Lozan'da mübadele sözleşmesi",
-   "Mübadil hane · 1924"
-  ],
-  "say": [
-   "30 Ocak 1923'te Lozan'da imzalanan sözleşmeyle Yunanistan'daki Müslümanlar ile Türkiye'deki Rumlar yer değiştirecekti.",
-   "Ailede anlatılana göre Ali ile Emine, 1924'te tek bir sandıkla bir vapura bindi.",
-   "Ege'yi geçip İzmir'e çıktılar. Geride doğdukları şehir, önlerinde hiç görmedikleri bir hayat vardı."
-  ]
- },
- {
-  "id": "izmir",
-  "part": "Baba tarafı · İzmir",
-  "b": "selanik",
-  "years": "1925 – 1934",
-  "title": "Yeni şehirde ilk çocuk",
-  "cam": [
-   26.4,
-   38.0,
-   27.8,
-   38.9
-  ],
-  "focus": [
-   "izmir"
-  ],
-  "facts": [
-   "Hasan · d. 1925, İzmir",
-   "W|21 Haziran 1934 · Soyadı Kanunu"
-  ],
-  "say": [
-   "1925'te İzmir'de büyük deden Hasan doğdu; ailenin bu topraklarda doğan ilk çocuğu.",
-   "1934'te çıkan Soyadı Kanunu'yla aile, bugün senin de taşıdığın Örnek soyadını aldı."
-  ]
- },
- {
-  "id": "of",
-  "part": "Anne tarafı · Of",
-  "b": "of",
-  "years": "1935",
-  "title": "O sırada Karadeniz'de",
-  "cam": [
-   38.09,
-   40.4,
-   40.69,
-   41.5
-  ],
-  "places": [
-   "of"
-  ],
-  "focus": [
-   "of"
-  ],
-  "facts": [
-   "#Anne tarafı",
-   "Mehmet · d. 1935, Of",
-   "Zehra · d. 1938, Of"
-  ],
-  "say": [
-   "O sırada, bin kilometreden fazla doğuda, Trabzon'un Of ilçesinde annenin babası Mehmet doğdu.",
-   "Üç yıl sonra, 1938'de, aynı ilçede annenin annesi Zehra dünyaya geldi."
+   "Your story starts in 1888 in Castlebar, the county town of Mayo in the west of Ireland. Your great-grandfather Patrick was born here.",
+   "Mayo had been losing people for forty years. It had 388,887 people in 1841; by 1891, little more than half were left.",
+   "Around 1890, Bridget, the girl Patrick would one day marry, was born in the same town."
   ],
   "imgs": [
    [
     0,
-    "trabzon",
-    "Trabzon, Çömlekçi · D. Ermakov, 1916 öncesi",
+    "castlebar",
+    "The Lawn, Castlebar · Robert French, before 1914",
     2
    ]
   ]
  },
  {
-  "id": "istanbul",
-  "part": "İstanbul",
-  "b": "ist",
-  "years": "1960 – 1992",
-  "title": "İki çizgi buluşuyor",
+  "id": "queenstown",
+  "part": "Father's side · Mayo",
+  "b": "mayo",
+  "years": "1907",
+  "title": "The road to the harbor",
   "cam": [
-   22.0,
-   37.4,
-   45.0,
-   42.4
+   -15.5,
+   50.6,
+   -6.2,
+   54.6
   ],
-  "cardKick": "Bölüm III",
-  "card": "İstanbul",
-  "cardSub": "1960 – 1992",
   "places": [
-   "kadikoy"
+   "queenstown"
   ],
   "focus": [
-   "izmir",
-   "of",
-   "kadikoy"
+   "castlebar",
+   "queenstown"
   ],
   "routes": [
    [
-    "izm-ist",
-    0.1,
-    0.5
-   ],
-   [
-    "of-ist",
-    0.3,
-    0.75
+    "cas-que",
+    0.2,
+    0.85
    ]
   ],
   "facts": [
-   "Murat · d. 1960, İzmir",
-   "Ayşe · d. 1964, Of",
-   "Evlilik · 1988, İstanbul",
-   "Deniz · d. 1992, Kadıköy"
+   "#Castlebar → Queenstown",
+   "Patrick · 19 years old"
   ],
   "say": [
-   "1960'ta İzmir'de baban Murat, 1964'te Of'ta annen Ayşe doğdu.",
-   "İki çizgi İstanbul'da buluştu ve 1988'de evlendiler.",
-   "1992 baharında, Kadıköy'de, sen doğdun."
+   "In 1907, at nineteen, Patrick went south to Queenstown, the port of Cork.",
+   "Some two and a half million Irish emigrants sailed from that harbor between the Famine and 1950."
+  ],
+  "imgs": [
+   [
+    0,
+    "queenstown",
+    "Emigrants leaving Queenstown · Robert French",
+    2
+   ]
   ]
  },
  {
-  "id": "hepsi",
-  "part": "Bütün aile",
-  "b": "all",
-  "years": "1895 – bugün",
-  "title": "Bir harita, bir aile",
+  "id": "crossing",
+  "part": "Father's side · Mayo",
+  "b": "mayo",
+  "years": "1907",
+  "title": "Across the Atlantic",
   "cam": [
-   21.5,
-   37.6,
-   41.2,
-   42.2
+   -80.0,
+   36.0,
+   -3.0,
+   59.5
+  ],
+  "places": [
+   "newyork"
+  ],
+  "focus": [
+   "queenstown",
+   "newyork"
+  ],
+  "routes": [
+   [
+    "que-ny",
+    0.08,
+    0.9
+   ]
+  ],
+  "facts": [
+   "#Queenstown → New York",
+   "W|1907 · Ellis Island's busiest year",
+   "W|17 April 1907 · 11,747 arrivals in one day"
+  ],
+  "say": [
+   "The family says he carried one thing that mattered: the address of a cousin in Dayton, Ohio.",
+   "He landed in New York in Ellis Island's busiest year. More than a million immigrants passed through the island in 1907."
+  ]
+ },
+ {
+  "id": "ohio",
+  "part": "Father's side · Ohio",
+  "b": "mayo",
+  "years": "1907 – 1911",
+  "title": "West to Dayton",
+  "cam": [
+   -95.0,
+   36.0,
+   -70.5,
+   44.5
+  ],
+  "places": [
+   "dayton"
+  ],
+  "focus": [
+   "newyork"
+  ],
+  "routes": [
+   [
+    "ny-day",
+    0.38,
+    0.86
+   ]
+  ],
+  "facts": [
+   "#New York → Dayton",
+   "1910 census · Patrick in Dayton's 3rd Ward",
+   "Bridget crosses · 1910",
+   "Married · 1911, Dayton"
+  ],
+  "say": [
+   "From New York, the railroad ran west through Pittsburgh and Columbus to Dayton, a factory city on the Great Miami River.",
+   "By the 1910 census, Patrick was living in Dayton's 3rd Ward. That same year, Bridget crossed the ocean too.",
+   "They married in Dayton in 1911."
+  ],
+  "imgs": [
+   [
+    0,
+    "ellis",
+    "Immigrants at Ellis Island, 1907",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "flood",
+  "part": "Father's side · Dayton",
+  "b": "mayo",
+  "years": "1913",
+  "title": "The water comes",
+  "cam": [
+   -87.4,
+   38.9,
+   -82.8,
+   40.6
+  ],
+  "focus": [
+   "dayton"
+  ],
+  "facts": [
+   "W|25 March 1913 · Levees fail",
+   "Up to 20 feet of water downtown",
+   "About 360 dead · 65,000 homeless"
+  ],
+  "say": [
+   "Two years later, on the 25th of March 1913, after days of rain, the Great Miami River broke through Dayton's levees.",
+   "Downtown stood under as much as twenty feet of water. About 360 people died in the region, and 65,000 lost their homes.",
+   "The family says Patrick and Bridget waited upstairs until rescue boats came down their street."
+  ],
+  "imgs": [
+   [
+    0,
+    "flood",
+    "Ludlow Street, Dayton, March 1913 · W. F. Cappel",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "dams",
+  "part": "Father's side · Dayton",
+  "b": "mayo",
+  "years": "1915 – 1922",
+  "title": "Never again",
+  "cam": [
+   -85.7,
+   39.15,
+   -82.7,
+   40.35
+  ],
+  "focus": [
+   "dayton"
+  ],
+  "facts": [
+   "W|June 1915 · Miami Conservancy District",
+   "W|1922 · Five dry dams finished",
+   "James · b. 1920, Dayton"
+  ],
+  "say": [
+   "Dayton's answer was to build. In 1915 the valley created the Miami Conservancy District, and by 1922 five earthen dams stood upriver.",
+   "In between, in August 1920, your grandfather James was born in Dayton."
+  ]
+ },
+ {
+  "id": "hazard",
+  "part": "Mother's side · Kentucky",
+  "b": "hazard",
+  "years": "1925 – 1948",
+  "title": "Meanwhile, in coal country",
+  "cam": [
+   -89.6,
+   36.0,
+   -81.6,
+   39.3
+  ],
+  "cardKick": "Part II",
+  "card": "Kentucky",
+  "cardSub": "1925 – 1956",
+  "places": [
+   "hazard"
+  ],
+  "focus": [
+   "hazard"
+  ],
+  "facts": [
+   "#Mother's side",
+   "Earl · b. 1925, Hazard",
+   "Ruby · b. 1928, Hazard",
+   "Married · 1947, Hazard"
+  ],
+  "say": [
+   "Meanwhile, about 180 miles south, your mother's father Earl was born in 1925 in Hazard, a coal town in the mountains of eastern Kentucky.",
+   "Ruby, your grandmother, was born there three years later. They married in Hazard in 1947.",
+   "A year after the wedding, the county's coal output began a long decline. New machines did the work of many miners."
+  ],
+  "imgs": [
+   [
+    0,
+    "hazard",
+    "Coal train, Hazard, Kentucky, 1940 · Marion Post Wolcott",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "highway",
+  "part": "Mother's side · Kentucky",
+  "b": "hazard",
+  "years": "1950 – 1956",
+  "title": "North on the highway",
+  "cam": [
+   -86.6,
+   36.4,
+   -81.4,
+   41.2
+  ],
+  "focus": [
+   "hazard",
+   "dayton"
+  ],
+  "routes": [
+   [
+    "haz-day",
+    0.42,
+    0.8
+   ]
+  ],
+  "facts": [
+   "#Hazard → Dayton",
+   "Michael · b. 1950, Dayton",
+   "W|1950–1960 · 20,000 leave Perry County",
+   "Linda · b. 1956, Dayton"
+  ],
+  "say": [
+   "In 1950, in Dayton, James and Margaret had a son: your father, Michael.",
+   "In Perry County, jobs kept vanishing. Between 1950 and 1960, more than 20,000 people left the county, a quarter of everyone there.",
+   "Families followed US 23 and US 27 north to Cincinnati, Dayton and Hamilton. The family says Earl drove Ruby north in 1953.",
+   "In 1956, in Dayton, your mother Linda was born."
+  ]
+ },
+ {
+  "id": "together",
+  "part": "Dayton",
+  "b": "dayton",
+  "years": "1978 – 1995",
+  "title": "Two lines meet",
+  "cam": [
+   -84.8,
+   39.45,
+   -83.6,
+   40.0
+  ],
+  "cardKick": "Part III",
+  "card": "Dayton",
+  "cardSub": "1978 – today",
+  "places": [
+   "kettering"
+  ],
+  "focus": [
+   "dayton",
+   "kettering"
+  ],
+  "facts": [
+   "Michael · b. 1950, Dayton",
+   "Linda · b. 1956, Dayton",
+   "Married · 1978, Dayton",
+   "Jordan · b. 1995, Kettering"
+  ],
+  "say": [
+   "Michael and Linda grew up in the same city: one family from the west of Ireland, one from the Kentucky mountains.",
+   "They married in Dayton in 1978. In June 1995, in Kettering, just south of the city, you were born."
+  ]
+ },
+ {
+  "id": "all",
+  "part": "The whole family",
+  "b": "all",
+  "years": "1888 – today",
+  "title": "One map, one family",
+  "cam": [
+   -92.0,
+   33.5,
+   -2.0,
+   57.5
   ],
   "all": true,
   "focus": [
-   "selanik",
-   "izmir",
-   "of",
-   "kadikoy"
+   "castlebar",
+   "queenstown",
+   "newyork",
+   "dayton",
+   "hazard"
   ],
   "origins": [
    [
-    "Of",
+    "Hazard",
     50,
-    "of"
+    "hazard"
    ],
    [
-    "Selanik",
+    "Castlebar",
     25,
-    "selanik"
+    "mayo"
    ],
    [
-    "İzmir",
+    "Dayton",
     25,
-    "#5f8fc4"
+    "dayton"
    ]
   ],
   "say": [
-   "Bir yanın Selanik'in limanında, bir yanın Of'un yamaçlarında başlıyor.",
-   "Senin hikâyen, iki denizin ve yüz yılın buluştuğu yerde."
+   "Half of you comes from a coal town in Kentucky, a quarter from a county town in Mayo, and a quarter from Dayton itself.",
+   "Two journeys, one by ship and one by highway, ended in the same river valley."
   ]
  },
  {
-  "id": "son",
+  "id": "end",
   "credits": true,
-  "dur": 8,
+  "dur": 9,
   "say": []
  }
 ]

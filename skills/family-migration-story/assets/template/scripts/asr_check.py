@@ -1,8 +1,10 @@
 # Listen to every narrated line with a local speech recogniser and flag lines whose transcript drifts
 # from the script (swallowed words, wrong stress on a name, a garbled date).
 #
-# usage: ~/.cache/family-migration-story/venv/bin/python -I asr_check.py <project-dir> [--lang tr] [--model small] [--min 0.86]
-# Flagged lines: regenerate them with another seed (scripts/seeds.json) via `node scripts/gen-vo.mjs --only id-n`.
+# usage (from the video project): npm run asr [-- --lang en] [--model small] [--min 0.86]
+#   = node scripts/py.mjs scripts/asr_check.py . [...]   (runs in the skill's speech venv; --lang defaults to meta.json)
+# Flagged lines: reword or respell the line (Piper), or give it another seed in scripts/seeds.json (yazgi),
+# then `npm run vo -- --only id-n`.
 import difflib, json, os, re, subprocess, sys
 
 import numpy as np
@@ -10,7 +12,10 @@ from faster_whisper import WhisperModel
 
 a = sys.argv[1:]
 opt = lambda k, d: a[a.index(k) + 1] if k in a else d
-proj, lang, model, thr = a[0], opt("--lang", "tr"), opt("--model", "small"), float(opt("--min", "0.86"))
+proj = a[0]
+_meta = os.path.join(proj, "src/data/meta.json")
+_lang = json.load(open(_meta, encoding="utf-8")).get("lang", "en") if os.path.exists(_meta) else "en"
+lang, model, thr = opt("--lang", _lang), opt("--model", "small"), float(opt("--min", "0.86"))
 
 # Numbers are written as digits in the script but spoken as words: drop both sides' numbers before comparing.
 NUMW = {

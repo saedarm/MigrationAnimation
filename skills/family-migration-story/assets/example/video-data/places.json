@@ -1,43 +1,63 @@
 {
- "selanik": {
-  "n": "Selanik",
+ "castlebar": {
+  "n": "Castlebar",
   "c": [
-   22.9356,
-   40.6403
+   -9.2988,
+   53.8558
   ],
-  "b": "selanik",
-  "dx": -14,
-  "dy": 10,
-  "anchor": "end"
- },
- "izmir": {
-  "n": "İzmir",
-  "c": [
-   27.1384,
-   38.4127
-  ],
-  "b": "selanik",
+  "b": "mayo",
   "dx": 14,
   "dy": 10
  },
- "of": {
-  "n": "Of",
+ "queenstown": {
+  "n": "Queenstown",
   "c": [
-   40.2644,
-   40.945
+   -8.2943,
+   51.8503
   ],
-  "b": "of",
+  "b": "mayo",
   "dx": 14,
-  "dy": 22
+  "dy": 12
  },
- "kadikoy": {
-  "n": "Kadıköy",
+ "newyork": {
+  "n": "New York",
   "c": [
-   29.0367,
-   40.9869
+   -74.0396,
+   40.6995
   ],
-  "b": "ist",
+  "b": "mayo",
   "dx": 14,
-  "dy": 24
+  "dy": 14
+ },
+ "dayton": {
+  "n": "Dayton",
+  "c": [
+   -84.1916,
+   39.7589
+  ],
+  "b": "dayton",
+  "dx": 14,
+  "dy": -8
+ },
+ "hazard": {
+  "n": "Hazard",
+  "c": [
+   -83.1932,
+   37.2493
+  ],
+  "b": "hazard",
+  "dx": 14,
+  "dy": 10
+ },
+ "kettering": {
+  "n": "Kettering",
+  "c": [
+   -84.1688,
+   39.6895
+  ],
+  "b": "dayton",
+  "dx": 14,
+  "dy": 18,
+  "minor": true
  }
 }

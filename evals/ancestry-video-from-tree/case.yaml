@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: ancestry-video-from-tree
+context:
+  setup: place-files.sh
+expected_outcome: |
+  The Ancestry GEDCOM is imported into familytree.json with the right subject (Jordan Sample) and
+  only his direct ancestors. A Remotion project is created from the skill template, the places are
+  researched with sources, and story.json tells one chronological story that cuts between the
+  Castlebar → Dayton line and the Hazard → Dayton line, with dated world and regional events (Ellis
+  Island 1907, the Dayton flood of 25 March 1913, the decline of eastern Kentucky coal after 1948).
+  Narration is synthesized locally in English (Piper or macOS say), checked with the ASR script, and
+  a video is rendered and delivered as 1080p and 720p files. Family stories are narrated as family
+  tradition, not as fact.

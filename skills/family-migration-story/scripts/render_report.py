@@ -32,7 +32,7 @@ e = lambda s: html.escape(str(s or ""))
 def main(tree_path, dossier_path, out):
     t, P = load(tree_path)
     d = json.load(open(dossier_path, encoding="utf-8"))
-    lang = d.get("lang", "tr")
+    lang = d.get("lang", "en")
     L = UI.get(lang, UI["en"])
     src_ids = list(d.get("sources", {}))
     num = {s: i + 1 for i, s in enumerate(src_ids)}
