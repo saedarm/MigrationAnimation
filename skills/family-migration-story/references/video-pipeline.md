@@ -70,7 +70,7 @@ npx remotion still FamilyStory out/check/s-<n>.jpg --frame=<frame> --scale=0.5
 ```
 Take frames from `src/data/timeline.json` (scene `from` + ~120): a scene with a photo card, one with many facts, the closing origins scene, the credits. Read the JPGs and fix overlaps, then:
 ```bash
-npm run render        # out/master.mp4, h264 CRF 18. On an M-series Mac 2:15 of video took 1-5 min; on a 2-core cloud machine 3:43 took about 33 min. Budget ~0.5x-5x the video length.
+npm run render        # out/master.mp4, h264 CRF 18. On an M-series Mac 2:15 of video took 1-5 min; on a 2-core cloud machine 3:43 took about 33 min. Budget ~0.5x-10x the video length; run it in the background.
 ```
 Run long renders in the background. Remotion Studio (`npm run dev`) is useful when the user wants to scrub through it live.
 
