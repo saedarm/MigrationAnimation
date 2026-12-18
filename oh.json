@@ -1,0 +1,1871 @@
+{
+ "places": {
+  "greene-county": {
+   "name": "Greene County, Ohio",
+   "qid": "Q825807",
+   "names": {
+    "en": "Greene County"
+   },
+   "raw": [
+    "Greene County, Ohio, United States of America"
+   ],
+   "c": [
+    -83.89,
+    39.69
+   ],
+   "then": "Farming county of southwestern Ohio, county seat Xenia; the land east of the Little Miami River lay in the Virginia Military District, the land west of it in the Symmes Purchase",
+   "now": "Greene County, Ohio, USA (part of the Dayton metropolitan area)",
+   "people": [
+    "pI202801327564"
+   ],
+   "summary": "In 1850 Greene County was a settled corn-and-hog county of about 22,000 people, peopled mostly by Virginians and Pennsylvanians who had come up through Kentucky. Its population then stood still for half a century (31,649 in 1880, 31,221 in 1920) while young people left for the cities."
+  },
+  "fayette-county": {
+   "name": "Fayette County, Ohio",
+   "qid": "Q490161",
+   "names": {
+    "en": "Fayette County"
+   },
+   "raw": [
+    "Fayette County, Ohio, United States of America"
+   ],
+   "c": [
+    -83.45,
+    39.56
+   ],
+   "then": "Corn, cattle and hog county wholly inside the Virginia Military District, county seat Washington Court House; Greene County's neighbour to the east",
+   "now": "Fayette County, Ohio, USA",
+   "people": [
+    "pI202801327564"
+   ],
+   "summary": "A flat, rich farming county whose population peaked in 1890 and then slowly fell, while its county seat, Washington Court House, grew into a market town of about 8,000. In 1910 four farms in ten were worked by tenants."
+  },
+  "perry-township": {
+   "name": "Perry Township, Shelby County, Ohio",
+   "qid": "Q7169953",
+   "names": {
+    "en": "Perry Township"
+   },
+   "raw": [
+    "?Perry Twp, Shelby Co, OH"
+   ],
+   "c": [
+    -84.0733,
+    40.2864
+   ],
+   "then": "Farming township in the east of Shelby County, on the Big Four railway between Sidney and Bellefontaine; its village Pemberton had about 325 people",
+   "now": "Perry Township, Shelby County, Ohio, USA (982 people in 2020)",
+   "people": [
+    "pI202801328702"
+   ],
+   "summary": "In the 1880s Perry Township was old-stock farm country of Baptists and Methodists, settled from Kentucky, Virginia and New Jersey, with Pemberton as its railway station and grain market. It borders Logan County, and the same railway ran on to Bellefontaine, about 20 miles away. The '?' in the family file is the family's own doubt about this birthplace."
+  },
+  "bellefontaine": {
+   "name": "Bellefontaine, Logan County, Ohio",
+   "qid": "Q815891",
+   "names": {
+    "en": "Bellefontaine",
+    "fr": "Bellefontaine"
+   },
+   "raw": [
+    "Bellefontain, Logan Co, OH",
+    "Logan, Logan, Ohio, USA"
+   ],
+   "c": [
+    -83.7581,
+    40.3608
+   ],
+   "then": "County seat of Logan County and a Big Four (New York Central) railroad division town; the 'Logan, Logan' string is read as Logan County / Bellefontaine",
+   "now": "Bellefontaine, Ohio, USA (14,115 people in 2020)",
+   "people": [
+    "pI202801328702",
+    "pI202661020746"
+   ],
+   "summary": "Bellefontaine was a railroad town: in the 1890s the Big Four made it a main terminal with the largest roundhouse between New York and St. Louis, and in 1904 one in four Logan County workers was employed by the railroad. It also has America's oldest concrete street (1891-93) and Ohio's highest point. Diesel locomotives slowly drained the railroad work in the 1960s, the decade of the 1967 death here."
+  },
+  "goshen-township": {
+   "name": "Goshen Township, Champaign County, Ohio (Mechanicsburg)",
+   "qid": "Q646722",
+   "names": {
+    "en": "Goshen Township"
+   },
+   "raw": [
+    "Goshen, Champaign, Ohio, USA"
+   ],
+   "c": [
+    -83.5578,
+    40.0744
+   ],
+   "then": "Farm township in the southeast corner of Champaign County, with the village of Mechanicsburg at its centre",
+   "now": "Goshen Township, Champaign County, Ohio, USA (3,633 people in 2020)",
+   "people": [
+    "pI202661020507",
+    "pI202661020615",
+    "pI202661020332"
+   ],
+   "summary": "In 1950 Mechanicsburg was at its all-time peak of 1,920 people, a farm-market village in grain-and-livestock country. American farming was then mechanising fast: tractor output peaked in 1951 and horses were disappearing from Ohio farms, a boom that made farm-implement selling a growth trade."
+  },
+  "missouri": {
+   "name": "Missouri",
+   "qid": "Q1581",
+   "names": {
+    "en": "Missouri"
+   },
+   "raw": [
+    "Missouri, USA"
+   ],
+   "c": [
+    -92.5,
+    38.5
+   ],
+   "then": "Farm state of the western Corn Belt and Ozarks, losing rural people steadily from 1900 and heavily in the 1920s",
+   "now": "State of Missouri, USA",
+   "people": [
+    "pI202661020507"
+   ],
+   "summary": "A man born in Missouri around 1911 grew up while Missouri's farms emptied: the state was among the leading losers of farm population in the 1920s, and it grew only 4.3% in the 1930s. When and why he went to Ohio is not recorded."
+  },
+  "milford": {
+   "name": "Milford, Ohio",
+   "qid": "Q2233852",
+   "names": {
+    "en": "Milford"
+   },
+   "raw": [
+    "Milford, Ohio, USA",
+    "milford OH",
+    "Milford, OH"
+   ],
+   "c": [
+    -84.2842,
+    39.1747
+   ],
+   "then": "Village (city from 1982) on the Little Miami River in Clermont County, turning into an eastern suburb of Cincinnati",
+   "now": "Milford, Ohio, USA, in Clermont and Hamilton counties (6,582 people in 2020)",
+   "people": [
+    "pI202661020332",
+    "pI38162167797",
+    "pI38162167795"
+   ],
+   "summary": "By 1967 Milford was being absorbed into Cincinnati's suburban ring: Clermont County nearly doubled in the 1950s and kept growing fast, and the I-275 outer belt was cut through neighbouring Miami Township in the 1970s. The family's son grew up here and went to Milford High School (yearbook 1985)."
+  },
+  "west-milton": {
+   "name": "West Milton, Ohio",
+   "qid": "Q2004776",
+   "names": {
+    "en": "West Milton"
+   },
+   "raw": [
+    "West Milton",
+    "West Milton, Ohio, USA",
+    "Miami County"
+   ],
+   "c": [
+    -84.3294,
+    39.9564
+   ],
+   "then": "Village on the Stillwater River in southwestern Miami County, a commuter village north of Dayton",
+   "now": "West Milton, Miami County, Ohio, USA (4,697 people in 2020)",
+   "people": [
+    "pI202133111867",
+    "pI202133111841"
+   ],
+   "summary": "A Stillwater River village that doubled in the postwar decades (2,101 people in 1950, 4,119 in 1980) as Dayton-area workers moved out to small towns. Its one school district, Milton-Union, dates from a 1936 merger of the village and township schools."
+  },
+  "tipp-city": {
+   "name": "Tipp City, Ohio",
+   "qid": "Q2233815",
+   "names": {
+    "en": "Tipp City"
+   },
+   "raw": [
+    "Tipp City, OH",
+    "Tipp City, Ohio, USA"
+   ],
+   "c": [
+    -84.1836,
+    39.9639
+   ],
+   "then": "Canal-era town (Tippecanoe City) on I-75 in southern Miami County, by the 1990s a fast-growing bedroom community north of Dayton",
+   "now": "Tipp City, Miami County, Ohio, USA (10,274 people in 2020)",
+   "people": [
+    "pI38162167795"
+   ],
+   "summary": "Founded in 1840 on the Miami and Erie Canal, Tipp City sits by the I-75/I-70 interchange. In the 1990s, when the family lived here (1993), it grew by about half."
+  },
+  "troy": {
+   "name": "Troy, Ohio",
+   "qid": "Q473463",
+   "names": {
+    "en": "Troy"
+   },
+   "raw": [
+    "Troy, OH",
+    "Troy, Ohio, USA"
+   ],
+   "c": [
+    -84.2086,
+    40.0417
+   ],
+   "then": "County seat of Miami County on the Great Miami River and I-75; home town of the Hobart companies (food machines, welding) and once of WACO aircraft",
+   "now": "Troy, Ohio, USA (26,305 people in 2020)",
+   "people": [
+    "pI38162167795",
+    "pI38162167794"
+   ],
+   "summary": "Troy was a manufacturing county seat, famous for Hobart food machines (the KitchenAid mixer began there in 1919), Hobart Brothers welding, and the WACO aircraft works of 1923-1947. It grew steadily from 10,661 people in 1950 to 25,058 in 2010; the family lived there from about 1995 to 2008."
+  },
+  "dayton": {
+   "name": "Dayton, Ohio",
+   "qid": "Q34739",
+   "names": {
+    "en": "Dayton"
+   },
+   "raw": [
+    "Dayton, Ohio, USA"
+   ],
+   "c": [
+    -84.1916,
+    39.7589
+   ],
+   "then": "Industrial city of the Miami Valley, Montgomery County (researched in the Dayton cluster; only 2010-2019 here)",
+   "now": "Dayton, Ohio, USA",
+   "people": [
+    "pI38162167795"
+   ],
+   "summary": "Minimal entry: the 2010-2012 residence. Dayton itself is covered by the Dayton cluster."
+  },
+  "ohio": {
+   "name": "Ohio",
+   "qid": "Q1397",
+   "names": {
+    "en": "Ohio"
+   },
+   "raw": [
+    "Ohio",
+    "Ohio, USA",
+    "USA"
+   ],
+   "c": [
+    -82.9,
+    40.3
+   ],
+   "then": "State of Ohio (generic place strings in the family file)",
+   "now": "State of Ohio, USA",
+   "people": [
+    "pI202801327559",
+    "pI202661020746",
+    "pI38162167795"
+   ],
+   "summary": "Generic entries for births and deaths recorded only as 'Ohio' or 'USA'. Southern and western Ohio, where this family lived, was settled largely from Virginia and Kentucky."
+  }
+ },
+ "claims": [
+  {
+   "id": "oh-c1",
+   "place": "greene-county",
+   "when": "1794-1850",
+   "topic": "admin",
+   "text": "Greene County (formed 1803 and named for General Nathanael Greene) straddled two land systems: the part east of the Little Miami River lay in the Virginia Military District, reserved for Virginia's Revolutionary veterans, while the part west of the river belonged to the Symmes Purchase.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s2",
+    "oh-s4",
+    "oh-s1"
+   ],
+   "people": [
+    "pI202801327564"
+   ]
+  },
+  {
+   "id": "oh-c2",
+   "place": "greene-county",
+   "when": "1800-1830",
+   "topic": "migration",
+   "text": "Greene County's pioneers came mostly from Virginia and Pennsylvania, usually after a few years in Kentucky; the county history of 1918 calls the very first settlers Kentucky Scots of 'Seceder' Presbyterian stock.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s3",
+    "oh-s51"
+   ],
+   "people": [
+    "pI202801327564",
+    "pI202801327559"
+   ]
+  },
+  {
+   "id": "oh-c3",
+   "place": "greene-county",
+   "when": "1850-1920",
+   "topic": "population",
+   "text": "Greene County had 21,946 people in 1850, the year of the family's birth there (26 July 1850), and then hardly grew for half a century: 31,649 in 1880 and 31,221 in 1920.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s1"
+   ],
+   "people": [
+    "pI202801327564"
+   ]
+  },
+  {
+   "id": "oh-c4",
+   "place": "greene-county",
+   "when": "1861-1865",
+   "topic": "war",
+   "text": "The 74th Ohio Volunteer Infantry, Greene County's own regiment, was organised at Xenia from 5 October 1861 and fought at Stones River, Chickamauga and Atlanta and on the March to the Sea; 53 of its men were killed or mortally wounded and 107 died of disease.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s5"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c5",
+   "place": "greene-county",
+   "when": "1870-1918",
+   "topic": "economy",
+   "text": "The county's farms mechanised in stages: oxen pulled the plough until about the Civil War, multi-row cultivators arrived in the 1870s and riding ploughs after them, and by 1918 land bought by the pioneers at $1.25 an acre sold for about $125.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s3"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c6",
+   "place": "greene-county",
+   "when": "1880-1920",
+   "topic": "migration",
+   "text": "With the county's population flat from 1880 to 1920 while Dayton boomed next door, the family's son (born about 1879) followed a well-worn path when he left for Dayton to work as a building contractor and later a painter.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s1"
+   ],
+   "people": [
+    "pI202801327559",
+    "pI202801327564"
+   ]
+  },
+  {
+   "id": "oh-c7",
+   "place": "greene-county",
+   "when": "1974-04-03",
+   "topic": "disaster",
+   "text": "On 3 April 1974 an F5 tornado entered central Xenia, the Greene County seat, at about 4:40 pm and killed 34 people, the deadliest single tornado of the Super Outbreak.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s6"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c8",
+   "place": "fayette-county",
+   "when": "1787-1810",
+   "topic": "migration",
+   "text": "Fayette County, formed on 1 March 1810, lies wholly inside the Virginia Military District: Kentucky surveyors were exploring the Virginia reservation by 1787, Nathaniel Massie was the pioneer surveyor of the Fayette lands, and most of the first settlers the county history names came from Kentucky and Virginia.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s7",
+    "oh-s4",
+    "oh-s8"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c9",
+   "place": "fayette-county",
+   "when": "1810",
+   "topic": "culture",
+   "text": "The county seat's odd name, Washington Court House, follows a Virginian custom of naming county seats 'Court House', a trace of where its settlers came from.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s9"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c10",
+   "place": "fayette-county",
+   "when": "1910",
+   "topic": "economy",
+   "text": "The 1910 census counted 1,846 farms in Fayette County, averaging 135 acres and worth $84.93 an acre; 742 were worked by tenants, and the county raised 3.8 million bushels of corn and 93,560 hogs.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s8"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c11",
+   "place": "fayette-county",
+   "when": "1890-1930",
+   "topic": "population",
+   "text": "Fayette County peaked at 22,309 people in 1890 and shrank to 20,755 by 1930, while its county seat grew from 5,742 to 8,426: people were leaving the farms for the towns.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s7",
+    "oh-s9"
+   ],
+   "people": [
+    "pI202801327564"
+   ]
+  },
+  {
+   "id": "oh-c12",
+   "place": "fayette-county",
+   "when": "1894-10-17",
+   "topic": "law",
+   "text": "On 17 October 1894 Ohio militia guarding a Black prisoner in the Fayette County Courthouse fired through the doors on a lynch mob, killing five men; Governor McKinley backed the troops, and the bullet holes are still in the courthouse doors.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s9",
+    "oh-s10"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c13",
+   "place": "fayette-county",
+   "when": "1882-1885",
+   "topic": "heritage",
+   "text": "The Fayette County Courthouse in Washington Court House was built between 1882 and 1885 and holds murals by the Ohio painter Archibald M. Willard.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s10"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c14",
+   "place": "fayette-county",
+   "when": "1922-12-01",
+   "topic": "family-context",
+   "text": "Greene and Fayette are neighbouring counties, so the move recorded by the 1922 death in Fayette County was a short one between neighbouring farm counties (Xenia to Washington Court House is about 30 miles).",
+   "confidence": "probable",
+   "sources": [
+    "oh-s7"
+   ],
+   "people": [
+    "pI202801327564"
+   ]
+  },
+  {
+   "id": "oh-c15",
+   "place": "perry-township",
+   "when": "1805-1850",
+   "topic": "migration",
+   "text": "Shelby County's first white settlers, from 1805, 'came from Kentucky, Virginia and New Jersey principally'; German immigrants arrived in large numbers between 1830 and 1850, settling above all in the west and north of the county (McLean township, Botkins, Fort Loramie), while Perry Township in the east kept its old-stock character.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s11"
+   ],
+   "people": [
+    "pI202801328702"
+   ]
+  },
+  {
+   "id": "oh-c16",
+   "place": "perry-township",
+   "when": "1824",
+   "topic": "admin",
+   "text": "Perry Township, in the east of Shelby County on the Logan County line, was organised about 1824; the county history of 1913 calls its soil 'very productive'.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s11",
+    "oh-s12"
+   ],
+   "people": [
+    "pI202801328702"
+   ]
+  },
+  {
+   "id": "oh-c17",
+   "place": "perry-township",
+   "when": "1852-1913",
+   "topic": "economy",
+   "text": "Its village, Pemberton, platted in 1852, was a Big Four railway station seven miles east of Sidney; around 1913 it had about 325 people, two grain elevators and 'a number of wealthy retired farmers'.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s11"
+   ],
+   "people": [
+    "pI202801328702"
+   ]
+  },
+  {
+   "id": "oh-c18",
+   "place": "perry-township",
+   "when": "1830-1913",
+   "topic": "religion",
+   "text": "Perry Township was Baptist and Methodist country: a Baptist church met there from 1830 and reached 206 members in 1893, and the Pemberton Methodist church was organised in 1857.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s11"
+   ],
+   "people": [
+    "pI202801328702"
+   ]
+  },
+  {
+   "id": "oh-c19",
+   "place": "perry-township",
+   "when": "1841-1880",
+   "topic": "economy",
+   "text": "The Miami and Erie Canal reached Shelby County in 1841, but Port Jefferson, at the head of its nine-mile feeder in the township split from Perry in 1826, collapsed once the railways came.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s11",
+    "oh-s13"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c20",
+   "place": "perry-township",
+   "when": "1853",
+   "topic": "migration",
+   "text": "The Bellefontaine and Indiana Railroad, finished in July 1853 and later part of the Big Four, ran through Sidney and the Pemberton station to Bellefontaine, about 20 miles away; this line probably linked the 1883 Perry Township birth with the 1967 death in Bellefontaine.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s14",
+    "oh-s11"
+   ],
+   "people": [
+    "pI202801328702"
+   ]
+  },
+  {
+   "id": "oh-c21",
+   "place": "perry-township",
+   "when": "1880-1920",
+   "topic": "population",
+   "text": "Shelby County barely grew in her childhood years (24,137 people in 1880, 24,663 in 1910), a sign that farm children were leaving.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s13"
+   ],
+   "people": [
+    "pI202801328702"
+   ]
+  },
+  {
+   "id": "oh-c22",
+   "place": "bellefontaine",
+   "when": "1891",
+   "topic": "heritage",
+   "text": "In 1891 George W. Bartholomew, a former hardware-store owner, was allowed to pave an eight-foot strip of Bellefontaine's Main Street with his Portland cement, and in 1893 a block of Court Avenue: it is the oldest concrete street in America, a national civil-engineering landmark since 1976.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s15",
+    "oh-s16"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c23",
+   "place": "bellefontaine",
+   "when": "1890s-1904",
+   "topic": "economy",
+   "text": "In the 1890s the Big Four railroad made Bellefontaine a main terminal and division headquarters with the largest roundhouse between New York and St. Louis; by 1904 one in four people employed in Logan County worked for the railroad.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s17",
+    "oh-s16"
+   ],
+   "people": [
+    "pI202801328702"
+   ]
+  },
+  {
+   "id": "oh-c24",
+   "place": "bellefontaine",
+   "when": "1900-1970",
+   "topic": "population",
+   "text": "Bellefontaine grew from 6,649 people in 1900 to 10,232 in 1950 and 11,424 in 1960, then levelled off (11,255 in 1970); Logan County as a whole had 31,329 people in 1950.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s16",
+    "oh-s18"
+   ],
+   "people": [
+    "pI202801328702",
+    "pI202661020746"
+   ]
+  },
+  {
+   "id": "oh-c25",
+   "place": "bellefontaine",
+   "when": "1955-1983",
+   "topic": "economy",
+   "text": "Diesel locomotives, which needed far less servicing, cut the roundhouse's importance from the late 1950s; through passenger service ended in 1966-71, the roundhouse closed in 1980, and on 18 May 1983 Conrail moved its terminal away to Crestview.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s17",
+    "oh-s16"
+   ],
+   "people": [
+    "pI202801328702",
+    "pI202661020746"
+   ]
+  },
+  {
+   "id": "oh-c26",
+   "place": "bellefontaine",
+   "when": "1950-1969",
+   "topic": "war",
+   "text": "Campbell Hill, Ohio's highest point at 1,549 feet, on the edge of Bellefontaine, was taken over by the federal government in 1950 and from 1951 to 1969 carried a Cold War air-defence radar station of the 664th Aircraft Control and Warning Squadron.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s16",
+    "oh-s54"
+   ],
+   "people": [
+    "pI202661020746"
+   ]
+  },
+  {
+   "id": "oh-c27",
+   "place": "bellefontaine",
+   "when": "1960-1979",
+   "topic": "economy",
+   "text": "As railroading faded, the local economy shifted: the A. J. Miller hearse and ambulance works left in 1960, the Transportation Research Center opened near East Liberty in 1966, and Honda opened its plant between Bellefontaine and Marysville in 1979.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s17"
+   ],
+   "people": [
+    "pI202661020746"
+   ]
+  },
+  {
+   "id": "oh-c28",
+   "place": "goshen-township",
+   "when": "1815-1950",
+   "topic": "admin",
+   "text": "Goshen Township was established around 1815 in the southeast corner of Champaign County, with the village of Mechanicsburg (platted 1814 and named for its many mechanics) at its centre.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s19",
+    "oh-s20"
+   ],
+   "people": [
+    "pI202661020507",
+    "pI202661020615",
+    "pI202661020332"
+   ]
+  },
+  {
+   "id": "oh-c29",
+   "place": "goshen-township",
+   "when": "1950",
+   "topic": "population",
+   "text": "The 1950 census found Mechanicsburg at its all-time peak of 1,920 people, and Champaign County at 26,793, growing again (+6.1%) after losing people from 1900 to 1930.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s20",
+    "oh-s21"
+   ],
+   "people": [
+    "pI202661020507",
+    "pI202661020615",
+    "pI202661020332"
+   ]
+  },
+  {
+   "id": "oh-c30",
+   "place": "goshen-township",
+   "when": "1945-1960",
+   "topic": "economy",
+   "text": "The postwar years were the climax of farm mechanisation in America: tractor production peaked in 1951 at 564,000 machines, and by 1960 almost every farm outside the deep South had one.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s22"
+   ],
+   "people": [
+    "pI202661020507"
+   ]
+  },
+  {
+   "id": "oh-c31",
+   "place": "goshen-township",
+   "when": "1945-1954",
+   "topic": "economy",
+   "text": "The number of horses and mules on American farms fell from 11.6 million in 1945 to 4.1 million in 1954; in Ohio the farms still keeping horses or mules roughly halved between 1950 and 1954 (about 66,900 to 35,600) while farms with tractors rose from about 119,900 to 130,400.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s23",
+    "oh-s24"
+   ],
+   "people": [
+    "pI202661020507"
+   ]
+  },
+  {
+   "id": "oh-c32",
+   "place": "goshen-township",
+   "when": "1950",
+   "topic": "family-context",
+   "text": "The 1950 census occupation transcribed as 'Law Implement Salesman' is most likely 'Farm Implement Salesman', someone selling tractors and machinery in the middle of this boom; the original census image should settle the reading.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s22"
+   ],
+   "people": [
+    "pI202661020507"
+   ]
+  },
+  {
+   "id": "oh-c33",
+   "place": "goshen-township",
+   "when": "1955-1958",
+   "topic": "economy",
+   "text": "The boom did not last: after farmers bought ahead in 1950-51, farm-machinery shipments stayed low in 1955-58 and dealers sat on large stocks of used tractors, a squeeze on implement salesmen; whether it touched this household, and why the son born in 1942 was living in suburban Milford by 1967, is not recorded.",
+   "confidence": "speculative",
+   "sources": [
+    "oh-s55"
+   ],
+   "people": [
+    "pI202661020507",
+    "pI202661020332"
+   ]
+  },
+  {
+   "id": "oh-c34",
+   "place": "goshen-township",
+   "when": "1857",
+   "topic": "heritage",
+   "text": "Mechanicsburg was an Underground Railroad stop: in 1857 villagers sheltered the freedom seeker Addison White against federal marshals, and his freedom was finally bought for about $900.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s20"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c35",
+   "place": "goshen-township",
+   "when": "1938",
+   "topic": "heritage",
+   "text": "In the summer of 1938 the Farm Security Administration photographer Ben Shahn photographed a farm family on their back porch at Mechanicsburg; the negative is in the Library of Congress.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s53"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c36",
+   "place": "missouri",
+   "when": "1900-1930",
+   "topic": "migration",
+   "text": "Rural Missouri was already losing people in 1900-1910, and in the 1920s Missouri was among the handful of states with the heaviest migration losses from farms, as about 600,000 people a year left American farms.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s25"
+   ],
+   "people": [
+    "pI202661020507"
+   ]
+  },
+  {
+   "id": "oh-c37",
+   "place": "missouri",
+   "when": "1930-1940",
+   "topic": "population",
+   "text": "In the Depression decade Missouri grew only 4.3% (to 3,784,664 in 1940), and in 1932 more Americans moved onto farms than left them, a brief reversal before the outflow resumed.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s26",
+    "oh-s25"
+   ],
+   "people": [
+    "pI202661020507"
+   ]
+  },
+  {
+   "id": "oh-c38",
+   "place": "missouri",
+   "when": "1920-1940",
+   "topic": "migration",
+   "text": "Ohio pulled rural migrants: its countryside, which had lost people in 1900-1920, began to regain them in the 1920s, a recovery federal researchers credited to industry, the automobile and electricity.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s25"
+   ],
+   "people": [
+    "pI202661020507"
+   ]
+  },
+  {
+   "id": "oh-c39",
+   "place": "missouri",
+   "when": "c. 1911-1942",
+   "topic": "family-context",
+   "text": "A Missouri-born man of about 1911 came of age as the farm crisis and the Depression pushed young rural Missourians out; he was in Ohio by the time his son was born in December 1942, but when, by what route and why are not recorded.",
+   "confidence": "speculative",
+   "sources": [
+    "oh-s25"
+   ],
+   "people": [
+    "pI202661020507",
+    "pI202661020332"
+   ]
+  },
+  {
+   "id": "oh-c40",
+   "place": "milford",
+   "when": "1796-1982",
+   "topic": "admin",
+   "text": "Milford grew up from 1796 at the first safe ford over the Little Miami River north of the Ohio; it became a village in 1836 and a city in 1982 (some sources say 1983).",
+   "confidence": "probable",
+   "sources": [
+    "oh-s27"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c41",
+   "place": "milford",
+   "when": "1800",
+   "topic": "admin",
+   "text": "Clermont County, founded in 1800, lies entirely inside the Virginia Military District, the same Virginia-settled belt as Fayette County.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s28",
+    "oh-s4"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c42",
+   "place": "milford",
+   "when": "1950-1990",
+   "topic": "population",
+   "text": "Clermont County was swept up in Cincinnati's suburban growth: 42,182 people in 1950, 80,530 in 1960 (+90.9%), 95,725 in 1970 and 128,483 in 1980.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s28"
+   ],
+   "people": [
+    "pI202661020332",
+    "pI38162167797",
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c43",
+   "place": "milford",
+   "when": "1950-1990",
+   "topic": "population",
+   "text": "Milford itself went from 2,450 people in 1950 to 4,130 in 1960, 4,828 in 1970 (the family was there in 1967) and 5,690 in 1990.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s27"
+   ],
+   "people": [
+    "pI202661020332",
+    "pI38162167797",
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c44",
+   "place": "milford",
+   "when": "1961-1980",
+   "topic": "economy",
+   "text": "The I-275 outer belt was built in stages from the early 1960s; it was completed through Miami Township, next to Milford, in 1975, and the whole Ohio part of the beltway by 1980.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s29",
+    "oh-s30"
+   ],
+   "people": [
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c45",
+   "place": "milford",
+   "when": "1867-1985",
+   "topic": "culture",
+   "text": "Milford's public schools date from 1867; the 1968-born son appears in the Milford High School yearbook for 1985, so the family stayed in Milford at least through his teens.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s27"
+   ],
+   "people": [
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c46",
+   "place": "west-milton",
+   "when": "1807-1834",
+   "topic": "admin",
+   "text": "West Milton was first settled on 6 May 1807, named after the poet John Milton, and took its present name with the post office in 1829.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s31"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c47",
+   "place": "west-milton",
+   "when": "1940-2000",
+   "topic": "population",
+   "text": "The village grew from 1,439 people in 1940 to 2,101 in 1950, 3,696 in 1970 and 4,119 in 1980, then levelled off (4,645 in 2000).",
+   "confidence": "documented",
+   "sources": [
+    "oh-s31"
+   ],
+   "people": [
+    "pI202133111867",
+    "pI202133111841"
+   ]
+  },
+  {
+   "id": "oh-c48",
+   "place": "west-milton",
+   "when": "1936-1985",
+   "topic": "culture",
+   "text": "Milton-Union High School, where the daughter appears in the 1985 yearbook, belongs to a district formed in 1936 when the West Milton village schools merged with those of Union Township; it serves West Milton, Laura, Ludlow Falls and Potsdam.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s32"
+   ],
+   "people": [
+    "pI202133111841"
+   ]
+  },
+  {
+   "id": "oh-c49",
+   "place": "west-milton",
+   "when": "1975",
+   "topic": "heritage",
+   "text": "The Stillwater River at West Milton was named Ohio's eighth State Scenic River in 1975, together with Greenville Creek (93 miles in all).",
+   "confidence": "documented",
+   "sources": [
+    "oh-s33"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c50",
+   "place": "west-milton",
+   "when": "2019-05-27",
+   "topic": "disaster",
+   "text": "On 27 May 2019 an EF3 tornado with 140 mph winds crossed State Route 48 about 1.5 miles north of downtown West Milton, tearing roofs off homes along a 10.8-mile path; one person was injured.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s34",
+    "oh-s35"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c51",
+   "place": "tipp-city",
+   "when": "1840-1860",
+   "topic": "economy",
+   "text": "Tipp City was platted in 1840 as Tippecanoe City (after Harrison's 'Tippecanoe' nickname) on the new Miami and Erie Canal; railways in the 1850s and 1860s took the canal trade away, and the dry locks are still visible east of downtown.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s37",
+    "oh-s38"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c52",
+   "place": "tipp-city",
+   "when": "1938",
+   "topic": "admin",
+   "text": "About 1938 the Post Office shortened the name to Tipp City to stop mail going astray to Tippecanoe in northern Ohio.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s37",
+    "oh-s38"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c53",
+   "place": "tipp-city",
+   "when": "1950-2010",
+   "topic": "population",
+   "text": "Tipp City had 3,304 people in 1950, 5,090 in 1970 and 6,027 in 1990, then jumped to 9,221 in 2000 (9,689 in 2010): it grew by half in the 1990s, when the family lived there (1993).",
+   "confidence": "documented",
+   "sources": [
+    "oh-s37"
+   ],
+   "people": [
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c54",
+   "place": "tipp-city",
+   "when": "1960-1993",
+   "topic": "economy",
+   "text": "By the 1990s Tipp City was a bedroom town for Dayton beside the junction of I-75 and I-70; U.S. 25 and then I-75 had brought new building to the old canal town.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s37",
+    "oh-s38",
+    "oh-s50"
+   ],
+   "people": [
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c55",
+   "place": "troy",
+   "when": "1913-03-25",
+   "topic": "disaster",
+   "text": "In the Great Flood of March 1913 the Great Miami River turned much of Troy into 'a gigantic lake'; a railroad embankment held the water south of downtown until citizens cut through it, and relief funds of more than $10,000 were raised.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s46",
+    "oh-s48"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c56",
+   "place": "troy",
+   "when": "1897-1946",
+   "topic": "economy",
+   "text": "The Hobart Electric Manufacturing Company, founded in Troy in 1897, launched the KitchenAid brand of stand mixers in 1919; KitchenAid production moved to Greenville, Ohio, in 1946.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s42",
+    "oh-s43",
+    "oh-s41"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c57",
+   "place": "troy",
+   "when": "1917-1996",
+   "topic": "economy",
+   "text": "Hobart Brothers was incorporated in Troy on 24 March 1917, built its first arc welder in 1925, founded what became the Hobart Institute of Welding Technology, and stayed family-owned until Illinois Tool Works bought it in 1996.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s40",
+    "oh-s41"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c58",
+   "place": "troy",
+   "when": "1923-1947",
+   "topic": "war",
+   "text": "The WACO aircraft company moved to Troy in 1923; in the Second World War it designed the CG-4A troop glider, of which more than 13,900 were built (1,074 in Troy) for the landings in Sicily and Normandy; it stopped production in 1947.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s44",
+    "oh-s45"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c59",
+   "place": "troy",
+   "when": "1958-1970",
+   "topic": "economy",
+   "text": "During the 1960s I-75 replaced U.S. Route 25 as the main road through Miami County, putting Troy and Tipp City within easy commuting distance of Dayton; it was finished through downtown Dayton in 1966.",
+   "confidence": "probable",
+   "sources": [
+    "oh-s50",
+    "oh-s49"
+   ],
+   "people": [
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c60",
+   "place": "troy",
+   "when": "1950-2010",
+   "topic": "population",
+   "text": "Troy grew steadily from 10,661 people in 1950 to 17,186 in 1970, 19,478 in 1990, 21,999 in 2000 and 25,058 in 2010; the family lived there from about 1995 to 2008, and their son was born in 1997.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s39"
+   ],
+   "people": [
+    "pI38162167795",
+    "pI38162167794"
+   ]
+  },
+  {
+   "id": "oh-c61",
+   "place": "dayton",
+   "when": "2010",
+   "topic": "population",
+   "text": "The 2010 census counted 141,527 people in Dayton, little more than half its 1960 peak of about 262,000.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s52"
+   ],
+   "people": [
+    "pI38162167795"
+   ]
+  },
+  {
+   "id": "oh-c62",
+   "place": "dayton",
+   "when": "2019-05-27",
+   "topic": "disaster",
+   "text": "On the night of 27 May 2019 an EF4 tornado (170 mph) tracked 20 miles through Trotwood and northern Dayton, part of 19 tornadoes in the Wilmington NWS area, the largest outbreak in that office's history; only one person was killed directly.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s35",
+    "oh-s36"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c63",
+   "place": "ohio",
+   "when": "1794-1820",
+   "topic": "migration",
+   "text": "Southern and western Ohio were settled largely from the Upland South: the Virginia Military District's settlers 'came disproportionately from Virginia and Kentucky', and the Miami valleys mainly from Pennsylvania and the Upper South, while New Englanders filled the Western Reserve in the northeast after 1813.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s51"
+   ],
+   "people": [
+    "pI202801327559"
+   ]
+  },
+  {
+   "id": "oh-c64",
+   "place": "ohio",
+   "when": "1800-1820",
+   "topic": "population",
+   "text": "Ohio became a state in March 1803; its population rose from 42,159 in 1800 to 230,760 in 1810 and 581,434 in 1820.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s51"
+   ],
+   "people": []
+  },
+  {
+   "id": "oh-c65",
+   "place": "ohio",
+   "when": "1784-1794",
+   "topic": "law",
+   "text": "The Virginia Military District, about 4.2 million acres between the Little Miami and Scioto rivers, was kept back by Virginia in 1784 to pay its Revolutionary War veterans in land, and opened for settlement in 1794.",
+   "confidence": "documented",
+   "sources": [
+    "oh-s4"
+   ],
+   "people": []
+  }
+ ],
+ "world": [
+  {
+   "date": "1891",
+   "scope": "region",
+   "text": "George Bartholomew lays the first concrete paving strip on Main Street in Bellefontaine; a block of Court Avenue follows in 1893.",
+   "sources": [
+    "oh-s15"
+   ]
+  },
+  {
+   "date": "1894-10-17",
+   "scope": "region",
+   "text": "Ohio militia fire on a lynch mob at the Fayette County Courthouse in Washington Court House, killing five.",
+   "sources": [
+    "oh-s9"
+   ]
+  },
+  {
+   "date": "1913-03-25",
+   "scope": "region",
+   "text": "Dayton's levees fail in the Great Flood; Troy, Piqua and the whole Great Miami valley are under water, with more than 360 dead.",
+   "sources": [
+    "oh-s48",
+    "oh-s47"
+   ]
+  },
+  {
+   "date": "1917-03-24",
+   "scope": "region",
+   "text": "Hobart Brothers is incorporated in Troy, Ohio; its first arc welder follows in 1925.",
+   "sources": [
+    "oh-s40"
+   ]
+  },
+  {
+   "date": "1956",
+   "scope": "country",
+   "text": "The Federal-Aid Highway Act starts the Interstate system; I-75 and I-275 follow through the Miami Valley and around Cincinnati.",
+   "sources": [
+    "oh-s49"
+   ]
+  },
+  {
+   "date": "1974-04-03",
+   "scope": "region",
+   "text": "An F5 tornado destroys much of Xenia, killing 34; the Super Outbreak kills 335 in 13 states.",
+   "sources": [
+    "oh-s6"
+   ]
+  },
+  {
+   "date": "1983-05-18",
+   "scope": "region",
+   "text": "Conrail moves its terminal from Bellefontaine to Crestview, ending Bellefontaine's century as a railroad division town.",
+   "sources": [
+    "oh-s17"
+   ]
+  },
+  {
+   "date": "2019-05-27",
+   "scope": "region",
+   "text": "Memorial Day tornado outbreak: 21 tornadoes in Ohio, including an EF4 through Trotwood and Dayton and an EF3 at West Milton.",
+   "sources": [
+    "oh-s35",
+    "oh-s34"
+   ]
+  }
+ ],
+ "sources": {
+  "oh-s1": {
+   "kind": "dataset",
+   "author": "Wikipedia contributors (U.S. Census Bureau decennial counts)",
+   "title": "Greene County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Greene_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Historical population table: 1850 21,946; 1880 31,649; 1890 29,820; 1900 31,613; 1910 29,733; 1920 31,221; 1930 33,259. Formed 1803, named for Gen. Nathanael Greene."
+  },
+  "oh-s2": {
+   "kind": "book",
+   "author": "Committee of the Home Coming Association",
+   "title": "Greene County, Ohio, 1803-1908",
+   "where": "Xenia: Aldine Publishing House (transcription on Ohio Genealogy Express)",
+   "year": "1908",
+   "url": "https://ohiogenealogyexpress.com/greene/greeneco_1908_hist/greeneco_1908_pg_032_OriginalSketch.htm",
+   "accessed": "2026-12-17",
+   "note": "p. 33: 'That part of the county lying west of the Little Miami is a part of the original Symmes Purchase'; the Virginia Military Reservation 'had already drawn to this locality a considerable number of Revolutionary veterans'; p. 34: tract 'surveyed by Nathaniel Massie in 1794'."
+  },
+  "oh-s3": {
+   "kind": "book",
+   "author": "M. A. Broadstone (ed.)",
+   "title": "History of Greene County, Ohio: its people, industries and institutions, vol. 1",
+   "where": "Indianapolis: B. F. Bowen (Internet Archive historyofgreenec01broa)",
+   "year": "1918",
+   "url": "https://archive.org/details/historyofgreenec01broa",
+   "accessed": "2026-12-17",
+   "note": "pp. 119-120: settlers after 1812 'came chiefly from Pennsylvania and Virginia after they had spent a few years in Kentucky'; p. 170: 'The first settlers of Greene county were from Kentucky... Most of the people who settled Greene county originally came from Virginia'; pp. 405-406: farms bought by grandfathers at $1.25 an acre now worth $125; oxen used until the Civil War; multi-row cultivator in the 1870s, then the riding plow."
+  },
+  "oh-s4": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing Knepper, The Official Ohio Lands Book, 2002, p. 19)",
+   "title": "Virginia Military District",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Virginia_Military_District",
+   "accessed": "2026-12-17",
+   "note": "About 4.2 million acres between the Little Miami and Scioto rivers; opened for settlement 1794; counties wholly included: Adams, Brown, Clinton, Clermont, Highland, Fayette, Madison, Union; partly: ... Greene, Champaign, Logan..."
+  },
+  "oh-s5": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing Dyer, Compendium of the War of the Rebellion, 1908)",
+   "title": "74th Ohio Infantry Regiment",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/74th_Ohio_Infantry_Regiment",
+   "accessed": "2026-12-17",
+   "note": "Organized at Xenia beginning 5 Oct 1861; mustered in 27 Mar 1862; Stones River, Chickamauga, Atlanta, March to the Sea; mustered out 11 Jul 1865; 53 killed or mortally wounded, 107 died of disease. Regimental history: Ira S. Owens, Greene County Soldiers in the Late War (1884), Internet Archive greenecountysold00owen."
+  },
+  "oh-s6": {
+   "kind": "web",
+   "author": "National Weather Service, Wilmington OH",
+   "title": "The April 3, 1974 Tornado Outbreak",
+   "where": "weather.gov/iln",
+   "year": "2024",
+   "url": "https://www.weather.gov/iln/19740403",
+   "accessed": "2026-12-17",
+   "note": "Xenia F5 touched down near Lower Bellbrook Road about 4:33 pm, entered central Xenia about 4:40 pm; 34 deaths; outbreak of 148 tornadoes in 13 states, 335 deaths."
+  },
+  "oh-s7": {
+   "kind": "dataset",
+   "author": "Wikipedia contributors (U.S. Census Bureau decennial counts)",
+   "title": "Fayette County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Fayette_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Formed 1 Mar 1810 from Highland and Ross counties, named for Lafayette. Population 1880 20,364; 1890 22,309; 1900 21,725; 1910 21,744; 1920 21,518; 1930 20,755. Adjacent counties include Greene (west)."
+  },
+  "oh-s8": {
+   "kind": "book",
+   "author": "Frank M. Allen",
+   "title": "History of Fayette County, Ohio: her people, industries and institutions",
+   "where": "Indianapolis: B. F. Bowen (Internet Archive historyoffayette00alle)",
+   "year": "1914",
+   "url": "https://archive.org/details/historyoffayette00alle",
+   "accessed": "2026-12-17",
+   "note": "pp. 80-81: in winter 1787 two Kentucky surveyors explored 'this Virginia reservation'; 'the pioneer surveyor in the district of Fayette county was Nathaniel Massie'; pp. 84-88: first settlers listed mostly from Kentucky and Virginia; p. 131: 1910 census: 1,846 farms, 1,080 owner-operated, 742 tenant-operated; average 135 acres, $84.93 an acre; corn 3,841,506 bu; wheat 792,023 bu; swine 93,560; 'Corn and live stock... together with the immense droves of hogs... the source of this county's great wealth'."
+  },
+  "oh-s9": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Washington Court House, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Washington_Court_House,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "1894 riot: crowd gathered 16 Oct 1894 to lynch a Black prisoner; Gov. McKinley sent the militia; on 17 Oct Col. Alonzo B. Coit ordered troops to fire through the doors, killing five men; bullet holes remain in the southeast doors. 'Court House' suffix from Virginian usage. Population 1880 3,798; 1890 5,742; 1910 7,277; 1920 7,962; 1930 8,426."
+  },
+  "oh-s10": {
+   "kind": "web",
+   "author": "Ohio History Connection (Remarkable Ohio)",
+   "title": "Historical marker 1-24: Fayette County Court House - Archibald M. Willard Murals / Washington Court House Riot of 1894",
+   "where": "remarkableohio.org",
+   "year": "n.d.",
+   "url": "https://remarkableohio.org/marker/1-24-fayette-county-court-house-archibald-m-willard-murals-washington-court-house-riot-of-1894/",
+   "accessed": "2026-12-17",
+   "note": "Marker title read; full text not retrieved (hmdb.org refused automated access). Commons photo description: courthouse built 1882-1885."
+  },
+  "oh-s11": {
+   "kind": "book",
+   "author": "A. B. C. Hitchcock",
+   "title": "History of Shelby County, Ohio, and representative citizens",
+   "where": "Chicago: Richmond-Arnold (Internet Archive historyofshelbyc00hitc)",
+   "year": "1913",
+   "url": "https://archive.org/details/historyofshelbyc00hitc",
+   "accessed": "2026-12-17",
+   "note": "p. 21: settlers 'came from Kentucky, Virginia and New Jersey principally'; 'From 1830 to 1850 there was a large immigration from Germany'; French settlers in the west of the county. p. 84: 'McLean township... has a large German element of excellent farmers'; German Catholic congregations at Botkins (p. 346) and Fort Loramie (p. 363). p. 83: 'Perry township was organized about 1824 and has a very productive soil. Pemberton, a small village, which is a station on the Big Four railway, seven miles east of Sidney, is its largest town'; Port Jefferson, 'at the head of the feeder, nine miles in length, of the Miami and Erie canal... collapsed upon [the railways'] advent'. pp. 378-379: Pemberton platted 1852 (64 lots); 'population is about 325, and includes a number of wealthy retired farmers'; two grain elevators; Baptist church in the township since 1830, peak 206 members in 1893."
+  },
+  "oh-s12": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Perry Township, Shelby County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Perry_Township,_Shelby_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Eastern Shelby County; borders Miami Township (Logan County) to the northeast and Adams Township (Champaign County) to the southeast; 28.1 sq mi; Pemberton and Pasco; 982 people in 2020."
+  },
+  "oh-s13": {
+   "kind": "dataset",
+   "author": "Wikipedia contributors (citing Hitchcock 1913 and U.S. Census)",
+   "title": "Shelby County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Shelby_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Formed 1819 from Miami County; Miami and Erie Canal reached the county 1841 and linked it to Lake Erie by 1845; Minster and New Bremen went to Auglaize County 1848. Population 1880 24,137; 1890 24,707; 1900 24,625; 1910 24,663; 1920 25,923."
+  },
+  "oh-s14": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Bellefontaine Railway (Bellefontaine and Indiana Railroad)",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Bellefontaine_Railway",
+   "accessed": "2026-12-17",
+   "note": "The Bellefontaine and Indiana line ran from the Indiana border (Union City) through Versailles and Sidney to Bellefontaine and on toward Cleveland; construction 1852, finished July 1853; later CC&I, Big Four, New York Central."
+  },
+  "oh-s15": {
+   "kind": "web",
+   "author": "American Society of Civil Engineers",
+   "title": "First Concrete Pavement (National Historic Civil Engineering Landmark)",
+   "where": "asce.org",
+   "year": "n.d.",
+   "url": "https://asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/first-concrete-pavement",
+   "accessed": "2026-12-17",
+   "note": "George W. Bartholomew, 'a former hardware-store owner and part-time druggist', got leave in 1891 to 'pave an eight-foot-wide strip of Main Street'; 'Two years later' (1893) a block of Court Avenue; prize at Chicago World's Fair 1893; landmark ceremony 1976."
+  },
+  "oh-s16": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Bellefontaine, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Bellefontaine,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Population 1900 6,649; 1910 8,238; 1920 9,336; 1940 9,808; 1950 10,232; 1960 11,424; 1970 11,255. Campbell Hill, highest point in Ohio, given to the U.S. government in 1950; 664th Aircraft Control and Warning Squadron from 1951, base closed 1969. NYC Southwestern Limited ran until 1966, last passenger train 1971. Big Four terminal closed 1983."
+  },
+  "oh-s17": {
+   "kind": "web",
+   "author": "Logan County Historical Society",
+   "title": "Railroad and Industry",
+   "where": "loganhistory.org",
+   "year": "n.d.",
+   "url": "https://www.loganhistory.org/railroad-and-industry",
+   "accessed": "2026-12-17",
+   "note": "Big Four made Bellefontaine a main terminal in the 1890s; 'its largest roundhouse between New York and St. Louis'; coal dock, car shops, division headquarters; 'By 1904, one in four people employed in Logan County worked for the railroad'; diesels lessened its importance late 1950s-early 1960s; 'The roundhouse closed its doors in 1980'; on May 18, 1983 Conrail moved its terminal to Crestview; A. J. Miller Co. (hearses and ambulances, founded 1853) left Bellefontaine 1960; Honda plant 1979."
+  },
+  "oh-s18": {
+   "kind": "dataset",
+   "author": "Wikipedia contributors (U.S. Census Bureau)",
+   "title": "Logan County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Logan_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Population 1880 26,267; 1900 30,420; 1920 30,104; 1930 28,981; 1950 31,329; 1960 34,803; 1970 35,072."
+  },
+  "oh-s19": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing The History of Champaign County, Ohio, W. H. Beers 1881, p. 593)",
+   "title": "Goshen Township, Champaign County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Goshen_Township,_Champaign_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Southeastern corner of Champaign County, 37.6 sq mi; established around 1815 from Union Township; 'The village of Mechanicsburg is located in the center of the township.'"
+  },
+  "oh-s20": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Mechanicsburg, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Mechanicsburg,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Platted 1814, named because many settlers 'worked as mechanics'; Udney Hyde and the Addison White rescue (1857). Population 1930 1,424; 1940 1,653; 1950 1,920 (peak); 1960 1,810; 1970 1,686."
+  },
+  "oh-s21": {
+   "kind": "dataset",
+   "author": "Wikipedia contributors (U.S. Census Bureau)",
+   "title": "Champaign County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Champaign_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Population 1900 26,642; 1930 24,103; 1940 25,258; 1950 26,793 (+6.1%); 1960 29,714."
+  },
+  "oh-s22": {
+   "kind": "paper",
+   "author": "William J. White",
+   "title": "Economic History of Tractors in the United States",
+   "where": "EH.Net Encyclopedia, Economic History Association",
+   "year": "2008",
+   "url": "https://eh.net/encyclopedia/economic-history-of-tractors-in-the-united-states/",
+   "accessed": "2026-12-17",
+   "note": "'The peak year of tractor production was 1951, during which 564,000 units were made'; by 1960 'the process of technological diffusion was essentially complete' outside the deep South; 24 million horses and mules on farms in 1910."
+  },
+  "oh-s23": {
+   "kind": "census",
+   "author": "U.S. Bureau of the Census",
+   "title": "U.S. Census of Agriculture 1954, vol. 3 pt. 4: A Graphic Summary (Charts and maps)",
+   "where": "Washington: GPO; scan at agcensus.library.cornell.edu / USDA NASS",
+   "year": "1956",
+   "url": "https://agcensus.library.cornell.edu/wp-content/uploads/1954-Agriculture_1954_A_Graphic_Summary-CHARTS_AND_MAPS-1087-Table-62.pdf",
+   "accessed": "2026-12-17",
+   "note": "Read from search-index text of the scan (the PDF refused direct download): 'Between 1945 and 1954, the number of horses and mules on farms declined from 11.6 million to 4.1 million head'; farms reporting tractors and no horses or mules rose from 4% (1940) to 38% (1954). Check against the scan."
+  },
+  "oh-s24": {
+   "kind": "census",
+   "author": "U.S. Bureau of the Census",
+   "title": "U.S. Census of Agriculture 1954, Ohio (state and state economic area tables)",
+   "where": "scan at agcensus.library.cornell.edu",
+   "year": "1956",
+   "url": "https://agcensus.library.cornell.edu/wp-content/uploads/1954-Ohio-CHAPTER_C_-_STATISTICS_FOR_STATE_ECONOMIC_AREAS-981-Table-08.pdf",
+   "accessed": "2026-12-17",
+   "note": "OCR text seen in search index only: Ohio farms reporting tractors 130,402 (1954) vs 119,907 (1950); farms reporting horses and/or mules 35,608 (1954) vs 66,876 (1950). Verify on the scan."
+  },
+  "oh-s25": {
+   "kind": "book",
+   "author": "C. E. Lively and Conrad Taeuber",
+   "title": "Rural Migration in the United States (WPA Research Monograph XIX)",
+   "where": "Works Progress Administration, Division of Research (FRASER, Federal Reserve Bank of St. Louis)",
+   "year": "1939",
+   "url": "https://fraser.stlouisfed.org/title/rural-migration-united-states-6704/fulltext",
+   "accessed": "2026-12-17",
+   "note": "p. 5: band of rural loss 1900-1910 'from Missouri to central Minnesota'; p. 12: Ohio's rural population tended to recover in the 1920s with industry, the automobile and electricity; p. 14: rural-farm population lost an estimated 6.08 million to migration 1920-1930; p. 19 n. 16: Missouri and Ohio among states with heavy rural-farm migration losses 1920-1930; p. 25: net movement from farms about 600,000 a year in the 1920s, and in 1932 more people moved to farms than left them; p. XVI: 1930-32 back-to-the-farm movement."
+  },
+  "oh-s26": {
+   "kind": "web",
+   "author": "Missouri Secretary of State, State Archives",
+   "title": "1940 Census Fun Facts",
+   "where": "sos.mo.gov",
+   "year": "n.d.",
+   "url": "https://sos.mo.gov/records/archives/census/pages/census1940_funfacts",
+   "accessed": "2026-12-17",
+   "note": "'With 3,784,664 people, Missouri was the 10th largest state in 1940'; growth 'dropped to 4.3 percent between 1930 and 1940' from 6.6 percent the decade before; City of St. Louis declined 0.7%."
+  },
+  "oh-s27": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing Critchell, Bridge to the Past: A History of Milford, Ohio, 2001)",
+   "title": "Milford, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Milford,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Settled 1796 at the confluence of the Little Miami and East Fork, the 'first safe ford' north of the Ohio; village 1836; city 1982 (other sources: 1983); schools organized 1867. Population 1940 2,140; 1950 2,450; 1960 4,130; 1970 4,828; 1980 5,232; 1990 5,690."
+  },
+  "oh-s28": {
+   "kind": "dataset",
+   "author": "Wikipedia contributors (U.S. Census Bureau)",
+   "title": "Clermont County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Clermont_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Founded 6 Dec 1800 within the Virginia Military District. Population 1940 34,109; 1950 42,182; 1960 80,530 (+90.9%); 1970 95,725; 1980 128,483 (+34.2%); 1990 150,187."
+  },
+  "oh-s29": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Miami Township, Clermont County, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Miami_Township,_Clermont_County,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "'Interstate 275 was completed in 1975 through the middle of the community'; Milford lies partly within the township's southwest; 43,943 people in 2020."
+  },
+  "oh-s30": {
+   "kind": "web",
+   "author": "Interstate-Guide (citing Simpson 1998)",
+   "title": "Interstate 275 - Cincinnati, Ohio Beltway",
+   "where": "interstate-guide.com",
+   "year": "n.d.",
+   "url": "https://www.interstate-guide.com/i-275-cincinnati/",
+   "accessed": "2026-12-17",
+   "note": "'Some portions of Interstate 275 in Ohio were opened by 1961'; northern arc Forest Park-Montgomery opened 1968; 'The beltway was fully completed in the Buckeye State by 1980.'"
+  },
+  "oh-s31": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing Harbaugh, Centennial History of Troy, Piqua and Miami County, 1909)",
+   "title": "West Milton, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/West_Milton,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "'The first settlement at West Milton was made by Joseph Evans on May 6th, 1807'; named after the poet John Milton; post office Milton 1824, West Milton 1829. Population 1940 1,439; 1950 2,101; 1960 2,972; 1970 3,696; 1980 4,119; 2000 4,645."
+  },
+  "oh-s32": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Milton-Union High School",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Milton-Union_High_School",
+   "accessed": "2026-12-17",
+   "note": "District 'formed in 1936 when the Milton Village District and Union Township District merged'; building of 1938; serves West Milton, Laura, Ludlow Falls, Potsdam and part of Union Township; Southwestern Rivers Conference 1982-2000."
+  },
+  "oh-s33": {
+   "kind": "web",
+   "author": "Miami Conservancy District",
+   "title": "Stillwater River & Greenville Creek Water Trail",
+   "where": "mcdwater.org",
+   "year": "n.d.",
+   "url": "https://www.mcdwater.org/river-fun/stillwater-river-greenville-creek",
+   "accessed": "2026-12-17",
+   "note": "Named 'Ohio's 8th Scenic River' in 1975: 58 miles of the Stillwater and 35 of Greenville Creek; West Milton Municipal Park is an access point; Ludlow Falls on Ludlow Creek."
+  },
+  "oh-s34": {
+   "kind": "web",
+   "author": "National Weather Service, Wilmington OH",
+   "title": "Tornado near West Milton, OH - May 27, 2019",
+   "where": "weather.gov/iln",
+   "year": "2019",
+   "url": "https://www.weather.gov/iln/20190527_westmilton",
+   "accessed": "2026-12-17",
+   "note": "EF3, 140 mph; 10.8-mile path, up to 0.75 mile wide; 10:25-10:44 pm EDT; from Darke County past Laura, crossed State Route 48 about 1.5 miles north of downtown West Milton; 1 injury, 0 deaths."
+  },
+  "oh-s35": {
+   "kind": "paper",
+   "author": "Andrew Hatzos",
+   "title": "Tornado Outbreak on Memorial Day 2019 (poster)",
+   "where": "National Weather Service Wilmington OH (NWA)",
+   "year": "2019",
+   "url": "https://www.weather.gov/media/iln/research/2019_NWA_AH.pdf",
+   "accessed": "2026-12-17",
+   "note": "'the largest outbreak in the history of the NWS forecast office in Wilmington, Ohio, with 19 tornadoes'; 21 tornadoes in Ohio; 'only one direct fatality'; Trotwood-Dayton tornado rated EF4 (170 mph), 10:41-11:13 pm, 20.0 miles; 37 tornado warnings; photo: EF3 destroyed a home near West Milton."
+  },
+  "oh-s36": {
+   "kind": "web",
+   "author": "National Weather Service, Wilmington OH",
+   "title": "May 27, 2019 tornado outbreak: list of tornadoes",
+   "where": "weather.gov/iln",
+   "year": "2019",
+   "url": "https://www.weather.gov/iln/20190527",
+   "accessed": "2026-12-17",
+   "note": "Lists EF4 Trotwood; EF3 Beavercreek area, Celina, West Milton; EF0 south of Troy and Elizabeth Township (Miami County)."
+  },
+  "oh-s37": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing Darbee and Recchie, Tipp City Historic Preservation Plan, 2006)",
+   "title": "Tipp City, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Tipp_City,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Tippecanoe City platted 1840 by John Clark along the Miami and Erie Canal; dry canal locks east of downtown; railroads in the 1850s-60s ended the canal trade; merged with Hyattsville; name shortened by the Post Office, on postal maps c. 1938; near the I-75/I-70 interchange. Population 1950 3,304; 1960 4,267; 1970 5,090; 1980 5,595; 1990 6,027; 2000 9,221; 2010 9,689."
+  },
+  "oh-s38": {
+   "kind": "web",
+   "author": "Tipp City Area Arts Council / Visit Tipp City",
+   "title": "A Brief History of Tipp City, Ohio",
+   "where": "visittippcity.org",
+   "year": "n.d.",
+   "url": "https://visittippcity.org/history",
+   "accessed": "2026-12-17",
+   "note": "'Tippecanoe City was founded in 1840 along the developing Miami and Erie Canal'; Postal Service shortened the name to avoid confusion with a town in northern Ohio; US 25 and I-75 'brought construction and vibrancy back to the town'."
+  },
+  "oh-s39": {
+   "kind": "dataset",
+   "author": "Wikipedia contributors (U.S. Census Bureau)",
+   "title": "Troy, Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Troy,_Ohio",
+   "accessed": "2026-12-17",
+   "note": "Platted c. 1807; Overfield Tavern 1808; Hobart Welded Steel Houses (16 survive, NRHP). Population 1900 5,881; 1930 8,675; 1950 10,661; 1960 13,685; 1970 17,186; 1980 19,008; 1990 19,478; 2000 21,999; 2010 25,058; 2020 26,305."
+  },
+  "oh-s40": {
+   "kind": "web",
+   "author": "Hobart Brothers Company",
+   "title": "Hobart Brothers Company Celebrates 100th Anniversary",
+   "where": "hobartbrothers.com",
+   "year": "2017",
+   "url": "https://www.hobartbrothers.com/news-events/hobart-brothers-company-celebrates-100th-anniversary/",
+   "accessed": "2026-12-17",
+   "note": "Incorporated 24 March 1917 by C. C. Hobart, his wife and three sons; 'introduced its first arc welder in 1925'; Hobart Trade School (now Hobart Institute of Welding Technology); family owned until 1996, when Illinois Tool Works acquired it."
+  },
+  "oh-s41": {
+   "kind": "newspaper",
+   "author": "Dayton Daily News",
+   "title": "Hobart closing in on 100 years",
+   "where": "Dayton Daily News (projects.daytondailynews.com)",
+   "year": "2016",
+   "url": "https://projects.daytondailynews.com/reports/hobart/",
+   "accessed": "2026-12-17",
+   "note": "1897: C. C. Hobart founded what became Hobart Corp. in Troy; 1917 Hobart Brothers founded, first making generators, office equipment, compressors; 1925 first welder; 1940 welding institute separated; ITW acquired the companies in the 1990s; 586 workers in Troy and Piqua."
+  },
+  "oh-s42": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Hobart Corporation",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Hobart_Corporation",
+   "accessed": "2026-12-17",
+   "note": "'founded in 1897 as the Hobart Electric Manufacturing Company in Troy, Ohio'; reorganized as Hobart Manufacturing 1913; KitchenAid division formed 1919, sold to Whirlpool 1986; Dart & Kraft 1981; Premark; ITW 1999."
+  },
+  "oh-s43": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "KitchenAid",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/KitchenAid",
+   "accessed": "2026-12-17",
+   "note": "Brand started by Hobart Manufacturing in 1919 (C-10 in 1918, home H-5 in 1922; sources differ); production moved to Greenville, Ohio in 1946; sold to Whirlpool 1986."
+  },
+  "oh-s44": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Waco Aircraft Company",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Waco_Aircraft_Company",
+   "accessed": "2026-12-17",
+   "note": "'In the spring of 1923 this became the Advance Aircraft Company in Troy, Ohio'; renamed Waco Aircraft Company 1929 (Aviation, 15 Jun 1929); 'Waco ceased operations in 1947'."
+  },
+  "oh-s45": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing National Museum of the USAF fact sheet 'Waco CG-4A Hadrian')",
+   "title": "Waco CG-4",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Waco_CG-4",
+   "accessed": "2026-12-17",
+   "note": "'The glider was designed by the Waco Aircraft Company'; more than 13,900 CG-4As delivered by sixteen prime contractors; Waco's Troy plant built 1,074; used in Sicily (July 1943) and Normandy (6 June 1944)."
+  },
+  "oh-s46": {
+   "kind": "web",
+   "author": "Miami Conservancy District",
+   "title": "Levees - Troy",
+   "where": "mcdwater.org",
+   "year": "n.d.",
+   "url": "https://mcdwater.org/flood-protection/levees-troy",
+   "accessed": "2026-12-17",
+   "note": "1913: floodwater covered much of the town, 'a gigantic lake'; a railroad embankment trapped water south of downtown until citizens cut it; relief committee raised 'more than $10,000'. MCD maintains 3.5 miles of levee and 2.2 miles of improved channel in Troy."
+  },
+  "oh-s47": {
+   "kind": "web",
+   "author": "Miami Conservancy District",
+   "title": "Great Flood of 1913 in Dayton and the Miami Valley",
+   "where": "mcdwater.org",
+   "year": "n.d.",
+   "url": "https://mcdwater.org/about-mcd/history-the-great-flood-of-1913",
+   "accessed": "2026-12-17",
+   "note": "Nine to 11 inches of rain in three days across the Great Miami watershed in March 1913; more than 360 people died in the Miami Valley."
+  },
+  "oh-s48": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Great Dayton Flood",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Great_Dayton_Flood",
+   "accessed": "2026-12-17",
+   "note": "Flood 21-26 March 1913; Dayton's south-side levees failed at 8:00 am on 25 March; Troy, Piqua and Hamilton also flooded; Miami Conservancy District formed 1915, dams built 1918-1922."
+  },
+  "oh-s49": {
+   "kind": "thesis",
+   "author": "Nathalie Wright",
+   "title": "Historic Context (Ohio Modern: Dayton survey, 1940-1970)",
+   "where": "Ohio History Connection, State Historic Preservation Office (rp-23)",
+   "year": "c. 2010",
+   "url": "https://www.ohiohistory.org/wp-content/uploads/2022/01/rp-23.pdf",
+   "accessed": "2026-12-17",
+   "note": "PDF p. 26: 'The Federal Aid Highway Act, passed in 1956, began... the new interstate system'; p. 35: 'Interstate 75 was completed in sections through the early 1960s, and finally completed through downtown from I-70, 10 miles north to south of the city in 1966'."
+  },
+  "oh-s50": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Interstate 75 in Ohio",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Interstate_75_in_Ohio",
+   "accessed": "2026-12-17",
+   "note": "'I-75 in Ohio was built through the 1960s, supplanting U.S. Route 25'; US 25 designation removed from Ohio by 1974."
+  },
+  "oh-s51": {
+   "kind": "book",
+   "author": "Donald J. Ratcliffe",
+   "title": "Ohio (entry)",
+   "where": "Encyclopedia of the New American Nation (Encyclopedia.com)",
+   "year": "2006",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ohio-0",
+   "accessed": "2026-12-17",
+   "note": "Settlers of the Virginia Military District 'came disproportionately from Virginia and Kentucky'; Scioto, Muskingum and Miami valleys settled mainly from Pennsylvania and the Upper South; after 1813 'New Englanders now flooded into northeastern Ohio'; statehood March 1803; population 1800 42,159; 1810 230,760; 1820 581,434."
+  },
+  "oh-s52": {
+   "kind": "census",
+   "author": "U.S. Census Bureau",
+   "title": "QuickFacts: Dayton city, Ohio",
+   "where": "census.gov",
+   "year": "2025",
+   "url": "https://www.census.gov/quickfacts/daytoncityohio",
+   "accessed": "2026-12-17",
+   "note": "Population, Census, April 1, 2010: 141,527; 2020: 137,644. 1960 peak of about 262,000 from secondary sources (Dayton Daily News: 'about 260,000')."
+  },
+  "oh-s53": {
+   "kind": "image",
+   "author": "Ben Shahn (Farm Security Administration)",
+   "title": "On the back porch of the Thaxton farmhouse, Mechanicsburg, Ohio",
+   "where": "Library of Congress, FSA/OWI collection, LCCN 2017731650 (via Wikimedia Commons)",
+   "year": "1938",
+   "url": "https://commons.wikimedia.org/wiki/File:On_the_back_porch_of_the_Thaxton_farmhouse,_Mechanicsburg,_Ohio_LCCN2017731650.tif",
+   "accessed": "2026-12-17",
+   "note": "35 mm nitrate negative, summer 1938; public domain."
+  },
+  "oh-s54": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Campbell Hill (Ohio)",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Campbell_Hill_(Ohio)",
+   "accessed": "2026-12-17",
+   "note": "1,549.09 ft (472.16 m), highest point in Ohio; summit occupied by the Ohio Hi-Point Career Center (search-result text)."
+  },
+  "oh-s55": {
+   "kind": "paper",
+   "author": "U.S. Department of Agriculture, Agricultural Marketing Service",
+   "title": "Farm machinery and equipment (Statistical Bulletin 258)",
+   "where": "USDA AMS (AgEcon Search record 153619)",
+   "year": "c. 1960",
+   "url": "https://ageconsearch.umn.edu/record/153619/files/sb258.pdf",
+   "accessed": "2026-12-17",
+   "note": "Full text refused automated access; read only in a search-engine excerpt: from 1945 to 1959 the average number of tractors per U.S. farm rose from 0.4 to 1; domestic shipments of farm machinery in 1955-58 were low, partly because of advance buying in 1950 and 1951 and large stocks of used tractors in dealers' hands. Verify on the document."
+  }
+ },
+ "open_questions": [
+  "Perry Township as the 1883 birthplace carries the family's own '?'. Shelby County probate court birth registers (kept 1867-1908; FamilySearch catalog, search by place) and the 1900 census would confirm or correct it. A name search needs the family's consent.",
+  "The 1950 Goshen Township occupation 'Law Implement Salesman' should be checked on the original 1950 census sheet (NARA 1950 census site). If it reads 'Farm Implement', which Mechanicsburg or Urbana dealer employed him (Champaign County directories, Champaign County Library, Urbana Daily Citizen)?",
+  "The 1950 index gives the wife's birth year as about 1897, which would make her about 45 when the son was born in December 1942. An age misread on the census image (for example 33 read as 53) is possible.",
+  "When and how did the Missouri-born head (b. ~1911) reach Ohio? The 1940 census (place lived in 1935), WWII draft registration (1940-42) and his Social Security application would show it, but all are searched by name and need the family's agreement.",
+  "Did the Greene County couple (b. 1846 and 1850) move to Fayette County as farm owners or as tenants? The 1880-1920 censuses and Fayette County deed indexes (courthouse, Washington Court House) would show it. Did the husband (b. 1846) serve in a Greene County Civil War regiment such as the 74th or 110th OVI? Roster search by name, with consent.",
+  "When were I-75 through Miami County and the Clermont County section of I-275 opened? ODOT's historical opening records or the Troy Daily News / Cincinnati Enquirer of the day have the exact dates. AARoads refused automated access.",
+  "Troy and Tipp City in 1913: the town death tolls and water depths are in the Troy Historical Society's book 'Troy and the Great Flood of 1913' and the Miami Conservancy District's 1913 depth maps.",
+  "What drew the 1968-born man from Milford (Clermont County) to Tipp City and Troy by 1993: work along I-75, or his wife's family? If his wife is the Milton-Union 1985 student from West Milton, the move would follow her home county. The family file does not say, so the family should confirm.",
+  "When did the 1941-born man move from Pittsburgh to West Milton (before 1985), and for which employer? The Pittsburgh cluster covers the push. Dayton-area hiring (GM, NCR, Wright-Patterson, Hobart) is the likely pull, but this is not documented."
+ ],
+ "images": [
+  [
+   "xenia-detroit-st-1913",
+   "File:Looking North on Detroit St. from Second St., Xenia, O. - DPLA - 58153825045f96a99e49c1ef1ecd195b (page 1).jpg",
+   "Public domain",
+   "Colourised postcard of Detroit Street, Xenia, with a trolley and horse-drawn vehicles, c. 1913"
+  ],
+  [
+   "xenia-courthouse-1908",
+   "File:County Court House, Xenia, Ohio - DPLA - 54963afcd6a4208298035cc07e025761 (page 1).jpg",
+   "Public domain",
+   "Greene County Courthouse, Xenia, colour postcard, 1908"
+  ],
+  [
+   "fayette-courthouse",
+   "File:Fayette County Courthouse — Washington Court House, Ohio.jpg",
+   "CC BY-SA 4.0 (Christopher L. Riley)",
+   "Fayette County Courthouse (1882-85), Washington Court House, photo 2014"
+  ],
+  [
+   "court-avenue",
+   "File:Court Avenue in Bellefontaine.jpg",
+   "Public domain (Nyttend)",
+   "Court Avenue, Bellefontaine, America's oldest concrete street (1893), photo 2008"
+  ],
+  [
+   "big-four-shops",
+   "File:Big Four Shops, Bellefontaine, O. (12660182693).jpg",
+   "No known copyright restrictions (Miami University Libraries, Flickr Commons)",
+   "Big Four railroad shops at Bellefontaine, early 20th-century postcard"
+  ],
+  [
+   "mechanicsburg-1938",
+   "File:On the back porch of the Thaxton farmhouse, Mechanicsburg, Ohio LCCN2017731650.tif",
+   "Public domain (FSA, Ben Shahn)",
+   "Farm family on the back porch of a farmhouse at Mechanicsburg, Champaign County, 1938"
+  ],
+  [
+   "tipp-main-1911",
+   "File:Main St. Tippecanoe City, O. - DPLA - 3d5665c89465db61ab37f6d6aedeb172 (page 1).jpg",
+   "Public domain",
+   "Main Street, Tippecanoe City (Tipp City), postcard c. 1911"
+  ],
+  [
+   "troy-square",
+   "File:Troy town square - panoramio.jpg",
+   "CC BY-SA 3.0 (Art Anderson)",
+   "Public square, Troy, Ohio, photo 2013"
+  ],
+  [
+   "stillwater-river",
+   "File:Stillwater River.JPG",
+   "Public domain",
+   "The Stillwater River in Miami County, modern photo"
+  ],
+  [
+   "milford-main-street",
+   "File:Downonmainstreet.jpeg",
+   "CC BY-SA 3.0 (Bill Stockland)",
+   "Main Street, Milford, Ohio, photo c. 2007"
+  ],
+  [
+   "xenia-tornado-1974",
+   "File:1974 Xenia, Ohio tornado.jpg",
+   "Public domain",
+   "The F5 tornado moving through Xenia, 3 April 1974"
+  ]
+ ]
+}

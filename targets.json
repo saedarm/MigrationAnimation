@@ -1,0 +1,522 @@
+[
+ {
+  "place": "wołuszewo, Poland",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202661020087"
+  ],
+  "window": [
+   1775,
+   1825
+  ],
+  "first_birth": 1805
+ },
+ {
+  "place": "Przybranówek, Kujawsko-Pomorskie, Poland",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202661020077"
+  ],
+  "window": [
+   1796,
+   1846
+  ],
+  "first_birth": 1826
+ },
+ {
+  "place": "Ohio, USA",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202660989443",
+   "pI202661020615",
+   "pI202801327559",
+   "pI38162167795"
+  ],
+  "window": [
+   1816,
+   1988
+  ],
+  "first_birth": 1846
+ },
+ {
+  "place": "Greene County, Ohio, United States of America",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801327564"
+  ],
+  "window": [
+   1820,
+   1870
+  ],
+  "first_birth": 1850
+ },
+ {
+  "place": "Poland",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202661020019",
+   "pI202661020030",
+   "pI202661020043",
+   "pI202661020073"
+  ],
+  "window": [
+   1824,
+   1880
+  ],
+  "first_birth": 1854
+ },
+ {
+  "place": "Prussia (Polish province controlled by Russia at that time)",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202661020070"
+  ],
+  "window": [
+   1830,
+   1880
+  ],
+  "first_birth": 1860
+ },
+ {
+  "place": "Slavonia",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801328469"
+  ],
+  "window": [
+   1847,
+   1897
+  ],
+  "first_birth": 1877
+ },
+ {
+  "place": "Ohio",
+  "roles": [
+   "birthplace",
+   "resi"
+  ],
+  "people": [
+   "pI202660989016",
+   "pI202660989396",
+   "pI202661015059",
+   "pI202661020746"
+  ],
+  "window": [
+   1849,
+   1971
+  ],
+  "first_birth": 1879
+ },
+ {
+  "place": "Toysfstal Zemplin Megye Austria Hungary (Czechoslovakia )",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801327501"
+  ],
+  "window": [
+   1850,
+   1900
+  ],
+  "first_birth": 1880
+ },
+ {
+  "place": "?Perry Twp, Shelby Co, OH",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801328702"
+  ],
+  "window": [
+   1853,
+   1903
+  ],
+  "first_birth": 1883
+ },
+ {
+  "place": "Kozice, Poland (Polish Province controlled by Russia at that time)",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202661020007"
+  ],
+  "window": [
+   1854,
+   1904
+  ],
+  "first_birth": 1884
+ },
+ {
+  "place": "Warsaw, Poland",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202661019393"
+  ],
+  "window": [
+   1855,
+   1905
+  ],
+  "first_birth": 1885
+ },
+ {
+  "place": "Josef Stahl, Czechoslovakia, Hungary",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801327526"
+  ],
+  "window": [
+   1857,
+   1907
+  ],
+  "first_birth": 1887
+ },
+ {
+  "place": "Missouri, USA",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202661020507"
+  ],
+  "window": [
+   1881,
+   1931
+  ],
+  "first_birth": 1911
+ },
+ {
+  "place": "Norfolk Southern Pittsburgh Line, Pa, USA",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801327318"
+  ],
+  "window": [
+   1882,
+   1932
+  ],
+  "first_birth": 1912
+ },
+ {
+  "place": "Pittsburgh, Allegheny, Pennsylvania, USA",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801327340"
+  ],
+  "window": [
+   1882,
+   1932
+  ],
+  "first_birth": 1912
+ },
+ {
+  "place": "Logan, Logan, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202661020746"
+  ],
+  "window": [
+   1885,
+   1935
+  ],
+  "first_birth": 1915
+ },
+ {
+  "place": "Montgomery, Ohio, USA",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202660989016"
+  ],
+  "window": [
+   1890,
+   1940
+  ],
+  "first_birth": 1920
+ },
+ {
+  "place": "Dayton, Ohio",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202660989016",
+   "pI202660989396",
+   "pI202661015059"
+  ],
+  "window": [
+   1890,
+   1955
+  ],
+  "first_birth": 1920
+ },
+ {
+  "place": "Dayton, Montgomery, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202660989016",
+   "pI202660989396",
+   "pI202661015059"
+  ],
+  "window": [
+   1900,
+   1950
+  ],
+  "first_birth": 1930
+ },
+ {
+  "place": "Butler Township, Butler, Montgomery, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202660989016",
+   "pI202660989396",
+   "pI202661015059"
+  ],
+  "window": [
+   1910,
+   1960
+  ],
+  "first_birth": 1940
+ },
+ {
+  "place": "West Milton",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202133111867"
+  ],
+  "window": [
+   1911,
+   1961
+  ],
+  "first_birth": 1941
+ },
+ {
+  "place": "Route 5 , Dayton , O.",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202660989016"
+  ],
+  "window": [
+   1911,
+   1961
+  ],
+  "first_birth": 1941
+ },
+ {
+  "place": "272 Alton Avenue",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202660989443"
+  ],
+  "window": [
+   1911,
+   1961
+  ],
+  "first_birth": 1941
+ },
+ {
+  "place": "Davao, Philippines",
+  "roles": [
+   "military"
+  ],
+  "people": [
+   "pI202660989016"
+  ],
+  "window": [
+   1915,
+   1965
+  ],
+  "first_birth": 1945
+ },
+ {
+  "place": "Goshen, Champaign, Ohio, USA",
+  "roles": [
+   "census"
+  ],
+  "people": [
+   "pI202661020332",
+   "pI202661020507",
+   "pI202661020615"
+  ],
+  "window": [
+   1920,
+   1970
+  ],
+  "first_birth": 1950
+ },
+ {
+  "place": "Milford, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202661020332",
+   "pI38162167795"
+  ],
+  "window": [
+   1937,
+   2005
+  ],
+  "first_birth": 1967
+ },
+ {
+  "place": "milford OH",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI38162167797"
+  ],
+  "window": [
+   1937,
+   1987
+  ],
+  "first_birth": 1967
+ },
+ {
+  "place": "Tipp City, OH",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI38162167795"
+  ],
+  "window": [
+   1938,
+   2013
+  ],
+  "first_birth": 1968
+ },
+ {
+  "place": "Milford, OH",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI38162167795"
+  ],
+  "window": [
+   1938,
+   1988
+  ],
+  "first_birth": 1968
+ },
+ {
+  "place": "Tipp City, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI38162167795"
+  ],
+  "window": [
+   1938,
+   1988
+  ],
+  "first_birth": 1968
+ },
+ {
+  "place": "West Milton, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI202133111841"
+  ],
+  "window": [
+   1955,
+   2005
+  ],
+  "first_birth": 1985
+ },
+ {
+  "place": "Troy, OH",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI38162167795"
+  ],
+  "window": [
+   1965,
+   2015
+  ],
+  "first_birth": 1995
+ },
+ {
+  "place": "Troy, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI38162167795"
+  ],
+  "window": [
+   1966,
+   2016
+  ],
+  "first_birth": 1996
+ },
+ {
+  "place": "Dayton, Ohio, USA",
+  "roles": [
+   "resi"
+  ],
+  "people": [
+   "pI38162167795"
+  ],
+  "window": [
+   1980,
+   2030
+  ],
+  "first_birth": 2010
+ },
+ {
+  "place": "Slovakia",
+  "roles": [
+   "birthplace"
+  ],
+  "people": [
+   "pI202801327544"
+  ],
+  "window": null,
+  "first_birth": null
+ }
+]

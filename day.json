@@ -1,0 +1,1379 @@
+{
+ "places": {
+  "dayton": {
+   "name": "Dayton",
+   "qid": "Q34739",
+   "names": {
+    "en": "Dayton",
+    "pl": "Dayton",
+    "hu": "Dayton"
+   },
+   "raw": [
+    "Dayton, Ohio",
+    "Dayton, Montgomery, Ohio, USA",
+    "dayton, montgomery, ohio, usa",
+    "Montgomery, Ohio, USA",
+    "Route 5 , Dayton , O.",
+    "272 Alton Avenue",
+    "Spring Meade"
+   ],
+   "c": [
+    -84.1916,
+    39.7589
+   ],
+   "then": "Industrial city and county seat of Montgomery County, Ohio, on the Great Miami River (85,333 people in 1900, 243,872 in 1950); its Polish, Hungarian and Lithuanian immigrants lived mainly in North Dayton (Old North Dayton)",
+   "now": "Dayton, Montgomery County, Ohio, USA",
+   "people": [
+    "pI202660989396",
+    "pI202661015059",
+    "pI202660989016",
+    "pI202660989443",
+    "pI202372510996",
+    "pI202661020007",
+    "pI202661019393"
+   ],
+   "summary": "Dayton grew from a factory town of 85,000 in 1900 to a city of nearly 244,000 by 1950 on cash registers (NCR), General Motors' Delco and Frigidaire plants, and the aviation research that followed the Wright brothers to McCook and Wright fields. Poles came from the late 1890s to work in the foundries and car shops of North Dayton, where St. Adalbert's (1903) anchored them next to the Hungarian Kossuth Colony. The city survived the 1913 flood, built the Miami Conservancy dams, sank into the Depression, and boomed again in the Second World War."
+  },
+  "butler_twp": {
+   "name": "Butler Township",
+   "qid": "Q5002665",
+   "names": {
+    "en": "Butler Township"
+   },
+   "raw": [
+    "Butler Township, Butler, Montgomery, Ohio, USA"
+   ],
+   "c": [
+    -84.2289,
+    39.8706
+   ],
+   "then": "Rural township of 36 square miles in northern Montgomery County, Ohio, around the village of Vandalia (378 people in 1940), about ten miles north of Dayton",
+   "now": "Butler Township, Montgomery County, Ohio, USA (8,269 people in 2020; parts annexed by Dayton, Vandalia and Union)",
+   "people": [
+    "pI202660989396",
+    "pI202661015059",
+    "pI202660989016"
+   ],
+   "summary": "In 1940 Butler Township was still farm country on the northern edge of the Dayton area: its village, Vandalia, had fewer than 400 people. It sat at the 'Crossroads of America' (US 40 and the Dixie Highway) and, from December 1936, beside Dayton's new municipal airport. A household could live there more cheaply than in the city while staying within reach of Dayton work."
+  },
+  "davao": {
+   "name": "Davao",
+   "qid": "Q1473",
+   "names": {
+    "en": "Davao City",
+    "tl": "Lungsod ng Dabaw",
+    "ja": "ダバオ"
+   },
+   "raw": [
+    "Davao, Philippines"
+   ],
+   "c": [
+    125.6094,
+    7.0662
+   ],
+   "then": "City (chartered 1937) and province on Davao Gulf, south-eastern Mindanao, Commonwealth of the Philippines; under Japanese occupation 20 Dec 1941 to 3 May 1945; centre of the abaca (Manila hemp) plantations",
+   "now": "Davao City, Davao Region, Mindanao, Philippines",
+   "people": [
+    "pI202660989016"
+   ],
+   "summary": "Before the war Davao was the abaca frontier of the Philippines and home to most of the islands' Japanese settlers. Japan took it on 20 December 1941. In 1945 the US 24th Infantry Division crossed Mindanao and entered the ruined city on 3 May, then fought for six weeks in the hemp plantations and hills to the west and north. In late June it was chasing the broken Japanese 100th Division into the mountains."
+  }
+ },
+ "claims": [
+  {
+   "id": "day-c1",
+   "place": "dayton",
+   "when": "1900-1950",
+   "topic": "population",
+   "text": "Dayton counted 85,333 people in 1900, 152,559 in 1920, 200,982 in 1930, 210,718 in 1940 and 243,872 in 1950; it peaked at 262,332 in 1960.",
+   "confidence": "documented",
+   "sources": [
+    "day-s3",
+    "day-s4",
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c2",
+   "place": "dayton",
+   "when": "1920",
+   "topic": "population",
+   "text": "In 1920, the year the son was born in Montgomery County, the county had 191,618 people, 152,559 of them in Dayton; by 1950 the county had about 398,000.",
+   "confidence": "documented",
+   "sources": [
+    "day-s3",
+    "day-s18"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c3",
+   "place": "dayton",
+   "when": "1910-1936",
+   "topic": "economy",
+   "text": "By 1910 Dayton's National Cash Register Company held about 95 percent of the US cash-register market, and even in the Depression it still employed 6,900 people in Dayton in 1936.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c4",
+   "place": "dayton",
+   "when": "1909-1923",
+   "topic": "economy",
+   "text": "Charles Kettering and Edward Deeds built Delco (Dayton Engineering Laboratories Company) on the electric self-starter of 1909-11; General Motors bought it in 1918 and added its Frigidaire refrigerator division in Dayton in 1921, Inland Manufacturing in 1922 and Delco Moraine in 1923.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c5",
+   "place": "dayton",
+   "when": "1909-1931",
+   "topic": "economy",
+   "text": "Aviation followed the Wright brothers: their Wright Company built airplanes in Dayton from 1909, McCook Field north of downtown became the Army's aviation engineering centre in January 1918, and in 1927 it moved to 4,520 acres near Huffman Prairie bought with Dayton citizens' money, the new Wright Field.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c6",
+   "place": "dayton",
+   "when": "1913-03-25",
+   "topic": "disaster",
+   "text": "On 25 March 1913 the Great Miami River breached the levees of Dayton's business district between 8 and 9 a.m.; the river crested at 29 feet the next day, downtown stood under about 10 feet of water (up to 20 feet in places), about 123 people died in Dayton and more than 360 in the Miami Valley.",
+   "confidence": "documented",
+   "sources": [
+    "day-s7",
+    "day-s5",
+    "day-s8"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c7",
+   "place": "dayton",
+   "when": "1913-03",
+   "topic": "disaster",
+   "text": "During the flood NCR's workers built nearly 300 flat-bottomed rescue boats, and the company's factory became a shelter, hospital and relief headquarters.",
+   "confidence": "probable",
+   "sources": [
+    "day-s8"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c8",
+   "place": "dayton",
+   "when": "1914-1922",
+   "topic": "law",
+   "text": "Ohio passed the Conservancy Act in 1914 and the Miami Conservancy District was created in June 1915; between 1918 and 1922 it built five earthen dry dams and 43 miles of levees for more than $30 million.",
+   "confidence": "documented",
+   "sources": [
+    "day-s6",
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c9",
+   "place": "dayton",
+   "when": "1877-1917",
+   "topic": "migration",
+   "text": "The first Poles reached Dayton in 1877 but were few until the late 1890s; in 1902 the Polish priest counted about 40 Polish families and 60 single men, and around 1917 a YWCA survey found 230 Polish families of about 1,600 people, 'all heavy workers', 128 of the families in North Dayton around the Polish church on Valley Street.",
+   "confidence": "documented",
+   "sources": [
+    "day-s2"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c10",
+   "place": "dayton",
+   "when": "1900-1917",
+   "topic": "migration",
+   "text": "The pull was work: Eastern Europeans crowded into North Dayton in the early 1900s for jobs in the nearby foundries and factories; many men came first and lived as boarders (Polish families kept about three each), saving to buy land at home or to bring their families over.",
+   "confidence": "documented",
+   "sources": [
+    "day-s2"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c11",
+   "place": "dayton",
+   "when": "1902-1905",
+   "topic": "religion",
+   "text": "Dayton's Polish men formed a society under Our Lady of Częstochowa on 16 September 1902; St. Adalbert parish was established on 5 January 1903 as the city's first Eastern European ethnic parish, and after the German parish of Holy Rosary blocked a site at Troy and Leo streets, its church on Valley Street was dedicated on 30 April 1905.",
+   "confidence": "documented",
+   "sources": [
+    "day-s2",
+    "day-s34"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c12",
+   "place": "dayton",
+   "when": "1905-1940",
+   "topic": "culture",
+   "text": "St. Adalbert's school opened in 1905 and was taught by Polish Franciscan Sisters from 1915: mornings in Polish (Polish history, language and geography), afternoons in English; enrolment peaked at about 280 in 1925 and fell to about 100 or fewer after 1940.",
+   "confidence": "documented",
+   "sources": [
+    "day-s2"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c13",
+   "place": "dayton",
+   "when": "1903-1991",
+   "topic": "culture",
+   "text": "Parish life included the Polish Dancers, a Drama Society, sports teams and a Housewives Band; neighbourhood families went to the Polish, Hungarian, German and Lithuanian picnics each summer, and a Polish Club was still active in North Dayton in 1991.",
+   "confidence": "documented",
+   "sources": [
+    "day-s2"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c14",
+   "place": "dayton",
+   "when": "1905-1921",
+   "topic": "migration",
+   "text": "Next door, the Barney & Smith Car Works had a Hungarian labour agent build the fenced 'Kossuth Colony' on Leo Street in 1906 for 500-600 Hungarian and about 100 Romanian steel-car workers; the 1913 flood ruined the car works, the fence came down, and by 1921 the houses had passed into private hands.",
+   "confidence": "documented",
+   "sources": [
+    "day-s2",
+    "day-s36"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c15",
+   "place": "dayton",
+   "when": "1910-1950",
+   "topic": "culture",
+   "text": "Old North Dayton, between the Great Miami and Mad rivers north-east of downtown, mixed German, Irish, Polish, Hungarian and Lithuanian families; former residents remembered many languages on one street, swept pavements, gardens, chickens and back-yard smokehouses.",
+   "confidence": "documented",
+   "sources": [
+    "day-s2",
+    "day-s35"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c16",
+   "place": "dayton",
+   "when": "1941",
+   "topic": "family-context",
+   "text": "Alton Avenue, the young woman's street around 1941, lies in Old North Dayton (ZIP 45404), the Polish, Hungarian and Lithuanian district around St. Adalbert's, with houses built about 1905-1916.",
+   "confidence": "probable",
+   "sources": [
+    "day-s33",
+    "day-s2"
+   ],
+   "people": [
+    "pI202660989443"
+   ]
+  },
+  {
+   "id": "day-c17",
+   "place": "dayton",
+   "when": "1914-1930",
+   "topic": "law",
+   "text": "World War I and the restrictive immigration laws of the 1920s cut Dayton's Eastern Europeans off from new arrivals; many stopped planning to go home, took out citizenship and bought houses. The Polish couple who died in Dayton in 1949 and 1953 had arrived before about 1920, so they belonged to this pre-quota wave.",
+   "confidence": "probable",
+   "sources": [
+    "day-s2"
+   ],
+   "people": [
+    "pI202661020007",
+    "pI202661019393"
+   ]
+  },
+  {
+   "id": "day-c18",
+   "place": "dayton",
+   "when": "1929-1942",
+   "topic": "economy",
+   "text": "Dayton went down with the country after the crash of October 1929: at the height of the Depression about 12,000 households (40,000 people) were on public relief, which cost the city $250,000 a month in 1934; war orders from the late 1930s brought recovery earlier than elsewhere, and by 1942 only 600 cases were left.",
+   "confidence": "documented",
+   "sources": [
+    "day-s9",
+    "day-s1",
+    "day-s11"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c19",
+   "place": "dayton",
+   "when": "1929-1939",
+   "topic": "economy",
+   "text": "Building collapsed hardest: US residential construction fell about 80 percent between 1929 and 1933, and so few homes went up in Dayton that three speculative houses built on the West Side in 1939 drew crowds because 'no one had seen new houses for a long time'.",
+   "confidence": "documented",
+   "sources": [
+    "day-s10",
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c20",
+   "place": "dayton",
+   "when": "1930-1940",
+   "topic": "family-context",
+   "text": "The household head listed as a contractor in 1930 and as a painter in 1940 fits this collapse of the building trade: with almost no new building, contractors fell back on repair and painting work.",
+   "confidence": "probable",
+   "sources": [
+    "day-s10",
+    "day-s1"
+   ],
+   "people": [
+    "pI202660989396"
+   ]
+  },
+  {
+   "id": "day-c21",
+   "place": "dayton",
+   "when": "1941",
+   "topic": "family-context",
+   "text": "'Route 5, Dayton, O.' is a Rural Free Delivery address, a numbered rural mail route run out of the Dayton post office, so around 1941 the son lived outside the city, consistent with the family's 1940 residence in Butler Township.",
+   "confidence": "probable",
+   "sources": [
+    "day-s37"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c22",
+   "place": "dayton",
+   "when": "1940-1945",
+   "topic": "war",
+   "text": "In 1940 Dayton had 432 factories; in the war more than 60 were principal war plants, defense contracts reached $1.645 billion, NCR grew from 8,000 to 20,000 employees, women made up half the industrial workforce by 1944, and by 1943 employment had risen 124 percent and the War Manpower Commission rated Dayton a No. 1 critical labor area.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c23",
+   "place": "dayton",
+   "when": "1943-1945",
+   "topic": "war",
+   "text": "In NCR's Building 26, Navy staff, NCR engineers and about 600 WAVES (housed at NCR's Sugar Camp from spring 1943) built about 120 'bombes', top-secret machines that broke German U-boat Enigma messages.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1",
+    "day-s12"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c24",
+   "place": "dayton",
+   "when": "1939-1945",
+   "topic": "war",
+   "text": "Wright and Patterson fields grew from under 4,000 workers in 1939 to around 50,000 at the war's peak; 75,000-125,000 newcomers, many recruited from the South and Appalachia, crowded the area, and in 1942 the city's welfare office reported 4,000 people looking for a home, only 40 percent of whom would find one.",
+   "confidence": "probable",
+   "sources": [
+    "day-s13",
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c25",
+   "place": "dayton",
+   "when": "1940-1950",
+   "topic": "population",
+   "text": "Black and white Southern workers were actively recruited for Dayton's war plants; the city's Black population rose from 9.6 percent in 1940 to 14 percent in 1950.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c26",
+   "place": "dayton",
+   "when": "1946",
+   "topic": "war",
+   "text": "The War Department's 1946 honor list counted 688 Army and Army Air Forces dead and missing from Montgomery County: 380 killed in action, 47 died of wounds, 3 of injuries, 205 non-battle deaths, 48 declared dead and 5 missing (Navy and Marine dead not included).",
+   "confidence": "documented",
+   "sources": [
+    "day-s14"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c27",
+   "place": "dayton",
+   "when": "1946-05-16",
+   "topic": "law",
+   "text": "Public Law 383, approved on 16 May 1946, directed the Secretary of War to bring home the identified dead buried abroad 'upon application by the next of kin', to a place they named or to a national cemetery.",
+   "confidence": "documented",
+   "sources": [
+    "day-s24",
+    "day-s23"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c28",
+   "place": "dayton",
+   "when": "1946-1948",
+   "topic": "law",
+   "text": "Each family got a form and a pamphlet with four options: burial in a permanent American military cemetery overseas, return to a private cemetery in the US, shipment to a foreign homeland, or a US national cemetery; the government paid for exhumation, casket and shipment, and for a home burial added up to $50 and a uniformed escort to the town named.",
+   "confidence": "documented",
+   "sources": [
+    "day-s25"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c29",
+   "place": "dayton",
+   "when": "1946-1948",
+   "topic": "family-context",
+   "text": "The 1946 rules gave the choice first to the widow 'if not divorced, separated, or remarried', then to sons or daughters over 21, then to the father and mother; since the soldier's daughter was a small child, his widow decided unless she had remarried by then, in which case the right passed to his father.",
+   "confidence": "probable",
+   "sources": [
+    "day-s25",
+    "day-s23"
+   ],
+   "people": [
+    "pI202660989016",
+    "pI202660989443",
+    "pI202372510996",
+    "pI202660989396"
+   ]
+  },
+  {
+   "id": "day-c30",
+   "place": "dayton",
+   "when": "1947-1951",
+   "topic": "migration",
+   "text": "Pacific dead landed at San Francisco and went by rail in mortuary cars to 15 inland distribution centres, one of them the Columbus ASF Depot in Ohio; from there an escort of the dead man's own service took each flag-draped casket to the family, who were telegraphed when it arrived in the US and again when it left the centre.",
+   "confidence": "documented",
+   "sources": [
+    "day-s23"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c31",
+   "place": "dayton",
+   "when": "1948",
+   "topic": "family-context",
+   "text": "The soldier was brought home rather than left in the Philippines: his burial in Dayton and a government headstone application (used for veterans buried in private cemeteries) match Option 2, return for burial in a private cemetery.",
+   "confidence": "probable",
+   "sources": [
+    "day-s25",
+    "day-s29"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c32",
+   "place": "dayton",
+   "when": "1948-09-01",
+   "topic": "family-context",
+   "text": "The Dayton Herald notice of 1 September 1948 falls just after the summer 1948 sailings from Manila (May, 9 June, 17 July and 20 August), so it may mark the arrival or reburial of his casket in Dayton.",
+   "confidence": "speculative",
+   "sources": [
+    "day-s23"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c33",
+   "place": "dayton",
+   "when": "1967-2016",
+   "topic": "heritage",
+   "text": "A new St. Adalbert church was dedicated on 23 April 1967; the 1904-05 church on Valley Street was listed on the National Register in 1991 and sold by the archdiocese in 2016.",
+   "confidence": "documented",
+   "sources": [
+    "day-s34",
+    "day-s2"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c34",
+   "place": "dayton",
+   "when": "2016",
+   "topic": "family-context",
+   "text": "SpringMeade, where the widow died in 2016, is a skilled-nursing and retirement campus of about 40 acres near Tipp City in Miami County, now Otterbein Tipp City SeniorLife Community.",
+   "confidence": "documented",
+   "sources": [
+    "day-s38"
+   ],
+   "people": [
+    "pI202660989443"
+   ]
+  },
+  {
+   "id": "day-c35",
+   "place": "butler_twp",
+   "when": "1817-1909",
+   "topic": "admin",
+   "text": "Butler Township was formed on 7 October 1817 from Wayne and Randolph townships: 36 square miles of northern Montgomery County between the Great Miami and Stillwater rivers, with the villages of Vandalia, Little York and Chambersburg.",
+   "confidence": "documented",
+   "sources": [
+    "day-s15",
+    "day-s16"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c36",
+   "place": "butler_twp",
+   "when": "1900-1909",
+   "topic": "economy",
+   "text": "It was farm country, its northern swamps drained into 'the best kind of agricultural land'; from 1900 the Dayton & Troy electric interurban ran through Vandalia, close enough for commuting to Dayton.",
+   "confidence": "documented",
+   "sources": [
+    "day-s15",
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c37",
+   "place": "butler_twp",
+   "when": "1930-1950",
+   "topic": "population",
+   "text": "Vandalia, the township's village, had only 331 people in 1930 and 378 in 1940, then 927 in 1950 and 6,342 in 1960: in 1940 the township was still rural, and suburbs came only after the war.",
+   "confidence": "probable",
+   "sources": [
+    "day-s17"
+   ],
+   "people": [
+    "pI202660989396",
+    "pI202661015059",
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c38",
+   "place": "butler_twp",
+   "when": "1920",
+   "topic": "economy",
+   "text": "Around 1920 the Dixie Highway (US 25) crossed the National Road (US 40) in the middle of Vandalia, which was soon called the 'Crossroads of America'.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c39",
+   "place": "butler_twp",
+   "when": "1936-12",
+   "topic": "economy",
+   "text": "In December 1936 the City of Dayton opened its municipal airport at the western edge of Vandalia, with three TWA flights a day, bringing jobs to local residents and a sign that the area was coming out of the Depression.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c40",
+   "place": "butler_twp",
+   "when": "1942-1945",
+   "topic": "war",
+   "text": "In the wartime housing shortage, federal war-worker housing was built in Vandalia, among other Dayton-area suburbs.",
+   "confidence": "documented",
+   "sources": [
+    "day-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c41",
+   "place": "butler_twp",
+   "when": "1930-1940",
+   "topic": "family-context",
+   "text": "Moving from the city (1930, 1935) to rural Butler Township by 1940 may have been a Depression economy: cheaper rent and room for a garden, while staying within reach of Dayton work.",
+   "confidence": "speculative",
+   "sources": [
+    "day-s9",
+    "day-s17"
+   ],
+   "people": [
+    "pI202660989396",
+    "pI202661015059",
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c42",
+   "place": "davao",
+   "when": "1903-1939",
+   "topic": "economy",
+   "text": "Before the war Davao was the abaca (Manila hemp) frontier of the Philippines and the centre of its Japanese settlers: the 1939 census counted 29,262 Japanese in the islands, and Davao had about 69 percent more than all the rest of the Philippines combined, roughly 18,000.",
+   "confidence": "probable",
+   "sources": [
+    "day-s22",
+    "day-s19"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c43",
+   "place": "davao",
+   "when": "1941-12-20",
+   "topic": "war",
+   "text": "Japanese troops began landing at Davao at 4 a.m. on 20 December 1941 and held the city and its airfield by 3 p.m.; the occupation lasted until May 1945.",
+   "confidence": "documented",
+   "sources": [
+    "day-s21",
+    "day-s19"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c44",
+   "place": "davao",
+   "when": "1945-04-17",
+   "topic": "war",
+   "text": "In Operation VICTOR V the 24th Infantry Division landed unopposed at Parang and Malabang on Illana Bay on 17 April 1945, drove across Mindanao on Highway 1 to Digos (27 April) and entered Davao on 3 May, 115 miles in about 15 days; the Japanese had largely destroyed the city.",
+   "confidence": "documented",
+   "sources": [
+    "day-s19",
+    "day-s20"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c45",
+   "place": "davao",
+   "when": "1945-05",
+   "topic": "war",
+   "text": "The hard fighting came after Davao fell, in the hills and abaca plantations west and north of the city: hemp plants about 20 feet tall a foot apart, visibility often under ten feet, heat 'like that of an oven'; the 21st Infantry fought at Libby airdrome and Mintal from 30 April and took Tugbok on 20 May, the 34th took Ula on 31 May.",
+   "confidence": "documented",
+   "sources": [
+    "day-s19",
+    "day-s20"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c46",
+   "place": "davao",
+   "when": "1945-06-10",
+   "topic": "war",
+   "text": "By dark on 10 June 1945 the 24th Division had overrun the Japanese 100th Division's second line all across the front; the division called the Davao battle 'the hardest, bitterest, most exhausting battle of their ten island campaigns'.",
+   "confidence": "documented",
+   "sources": [
+    "day-s19",
+    "day-s20"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c47",
+   "place": "davao",
+   "when": "1945-06-19/26",
+   "topic": "war",
+   "text": "Around 25 June 1945 the fight had become a pursuit: the 34th Infantry took over at Calinan on 19 June, crossed the Tamogan River on 23 June and reached the mountain barrio of Kibangay on 26 June along the Kibawe-Talomo trail, supplied by airdrop, porters and carabao through deep mud.",
+   "confidence": "documented",
+   "sources": [
+    "day-s19"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c48",
+   "place": "davao",
+   "when": "1945-06-25",
+   "topic": "family-context",
+   "text": "The soldier from Dayton died on 25 June 1945, during this pursuit and five days before the operation was declared closed; 'Davao' in his record may mean the city, where field hospitals and burial grounds lay, or the province's battle area, and only his unit and burial records can say which.",
+   "confidence": "speculative",
+   "sources": [
+    "day-s19"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c49",
+   "place": "davao",
+   "when": "1945-04/08",
+   "topic": "war",
+   "text": "Breaking the Davao defences cost the 24th Division about 350 killed and 1,615 wounded by mid-June; by 15 August US Army losses in eastern Mindanao were about 820 killed and 2,880 wounded (24th Division 540 killed, 1,885 wounded), while some 10,540 Japanese had been killed by 30 June.",
+   "confidence": "documented",
+   "sources": [
+    "day-s19",
+    "day-s20"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c50",
+   "place": "davao",
+   "when": "1945-06-30",
+   "topic": "war",
+   "text": "On 30 June 1945 General Eichelberger declared the eastern Mindanao operation closed; organized resistance at Sarangani Bay ended on 25 July, and mopping-up went on until Japan surrendered.",
+   "confidence": "documented",
+   "sources": [
+    "day-s19",
+    "day-s20"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c51",
+   "place": "davao",
+   "when": "1947-1948",
+   "topic": "migration",
+   "text": "The American dead of Mindanao were gathered into the US Armed Forces cemetery Leyte No. 1 (8,569 Americans), exhumed from November 1947 and shipped to the AGRS Mausoleum in the hangars of Nichols Field, Manila, by January 1948.",
+   "confidence": "documented",
+   "sources": [
+    "day-s23"
+   ],
+   "people": [
+    "pI202660989016"
+   ]
+  },
+  {
+   "id": "day-c52",
+   "place": "davao",
+   "when": "1948-05/08",
+   "topic": "migration",
+   "text": "The first repatriation ship, USAT Lt. George W. Boyce, left Manila in May 1948 with 4,459 dead after a ceremony attended by President Quirino; the Morris E. Crain followed on 9 June (1,941), the Dalton Victory on 17 July (3,961) and the Morris E. Crain again on 20 August (3,539): about 13,900 dead in four sailings.",
+   "confidence": "documented",
+   "sources": [
+    "day-s23"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c53",
+   "place": "davao",
+   "when": "1947-1951",
+   "topic": "migration",
+   "text": "Of about 86,000 dead recovered in the Pacific and Asia by June 1951, 54,692 were buried at home; worldwide 280,994 dead were recovered and more than 171,000 brought back to the US before the program ended on 31 December 1951, at a cost of about $164 million.",
+   "confidence": "documented",
+   "sources": [
+    "day-s23",
+    "day-s26"
+   ],
+   "people": []
+  },
+  {
+   "id": "day-c54",
+   "place": "davao",
+   "when": "1948-1960",
+   "topic": "heritage",
+   "text": "Those whose families chose to leave them in the Philippines lie in the Manila American Cemetery on the old Fort McKinley (Taguig): about 17,000 graves and 36,285 names on the Tablets of the Missing on 152 acres, dedicated on 8 December 1960.",
+   "confidence": "probable",
+   "sources": [
+    "day-s27",
+    "day-s28"
+   ],
+   "people": []
+  }
+ ],
+ "world": [
+  {
+   "date": "1913-03-25",
+   "scope": "region",
+   "text": "The Great Miami River breaks Dayton's levees; about 123 die in Dayton and more than 360 in the Miami Valley.",
+   "sources": [
+    "day-s7",
+    "day-s5"
+   ]
+  },
+  {
+   "date": "1915-06",
+   "scope": "region",
+   "text": "The Miami Conservancy District is created; its five dry dams are built 1918-1922.",
+   "sources": [
+    "day-s6"
+   ]
+  },
+  {
+   "date": "1929-10-29",
+   "scope": "country",
+   "text": "Black Tuesday: the New York stock market falls nearly 12 percent and the Depression begins.",
+   "sources": [
+    "day-s11"
+   ]
+  },
+  {
+   "date": "1936-12",
+   "scope": "region",
+   "text": "Dayton Municipal Airport opens beside Vandalia in Butler Township, with TWA service.",
+   "sources": [
+    "day-s1"
+   ]
+  },
+  {
+   "date": "1941-12-07",
+   "scope": "world",
+   "text": "Japan attacks Pearl Harbor; the United States declares war the next day.",
+   "sources": [
+    "day-s30"
+   ]
+  },
+  {
+   "date": "1941-12-20",
+   "scope": "region",
+   "text": "Japanese troops land at Davao, Mindanao, and occupy the city.",
+   "sources": [
+    "day-s21"
+   ]
+  },
+  {
+   "date": "1945-04-17",
+   "scope": "world",
+   "text": "Operation VICTOR V: the US 24th Infantry Division lands at Parang and Malabang on Mindanao.",
+   "sources": [
+    "day-s19",
+    "day-s20"
+   ]
+  },
+  {
+   "date": "1945-05-03",
+   "scope": "region",
+   "text": "The 24th Infantry Division enters Davao.",
+   "sources": [
+    "day-s19",
+    "day-s20"
+   ]
+  },
+  {
+   "date": "1945-06-30",
+   "scope": "region",
+   "text": "Eichelberger declares the eastern Mindanao operation closed.",
+   "sources": [
+    "day-s19"
+   ]
+  },
+  {
+   "date": "1945-08-15",
+   "scope": "world",
+   "text": "Japan's surrender is broadcast by Emperor Hirohito (announced by Truman on 14 August, Washington time).",
+   "sources": [
+    "day-s32"
+   ]
+  },
+  {
+   "date": "1945-09-02",
+   "scope": "world",
+   "text": "Japan signs the instrument of surrender aboard USS Missouri.",
+   "sources": [
+    "day-s31"
+   ]
+  },
+  {
+   "date": "1946-05-16",
+   "scope": "country",
+   "text": "Public Law 383 authorizes the return of the World War II dead at the request of their next of kin.",
+   "sources": [
+    "day-s24"
+   ]
+  },
+  {
+   "date": "1947-10-10",
+   "scope": "country",
+   "text": "The first mortuary ship, carrying over 3,000 Pacific dead, docks at San Francisco.",
+   "sources": [
+    "day-s23",
+    "day-s26"
+   ]
+  },
+  {
+   "date": "1948-05",
+   "scope": "region",
+   "text": "The first repatriation ship (USAT Lt. George W. Boyce) leaves Manila with 4,459 American dead.",
+   "sources": [
+    "day-s23"
+   ]
+  },
+  {
+   "date": "1951-12-31",
+   "scope": "country",
+   "text": "The Return of the World War II Dead program officially ends.",
+   "sources": [
+    "day-s23",
+    "day-s26"
+   ]
+  }
+ ],
+ "sources": {
+  "day-s1": {
+   "kind": "web",
+   "author": "Nathalie Wright",
+   "title": "Historic Context (Ohio Modern: Dayton survey, 1940-1970)",
+   "where": "Ohio History Connection / State Historic Preservation Office",
+   "year": "2010",
+   "url": "https://www.ohiohistory.org/wp-content/uploads/2022/01/rp-23.pdf",
+   "note": "Printed pp. 28-41: p.28 Wright Company 1909, 1913 flood (361 dead), Miami Conservancy District 1915; p.30 Depression, recovery by 1937, 1939 spec houses ('no one had seen new houses for a long time'), Dayton Municipal Airport Dec 1936 at western edge of Vandalia, TWA three daily flights; p.31 NCR 95% of cash register market by 1910, 6,900 Dayton employees in 1936; p.32 Delco (self-starter 1909-11, GM 1918), Frigidaire 1921, Inland 1922, Delco Moraine 1923; p.33 McCook Field Jan 1918; p.34 Wright Field 1927 (4,520 acres), Vandalia 'Crossroads of America', Dayton & Troy traction line; p.36 1940 pop. 210,718, 75,000-125,000 newcomers, 124% employment rise, No. 1 critical labor area 1943, Black population 9.6% (1940) and 14% (1950), $1.645 billion defense contracts; p.38 1942 housing crisis (4,000 seeking homes, 40% would find one); p.39 federal war housing in Vandalia; p.40-41 432 factories in 1940, >60 principal war plants, NCR 8,000 to 20,000 employees 1940-45, women 50% of industrial workforce by 1944, Navy bombes, 600 WAVES, 121 machines.",
+   "accessed": "2026-12-17"
+  },
+  "day-s2": {
+   "kind": "archive",
+   "author": "National Park Service, National Register of Historic Places",
+   "title": "European Ethnic Communities, Dayton, Ohio (Multiple Property Documentation Form; context 'Eastern European Ethnic Community, Dayton, Ohio: 1885-1966')",
+   "where": "NRHP Multiple Property Submission, NRIS 64500477 (received July 1991)",
+   "year": "1991",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500477_text",
+   "note": "Sec. E p.5-6: Kossuth Colony (Barney & Smith steel plant 1905, Dayton Realty Co. Jan 1906, 12 acres on Leo Street, ~40 double houses, 500-600 Hungarians and ~100 Romanians, 12-ft fence until 1913, private hands by 1921); p.6 Old North Dayton boundaries and groups, workers 'seeking employment in nearby foundries and factories'; p.11-12 first Poles 1877, 40 families and 60 single men in 1902, c.1917 YWCA (Doren) count of 230 Polish families/1,600 people, 128 families in north Dayton near the Polish church on Valley Street, 'all heavy workers', ~3 boarders per family; p.18 St. Adalbert established 5 Jan 1903 as ninth Catholic parish, society of Our Lady of Czestochowa 16 Sep 1902, Holy Rosary objected to Troy & Leo site, Valley Pike lot bought 26 Jan 1904, church dedicated 30 Apr 1905, school 1905, Franciscan Sisters 1915, ~280 pupils 1925, <=100 after 1940; p.21 Polish-language mornings, Polish Dancers, Drama Society, Housewives Band; p.22-23 men saving to buy land at home or bring families; end of repatriation mindset after WWI and 1920s laws, citizenship and home-buying; p.24-25 oral histories (languages on the street, gardens, smokehouses, ethnic picnics); p.27 Polish Club still active.",
+   "accessed": "2026-12-17"
+  },
+  "day-s3": {
+   "kind": "web",
+   "author": "City of Dayton, Department of Planning and Community Development (after Fred Bartenstein)",
+   "title": "TimeLine - The Planning of Dayton",
+   "where": "daytonohio.gov Document Center",
+   "year": "n.d.",
+   "url": "https://www.daytonohio.gov/DocumentCenter/View/290",
+   "note": "pp. 4-5: 1920 Dayton 152,559 (Montgomery County 191,618); 1940 210,718; 1950 243,872; 1960 peak 262,332; 1929-1945 Depression slows growth 'to a snails pace'; 1915-1929 'City of a Thousand Factories'.",
+   "accessed": "2026-12-17"
+  },
+  "day-s4": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Dayton, Ohio (Historical population table)",
+   "where": "English Wikipedia (from US Census)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Dayton,_Ohio",
+   "note": "Census table: 1900 85,333; 1910 116,577; 1920 152,559; 1930 200,982; 1940 210,718; 1950 243,872; 1960 262,332.",
+   "accessed": "2026-12-17"
+  },
+  "day-s5": {
+   "kind": "web",
+   "author": "Miami Conservancy District",
+   "title": "History: The Great Flood of 1913",
+   "where": "mcdwater.org",
+   "year": "n.d.",
+   "url": "https://mcdwater.org/about-mcd/history-the-great-flood-of-1913",
+   "note": "9-11 inches of rain in three days; more than 360 people died in the Miami Valley; damage over $100 million; 23,000 citizens gave more than $2 million; engineer Arthur Morgan hired within weeks.",
+   "accessed": "2026-12-17"
+  },
+  "day-s6": {
+   "kind": "web",
+   "author": "Miami Conservancy District",
+   "title": "The History of MCD",
+   "where": "mcdwater.org",
+   "year": "n.d.",
+   "url": "https://www.mcdwater.org/about-mcd/the-history-of-mcd",
+   "note": "'The Ohio General Assembly passed the Conservancy Act of Ohio in February 1914'; 'MCD was officially created in June 1915'; 1918-1922 five earthen dams (Germantown, Englewood, Lockington, Taylorsville, Huffman), 43 miles of levees; cost more than $30 million.",
+   "accessed": "2026-12-17"
+  },
+  "day-s7": {
+   "kind": "web",
+   "author": "Midwestern Regional Climate Center (Purdue University) and Silver Jackets",
+   "title": "The 1913 Flood: Dayton",
+   "where": "mrcc.purdue.edu",
+   "year": "2013",
+   "url": "https://mrcc.purdue.edu/1913Flood/communities/dayton",
+   "note": "Levees in the business district breached between 8 and 9 a.m. on 25 March 1913; crest 29 ft on 26 March (flood stage 18 ft, previous record 21.3 ft in 1866); average about 10 ft of water downtown; approx. 123 deaths in Dayton.",
+   "accessed": "2026-12-17"
+  },
+  "day-s8": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing Trudy E. Bell; Geoffrey Williams; Ohio History Central)",
+   "title": "Great Dayton Flood",
+   "where": "English Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Great_Dayton_Flood",
+   "note": "Levees failed 8:00 a.m. 25 Mar 1913; downtown up to 20 ft deep; Dayton-city deaths given as 82 (Ohio Bureau of Statistics) to 98 or more; ~20,000 homes destroyed; NCR built nearly 300 rescue boats and turned its factory into shelter and relief headquarters; Conservancy Act signed 17 Mar 1914.",
+   "accessed": "2026-12-17"
+  },
+  "day-s9": {
+   "kind": "archive",
+   "author": "Walter M. Costello, Relief Director",
+   "title": "Relief - 1942 Style",
+   "where": "City of Dayton Annual Report for 1942, pp. 46-48 (transcribed at daytonhistorybooks.com)",
+   "year": "1942",
+   "url": "https://www.daytonhistorybooks.com/relief1942.html",
+   "note": "'during the height of the depression, there were approximately 12,000 cases, or 40,000 people, receiving public relief'; 1934 relief cost $250,000 a month; by 1942 reduced to 600 cases (1,800 people), $19,000 a month.",
+   "accessed": "2026-12-17"
+  },
+  "day-s10": {
+   "kind": "book",
+   "author": "Kenneth A. Snowden",
+   "title": "Construction, Housing, and Mortgages (essay, chapter Dc)",
+   "where": "Historical Statistics of the United States, Millennial Edition Online, Cambridge University Press",
+   "year": "2006",
+   "url": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdDc.ESS.01.html",
+   "note": "'Constant-dollar residential construction fell by 80 percent between 1929 and 1933'.",
+   "accessed": "2026-12-17"
+  },
+  "day-s11": {
+   "kind": "web",
+   "author": "Gary Richardson, Alejandro Komai, Michael Gou, Daniel Park",
+   "title": "Stock Market Crash of 1929",
+   "where": "Federal Reserve History",
+   "year": "2013",
+   "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+   "note": "Black Monday 28 Oct and Black Tuesday 29 Oct 1929 ('the market dropped nearly 12 percent').",
+   "accessed": "2026-12-17"
+  },
+  "day-s12": {
+   "kind": "web",
+   "author": "National Park Service",
+   "title": "Our History Lesson: Navy WAVES Building Decryption Bombes in Dayton, Ohio",
+   "where": "nps.gov",
+   "year": "n.d.",
+   "url": "https://www.nps.gov/articles/000/-h-our-history-lesson-navy-waves-building-decryption-bombes-in-dayton-ohio.htm",
+   "note": "'one hundred and twenty' bombes built in Dayton and sent to the Naval Communications Annex; NCR letter of 7 Apr 1943 to house WAVES at Sugar Camp (75 around 19 Apr, 225 around 3 May 1943); assembled in NCR Building 26; veteran recalls 600 women.",
+   "accessed": "2026-12-17"
+  },
+  "day-s13": {
+   "kind": "web",
+   "author": "National Park Service",
+   "title": "Our History Lesson: Aviation and Defense Industry in Dayton and Montgomery County, Ohio",
+   "where": "nps.gov",
+   "year": "n.d.",
+   "url": "https://www.nps.gov/articles/000/-h-our-history-lesson-aviation-and-defense-industry-in-dayton-and-montgomery-county-ohio.htm",
+   "note": "Wright Field opened 1927, expanded 1940; workforce grew from under 4,000 in 1939 to around 50,000 at the war's peak (other sources give ~50,000 for Wright and Patterson fields combined); NCR making shell parts by Feb 1942; Frigidaire propellers and machine guns.",
+   "accessed": "2026-12-17"
+  },
+  "day-s14": {
+   "kind": "archive",
+   "author": "War Department, Adjutant General's Office",
+   "title": "World War II Honor List of Dead and Missing, Army and Army Air Forces Personnel from Ohio (Tabulation by counties and types of casualties)",
+   "where": "National Archives, RG 407, NAID 305310",
+   "year": "1946",
+   "url": "https://www.archives.gov/research/military/ww2/army-casualties/ohio.html",
+   "note": "Tabulation image 29-1483a: Montgomery County KIA 380, DOW 47, DOI 3, DNB 205, FOD 48, Missing 5, total 688; Ohio total 16,828. Army and AAF only.",
+   "accessed": "2026-12-17"
+  },
+  "day-s15": {
+   "kind": "book",
+   "author": "Rev. A. W. Drury",
+   "title": "History of the City of Dayton and Montgomery County, Ohio, vol. 1, ch. VIII 'Butler Township'",
+   "where": "S. J. Clarke Publishing, Chicago (transcribed at ohiogenealogyexpress.com)",
+   "year": "1909",
+   "url": "https://ohiogenealogyexpress.com/montgomery/montgco_hist_1909/montgco_hist_1909_pg_910_chpt_viii_butler.htm",
+   "note": "pp. 910-916: formed 7 Oct 1817 from Wayne and Randolph townships, 36 sq mi, Miami River east, Stillwater west; northern swamp drained into 'the best kind of agricultural land'; Little York (1817), Chambersburg (1830), Vandalia (platted 1838, inc. 1848, ~350 people); Dayton & Troy line franchised through Vandalia in 1900.",
+   "accessed": "2026-12-17"
+  },
+  "day-s16": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Butler Township, Montgomery County, Ohio",
+   "where": "English Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Butler_Township,_Montgomery_County,_Ohio",
+   "note": "Northern part of county; Vandalia east, Dayton south-east; parts annexed by Dayton, Union and Vandalia; 8,269 people in 2020.",
+   "accessed": "2026-12-17"
+  },
+  "day-s17": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Vandalia, Ohio (Historical population table)",
+   "where": "English Wikipedia (from US Census)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Vandalia,_Ohio",
+   "note": "1920 257; 1930 331; 1940 378; 1950 927; 1960 6,342.",
+   "accessed": "2026-12-17"
+  },
+  "day-s18": {
+   "kind": "dataset",
+   "author": "Ohio Department of Development, Office of Research",
+   "title": "Ohio County Profiles: Montgomery County",
+   "where": "development.ohio.gov",
+   "year": "n.d.",
+   "url": "https://dam.assets.ohio.gov/image/upload/development.ohio.gov/research/countytrends/Montgomery-County.pdf",
+   "note": "Census population: 1940 295,480; 1950 398,441; 1960 527,080 (the City of Dayton timeline gives lower county figures for 1940 and 1950).",
+   "accessed": "2026-12-17"
+  },
+  "day-s19": {
+   "kind": "book",
+   "author": "Robert Ross Smith",
+   "title": "Triumph in the Philippines (United States Army in World War II: The War in the Pacific), ch. XXXII 'Eastern Mindanao'",
+   "where": "Office of the Chief of Military History, US Army (HyperWar transcription)",
+   "year": "1963",
+   "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Triumph/USA-P-Triumph-32.html",
+   "note": "Landings at Malabang and Parang 17 Apr 1945; Digos 27 Apr; Davao occupied 3 May; p.630 abaca 'like that of an oven', Mintal focal point; p.633 Tugbok 20 May; Ula 31 May; p.635 second line overrun by dark 10 June, 24th Div ~350 killed/1,615 wounded; 100th Div ~4,500 killed; p.644 Calinan held to 19 June, 34th Inf. to Tamogan River (23 June), Kibangay by 26 June on Kibawe-Talomo trail; p.644-645 mud, airdrops, carabao; p.647 eastern Mindanao US casualties ~820 killed, 2,880 wounded to 15 Aug (24th Div 540 killed, 1,885 wounded); ~10,540 Japanese killed by 30 June; Eichelberger declared operation closed 30 June; resistance at Sarangani Bay ended 25 July.",
+   "accessed": "2026-12-17"
+  },
+  "day-s20": {
+   "kind": "book",
+   "author": "Stephen J. Lofgren",
+   "title": "Southern Philippines (The U.S. Army Campaigns of World War II, CMH Pub 72-40)",
+   "where": "US Army Center of Military History (HyperWar transcription)",
+   "year": "1996",
+   "url": "https://www.ibiblio.org/hyperwar/USA/USA-C-SPhilippines/index.html",
+   "note": "VICTOR V ordered 11 Mar 1945; 24th Div landed unopposed at Parang 17 Apr; Digos 27 Apr; Davao City entered 3 May, largely destroyed; 115 miles in 15 days; 'To the foot soldiers fighting in the Davao province, the word abaca was synonymous with hell'; visibility often under ten feet; 'the hardest, bitterest, most exhausting battle of their ten island campaigns'; 30 June organized resistance reported ended.",
+   "accessed": "2026-12-17"
+  },
+  "day-s21": {
+   "kind": "book",
+   "author": "Louis Morton",
+   "title": "The Fall of the Philippines (United States Army in World War II), ch. VI 'The First Landings'",
+   "where": "Office of the Chief of Military History, US Army (HyperWar transcription)",
+   "year": "1953",
+   "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-6.html",
+   "note": "p.113: transports off Davao night of 19-20 Dec 1941; Miura Detachment began landing at 0400; 'By 1500 the city and its airfield were occupied.'",
+   "accessed": "2026-12-17"
+  },
+  "day-s22": {
+   "kind": "paper",
+   "author": "Josefa M. Saniel",
+   "title": "The Japanese Minority in the Philippines Before Pearl Harbor: Social Organization in Davao",
+   "where": "Asian Studies: Journal of Critical Perspectives on Asia 54(1-2), 2018, pp. 94-127 (reprint of 1966 article)",
+   "year": "1966/2018",
+   "url": "https://asj.upd.edu.ph/mediabox/archive/ASJ_54_2018/04_Japanese_Minority_Philippines_Before_Pearl_Harbor_Social_Organization_Davao.pdf",
+   "note": "p.95-96: 29,262 Japanese in the Philippines in 1939 (7,806 in 1918); p.99: Davao's Japanese population in 1939 was about 69% larger than that of all the rest of the Philippines combined (i.e. roughly 18,000).",
+   "accessed": "2026-12-17"
+  },
+  "day-s23": {
+   "kind": "book",
+   "author": "Edward Steere and Thayer M. Boardman",
+   "title": "Final Disposition of World War II Dead, 1945-51 (QMC Historical Studies, Series II, No. 4)",
+   "where": "Historical Branch, Office of the Quartermaster General, Department of the Army (scans at 7tharmddiv.org)",
+   "year": "1957",
+   "url": "https://7tharmddiv.org/~sevtharm/Final%20Disp-Content_Index_Readme.pdf",
+   "note": "p.40 next-of-kin precedence in planning (widow if not remarried); p.82 n. Public Law 383 approved 16 May 1946; p.91 first mortuary ship with over 3,000 Pacific dead docked San Francisco 10 Oct 1947, >5,000 from Europe at Brooklyn two weeks later; p.416 Leyte Cemetery No. 1 held the dead from the Visayas and Mindanao (9,996 remains, 8,569 Americans), moved to Manila 15 Nov 1947-Jan 1948; p.546-547 AGRS Mausoleum at Nichols Field, USAT Lt. George W. Boyce left Manila May 1948 with 4,459 dead, Morris E. Crain 9 June (1,941), Dalton Victory 17 July (3,961), Morris E. Crain 20 Aug (3,539), ~13,900 May-Sept 1948; p.549 Pacific/Asia: of ~86,000 recovered, 54,692 interred at home; p.651 program ended 31 Dec 1951, 280,994 recovered dead; p.654 15 distribution centres incl. Columbus ASF Depot; p.659 escort and two telegrams; p.672 escort presents flag; p.690 appropriations $163,869,000.",
+   "accessed": "2026-12-17"
+  },
+  "day-s24": {
+   "kind": "archive",
+   "author": "79th Congress",
+   "title": "An Act to provide for the evacuation and return of the remains of certain persons who died and are buried outside the continental limits of the United States (Public Law 383, ch. 261)",
+   "where": "United States Statutes at Large, vol. 60, pp. 182-183",
+   "year": "1946",
+   "url": "https://www.govinfo.gov/link/statute/60/182",
+   "note": "Approved 16 May 1946; Sec. 3: Secretary of War to return identified remains 'upon application by the next of kin' for interment at places designated by them or in national cemeteries.",
+   "accessed": "2026-12-17"
+  },
+  "day-s25": {
+   "kind": "archive",
+   "author": "War Department, Quartermaster Corps",
+   "title": "Disposition of World War II Armed Forces Dead (pamphlet for next of kin)",
+   "where": "US Government Printing Office, 723548-46 (reprint by WW2 US Medical Research Centre)",
+   "year": "1946",
+   "url": "https://med-dept.com/resources/downloads/disposition_booklet.pdf",
+   "note": "p.2-3 next of kin order: if married, '1. Widow or widower (if not divorced, separated, or remarried). 2. Sons ... over 21 ... 3. Daughters ... over 21 ... 4. Next of kin ... in the order specified for unmarried' (father, mother, brothers...); p.6-7 Options 1-4 (overseas military cemetery; US private cemetery; foreign homeland; US national cemetery); p.8 all costs of exhumation, casketing and shipment borne by Government; p.10-11 Option 2: up to $50 toward burial expenses, escort to the city named by next of kin, may stay up to 72 hours.",
+   "accessed": "2026-12-17"
+  },
+  "day-s26": {
+   "kind": "web",
+   "author": "Kim Clarke",
+   "title": "Gruesome but Honorable Work: The Return of the Dead Program Following World War II",
+   "where": "Perspectives on History, American Historical Association",
+   "year": "2021",
+   "url": "https://www.historians.org/perspectives-article/gruesome-but-honorable-work-the-return-of-the-dead-program-following-world-war-ii-may-2021/",
+   "note": "Congress approved the program unanimously in May 1946 ($92.5 million initially); first war dead reached US shores in October 1947 after steel and coal strikes delayed caskets; more than 171,000 bodies returned at families' request, 110,000 buried in 14 new overseas cemeteries; ended 31 Dec 1951 at $164 million.",
+   "accessed": "2026-12-17"
+  },
+  "day-s27": {
+   "kind": "web",
+   "author": "Justin Taylan",
+   "title": "Manila American Cemetery and Memorial",
+   "where": "Pacific Wrecks",
+   "year": "n.d.",
+   "url": "https://pacificwrecks.com/cemetery/philippines-manila-cemetery.html",
+   "note": "17,058 burials (largest ABMC cemetery); 36,285 names on the Tablets of the Missing; 152 acres; dedicated 8 Dec 1960; on former Fort William McKinley (Fort Bonifacio), Taguig. (ABMC's own site refused automated access.)",
+   "accessed": "2026-12-17"
+  },
+  "day-s28": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Manila American Cemetery and Memorial",
+   "where": "English Wikipedia (citing ABMC)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Manila_American_Cemetery",
+   "note": "Established 1948; 17,206 burials (16,636 US); most killed in New Guinea, the 1941-42 defence or the 1944-45 recapture of the Philippines.",
+   "accessed": "2026-12-17"
+  },
+  "day-s29": {
+   "kind": "archive",
+   "author": "FamilySearch / National Archives",
+   "title": "United States, Headstone Applications for U.S. Military Veterans, 1925-1949 (NARA M1916, M2113; RG 92)",
+   "where": "FamilySearch collection description",
+   "year": "n.d.",
+   "url": "https://www.familysearch.org/en/search/collection/1916249",
+   "note": "Applications for government headstones for veterans buried in private (non-federal) cemeteries; M2113 covers 1941-1949.",
+   "accessed": "2026-12-17"
+  },
+  "day-s30": {
+   "kind": "archive",
+   "author": "National Archives",
+   "title": "Joint Address to Congress Leading to a Declaration of War Against Japan (1941)",
+   "where": "archives.gov, Milestone Documents",
+   "year": "1941",
+   "url": "https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan",
+   "note": "Attack on Pearl Harbor 7 Dec 1941; Roosevelt's address 8 Dec 1941, Congress declared war the same day.",
+   "accessed": "2026-12-17"
+  },
+  "day-s31": {
+   "kind": "archive",
+   "author": "National Archives",
+   "title": "Surrender of Japan (1945)",
+   "where": "archives.gov, Milestone Documents",
+   "year": "1945",
+   "url": "https://www.archives.gov/milestone-documents/surrender-of-japan",
+   "note": "'Aboard the USS Missouri, this instrument of surrender was signed on September 2, 1945.'",
+   "accessed": "2026-12-17"
+  },
+  "day-s32": {
+   "kind": "web",
+   "author": "The National WWII Museum",
+   "title": "What (and When) Is V-J Day?",
+   "where": "nationalww2museum.org",
+   "year": "n.d.",
+   "url": "https://www.nationalww2museum.org/war/articles/what-and-when-v-j-day",
+   "note": "Truman announced Japan's surrender 14 Aug 1945, 7 p.m. Washington time; Hirohito's recorded broadcast aired at noon Tokyo time on 15 Aug 1945.",
+   "accessed": "2026-12-17"
+  },
+  "day-s33": {
+   "kind": "web",
+   "author": "Rocket Homes; Walk Score (property listings)",
+   "title": "Alton Ave, Dayton, OH 45404 (Old North Dayton neighborhood)",
+   "where": "rockethomes.com; walkscore.com",
+   "year": "2026",
+   "url": "https://rockethomes.com/homes/179-alton-ave-dayton-oh-45404",
+   "note": "Listings place Alton Ave, ZIP 45404, in the Old North Dayton neighborhood; houses on the street built c.1905-1916. Street-level identification only (the family's house number was not searched).",
+   "accessed": "2026-12-17"
+  },
+  "day-s34": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing NRIS and Our Lady of the Rosary parish)",
+   "title": "St. Adalbert Polish Catholic Church",
+   "where": "English Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/St._Adalbert_Polish_Catholic_Church",
+   "note": "1511 Valley Street; built 1904, dedicated 30 Apr 1905 by Archbishop Henry K. Moeller; new church first Mass 23 Mar 1967, dedicated 23 Apr 1967; NRHP 7 Nov 1991 (91001581); old church sold by the archdiocese in 2016.",
+   "accessed": "2026-12-17"
+  },
+  "day-s35": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Old North Dayton, Dayton, Ohio",
+   "where": "English Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Old_North_Dayton,_Dayton,_Ohio",
+   "note": "Neighborhood north-east of downtown between the Great Miami and Mad rivers; main streets Troy, Brandt, Valley, Stanley, Leo, Chapel; German, Polish, Hungarian, Lithuanian churches (St. Adalbert's, St. Stephen's, Holy Cross, Our Lady of the Rosary); Kossuth Colony historic district.",
+   "accessed": "2026-12-17"
+  },
+  "day-s36": {
+   "kind": "web",
+   "author": "Wikipedia contributors (citing Roach, The Wright Company, 2014)",
+   "title": "Barney and Smith Car Company",
+   "where": "English Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Barney_and_Smith_Car_Company",
+   "note": "Damaged in the 1913 flood, went into receivership in 1913 and disappeared in 1921.",
+   "accessed": "2026-12-17"
+  },
+  "day-s37": {
+   "kind": "web",
+   "author": "United States Postal Service, Historian",
+   "title": "Rural Free Delivery",
+   "where": "about.usps.com",
+   "year": "n.d.",
+   "url": "https://about.usps.com/who/profile/history/pdf/rural-free-delivery.pdf",
+   "note": "Rural free delivery began 1 Oct 1896, made permanent in 1902; numbered rural routes run out of a post office (e.g. 'Rural Route No. 2, Rochester, Indiana').",
+   "accessed": "2026-12-17"
+  },
+  "day-s38": {
+   "kind": "web",
+   "author": "Premier Health; Otterbein SeniorLife",
+   "title": "SpringMeade Health Center / Otterbein Tipp City SeniorLife Community",
+   "where": "premierhealth.com; otterbein.org",
+   "year": "2026",
+   "url": "https://otterbein.org/find-a-location/tipp-city/",
+   "note": "Skilled nursing, rehabilitation and retirement community (SpringMeade Residence) on a ~40-acre campus near Tipp City; formerly Premier Health's SpringMeade, now Otterbein Tipp City SeniorLife Community.",
+   "accessed": "2026-12-17"
+  }
+ },
+ "open_questions": [
+  "Which unit was the soldier in, and where exactly did he die on 25 June 1945 (battlefield north-west of Davao, or a hospital in the city)? His Individual Deceased Personnel File (IDPF, Army Human Resources Command / NARA RG 92) and his unit's morning reports at NARA St. Louis would say; both are searched by name, so only with the family's OK.",
+  "Where was he first buried (probably a Mindanao burial ground later concentrated into Leyte Cemetery No. 1), who signed the 'Request for Disposition of Remains', which ship brought him from Manila in 1948 and when he reached Dayton? All of this is in the IDPF; the Dayton Herald notice of 1 September 1948 (Dayton Metro Library microfilm) should confirm the date.",
+  "Had the widow remarried before the disposition form arrived (1946-47)? Under the rules this decided whether she or his father chose home burial; the IDPF and Montgomery County Probate Court marriage records would answer it.",
+  "Butler Township's total population in 1940 was not found online; it is in the 1940 Census, Population vol. I, Ohio table of minor civil divisions (census.gov or HathiTrust).",
+  "How many Polish-born people lived in Dayton in 1910 and 1920? The census volumes (1920 Population vol. III, Ohio, foreign-born white by country of birth for cities over 25,000) give it; the 1991 NRHP study notes the 1910 census did not record Dayton's Poles separately.",
+  "When the Polish couple arrived in Dayton, and whether they came directly or via another US industrial city (some Dayton Poles came from Pittsburgh): their 1920 census sheet, naturalization papers (Montgomery County court or NARA Chicago) and St. Adalbert's sacramental registers; name-based, so only with the family's OK.",
+  "Founding date and early history of Dayton's Polish Club and other Polish societies: St. Adalbert's 75th-jubilee book (1978) and centennial booklet (2003, University of Dayton eCommons), and 'Portrait of a Neighborhood: Old North Dayton' (Dayton and Montgomery County Public Library, 1988).",
+  "Which area 'Route 5, Dayton' served in 1941: the 1941 Dayton city directory (rural route listings) or USPS rural route cards at NARA.",
+  "No freely licensed photo of a 1947-48 casket ship (Honda Knot, Lt. George W. Boyce, Dalton Victory) was found on Wikimedia Commons; US Army Signal Corps photos of the Honda Knot under the Golden Gate exist (Google Arts & Culture) and should be in NARA RG 111-SC as public domain. No 1942-45 photo of Wright Field or of wartime Davao was found on Commons (Commons search was overloaded during this work).",
+  "The American Battle Monuments Commission site refused automated access; the official burial count for Manila American Cemetery (sources give 16,859 to 17,206) should be checked at abmc.gov."
+ ],
+ "images": [
+  [
+   "day-flood1913",
+   "File:Ludlow Street - North - Dayton Ohio great flood of 1913.jpg",
+   "Public domain",
+   "Flood water on Ludlow Street, downtown Dayton, March 1913 (photo William F. Cappel)"
+  ],
+  [
+   "day-floodrescue",
+   "File:Dayton Flood Rescue 1.jpg",
+   "Public domain",
+   "Dayton residents rescued in a boat provided by NCR, March 1913"
+  ],
+  [
+   "day-ncr",
+   "File:National Cash Register, Dayton, Ohio (NYPL b12647398-62775).tiff",
+   "Public domain",
+   "The National Cash Register works, Dayton (Detroit Publishing Co. postcard, c.1902-1910)"
+  ],
+  [
+   "day-downtown1928",
+   "File:Ohio - Dayton - NARA - 68146752.jpg",
+   "Public domain",
+   "Air Corps aerial view of downtown Dayton, print received January 1928"
+  ],
+  [
+   "day-mainst1937",
+   "File:Oakwood Street Railway trolleybus 25 passing the Montgomery County Courthouse in 1937.jpg",
+   "Public domain",
+   "Main Street at Third, downtown Dayton, 15 April 1937 (HABS, Eugene F. Schrand)"
+  ],
+  [
+   "day-stadalbert",
+   "File:St. Adalbert Polish Catholic Church.jpg",
+   "CC BY-SA 3.0",
+   "The 1904-05 St. Adalbert Polish church on Valley Street, Old North Dayton (photo 2012, Wdzinc)"
+  ],
+  [
+   "day-parang",
+   "File:Landing of the 24th Division, at Parang, Green Beach, Mindanao.jpg",
+   "Public domain",
+   "24th Infantry Division landing at Parang, Mindanao, 17 April 1945 (Air Evaluation Board photo)"
+  ],
+  [
+   "day-digos",
+   "File:SC 270888 - Men of 1st Bn., 34th RCT, 24th Div., on march to Digos, Mindanao. (52314478170).jpg",
+   "Public domain",
+   "1st Battalion, 34th Infantry, 24th Division on the road to Digos, 26 April 1945 (Signal Corps)"
+  ],
+  [
+   "day-manila",
+   "File:Manila American Cemetery and Memorial - The Tablets of the Missing 2018.jpg",
+   "CC BY-SA 2.0",
+   "Tablets of the Missing, Manila American Cemetery, Taguig (photo 2018, Dan Lundberg)"
+  ]
+ ]
+}

@@ -1,0 +1,1418 @@
+0 HEAD
+1 SUBM @SUBM1@
+1 SOUR Ancestry.com Family Trees
+2 NAME Ancestry.com Member Trees
+2 VERS 2025.08
+2 _TREE sam armentrout Family Tree
+3 RIN 67301684
+3 NOTE sam armentrout Family Tree
+3 _ENV prd
+2 CORP Ancestry.com
+3 PHON 801-705-7000
+3 WWW www.ancestry.com
+3 ADDR 1300 West Traverse Parkway
+4 CONT Lehi, UT  84043
+4 CONT USA
+1 DATE 17 Dec 2026
+2 TIME 13:58:00
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @SUBM1@ SUBM
+1 NAME Ancestry.com Member Trees Submitter
+0 @I38162167794@ INDI
+1 NAME sam /armentrout/
+2 GIVN sam
+2 SURN armentrout
+1 SEX M
+1 FAMC @F9@
+1 BIRT
+2 DATE 1997
+0 @I38162167795@ INDI
+1 NAME Brent A /Armentrout/
+2 GIVN Brent A
+2 SURN Armentrout
+2 SOUR @S622795013@
+3 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milford High School; Year: 1985
+3 DATA
+4 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+3 _APID 1,1265::627378987
+2 SOUR @S622796090@
+3 _APID 1,1788::367823982
+2 SOUR @S622795812@
+3 PAGE Ohio Department of Health, Office of Vital Statistics; Columnbus, Ohio; Ohio Department of Health, Index to Annual Births, 1968-1998
+3 _APID 1,3146::15375589
+2 SOUR @S622796093@
+3 _APID 1,62209::301201715
+2 SOUR @S622796092@
+3 PAGE Ohio Secretary of State Office; Columbus, OH, USA; Ohio Voter Registration Records, 1900-2023
+3 _APID 1,62740::6332299
+1 SEX M
+1 FAMC @F19@
+1 FAMC @F8@
+1 FAMS @F9@
+1 BIRT
+2 DATE 19 Dec 1968
+2 PLAC Ohio, USA
+2 SOUR @S622795013@
+3 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milford High School; Year: 1985
+3 DATA
+4 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+3 _APID 1,1265::627378987
+2 SOUR @S622796090@
+3 _APID 1,1788::367823982
+2 SOUR @S622795812@
+3 PAGE Ohio Department of Health, Office of Vital Statistics; Columnbus, Ohio; Ohio Department of Health, Index to Annual Births, 1968-1998
+3 _APID 1,3146::15375589
+2 SOUR @S622796093@
+3 _APID 1,62209::301201715
+2 SOUR @S622796092@
+3 PAGE Ohio Secretary of State Office; Columbus, OH, USA; Ohio Voter Registration Records, 1900-2023
+3 _APID 1,62740::6332299
+1 RESI
+2 DATE 1985
+2 PLAC Milford, Ohio, USA
+2 SOUR @S622795013@
+3 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milford High School; Year: 1985
+3 DATA
+4 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+3 _APID 1,1265::627378987
+1 RESI
+2 DATE 1993
+2 PLAC Tipp City, OH
+2 SOUR @S622796090@
+3 _APID 1,1788::367823982
+1 RESI
+2 DATE 1995
+2 PLAC Troy, OH
+2 SOUR @S622796090@
+3 _APID 1,1788::367823982
+1 RESI
+2 DATE 1996-2008
+2 PLAC Troy, Ohio, USA
+2 SOUR @S622796093@
+3 _APID 1,62209::301201715
+1 RESI
+2 DATE 1997
+1 RESI
+2 DATE 2010-2012
+2 PLAC Dayton, Ohio, USA
+2 SOUR @S622796093@
+3 _APID 1,62209::301201715
+1 RESI
+2 PLAC Milford, OH
+2 SOUR @S622796090@
+3 _APID 1,1788::367823982
+1 RESI
+2 PLAC Tipp City, OH
+2 SOUR @S622796090@
+3 _APID 1,1788::367823982
+1 RESI
+2 PLAC Tipp City, Ohio, USA
+2 SOUR @S622796093@
+3 _APID 1,62209::301201715
+2 SOUR @S622796092@
+3 PAGE Ohio Secretary of State Office; Columbus, OH, USA; Ohio Voter Registration Records, 1900-2023
+3 _APID 1,62740::6332299
+1 SOUR @S622795013@
+2 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milford High School; Year: 1985
+2 DATA
+3 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+2 _APID 1,1265::627378987
+1 SOUR @S622796090@
+2 _APID 1,1788::367823982
+1 SOUR @S622795812@
+2 PAGE Ohio Department of Health, Office of Vital Statistics; Columnbus, Ohio; Ohio Department of Health, Index to Annual Births, 1968-1998
+2 _APID 1,3146::15375589
+1 SOUR @S622796093@
+2 _APID 1,62209::301201715
+1 SOUR @S622796092@
+2 PAGE Ohio Secretary of State Office; Columbus, OH, USA; Ohio Voter Registration Records, 1900-2023
+2 _APID 1,62740::6332299
+1 OBJE @O1@
+2 _PRIM Y
+2 _CROP
+3 _LEFT 76
+3 _TOP 92
+3 _WDTH 303
+3 _HGHT 367
+3 _TYPE primary
+0 @I38162167796@ INDI
+1 NAME charles /armentrout/
+2 GIVN charles
+2 SURN armentrout
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862677
+1 SEX M
+1 FAMC @F11@
+1 FAMS @F8@
+1 BIRT
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862677
+1 RESI
+2 DATE 1950
+2 PLAC Goshen, Champaign, Ohio, USA
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862677
+2 NOTE Relation to Head of House: Son; Marital Status: Never Married
+1 RESI
+2 DATE 1967
+2 PLAC milford OH
+1 SOUR @S622796144@
+2 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+2 _APID 1,62308::203862677
+0 @I38162167797@ INDI
+1 NAME nathalea /polfer/
+2 GIVN nathalea
+2 SURN polfer
+1 SEX F
+1 FAMC @F18@
+1 FAMS @F8@
+1 RESI
+2 DATE 1967
+2 PLAC milford OH
+0 @I202133111841@ INDI
+1 NAME Cathy /Stefanko/
+2 GIVN Cathy
+2 SURN Stefanko
+2 SOUR @S622795013@
+3 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milton-Union High School; Year: 1985
+3 DATA
+4 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+3 _APID 1,1265::1249836323
+1 SEX F
+1 FAMC @F5@
+1 FAMS @F9@
+1 BIRT
+2 DATE abt 1969
+2 SOUR @S622795013@
+3 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milton-Union High School; Year: 1985
+3 DATA
+4 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+3 _APID 1,1265::1249836323
+1 RESI
+2 DATE 1985
+2 PLAC West Milton, Ohio, USA
+2 SOUR @S622795013@
+3 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milton-Union High School; Year: 1985
+3 DATA
+4 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+3 _APID 1,1265::1249836323
+1 SOUR @S622795013@
+2 PAGE "U.S., School Yearbooks, 1880-2012"; School Name: Milton-Union High School; Year: 1985
+2 DATA
+3 WWW https://www.classmates.com/yearbooks/?page=1&s=81166&utm_source=ancestry&utm_medium=unpaid&utm_campaign=partnerships&utm_term=yearbook&utm_content=81166
+2 _APID 1,1265::1249836323
+1 OBJE @O2@
+2 _PRIM Y
+2 _CROP
+3 _LEFT 345
+3 _TOP 172
+3 _WDTH 1380
+3 _HGHT 805
+3 _TYPE primary
+0 @I202133111867@ INDI
+1 NAME edward /stefanko/
+2 GIVN edward
+2 SURN stefanko
+2 SOUR @S622795022@
+3 PAGE Publication Date: 21/ Jun/ 2019; Publication Place: Dayton, OH, USA
+3 _APID 1,2190::142286877
+1 SEX M
+1 FAMC @F10@
+1 FAMS @F5@
+1 BIRT
+2 DATE 1941
+2 SOUR @S622795022@
+3 PAGE Publication Date: 21/ Jun/ 2019; Publication Place: Dayton, OH, USA
+3 _APID 1,2190::142286877
+1 RESI
+2 PLAC West Milton
+2 SOUR @S622795022@
+3 PAGE Publication Date: 21/ Jun/ 2019; Publication Place: Dayton, OH, USA
+3 _APID 1,2190::142286877
+1 DEAT
+2 DATE 29 Dec 2016
+2 PLAC Miami County
+2 SOUR @S622795022@
+3 PAGE Publication Date: 21/ Jun/ 2019; Publication Place: Dayton, OH, USA
+3 _APID 1,2190::142286877
+1 SOUR @S622795022@
+2 PAGE Publication Date: 21/ Jun/ 2019; Publication Place: Dayton, OH, USA
+2 _APID 1,2190::142286877
+0 @I202372510996@ INDI
+1 NAME Sandra /Stefanko/
+2 GIVN Sandra
+2 SURN Stefanko
+2 SOUR @S622795022@
+3 PAGE Publication Place: Warrensburg, Ohio, USA; URL: http://www.tributes.com/obituary/print_selections/103481487?type=1
+3 DATA
+4 WWW http://www.tributes.com/obituary/print_selections/103481487?type=1
+3 _APID 1,2190::211541010
+1 SEX F
+1 FAMC @F12@
+1 FAMS @F5@
+1 BIRT
+2 DATE 4 May 1942
+1 SOUR @S622795022@
+2 PAGE Publication Place: Warrensburg, Ohio, USA; URL: http://www.tributes.com/obituary/print_selections/103481487?type=1
+2 DATA
+3 WWW http://www.tributes.com/obituary/print_selections/103481487?type=1
+2 _APID 1,2190::211541010
+0 @I202660989016@ INDI
+1 NAME Edward /Jackson/
+2 GIVN Edward
+2 SURN Jackson
+2 SOUR @S622795022@
+3 PAGE Publication Place: Warrensburg, Ohio, USA; URL: http://www.tributes.com/obituary/print_selections/103481487?type=1
+3 DATA
+4 WWW http://www.tributes.com/obituary/print_selections/103481487?type=1
+3 _APID 1,2190::150267070
+2 SOUR @S622795805@
+3 PAGE National Archives at St. Louis; St. Louis, Missouri; Draft Registration Cards For Ohio, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 693
+3 _APID 1,2238::200613647
+2 SOUR @S622795606@
+3 PAGE National Archives at Washington DC; Washington DC, USA; Applications for Headstones For U.S. Military Veterans, 1925-1941; NAID: 596118; Record Group Number: 92; Record Group Title: Records of the Office of the Quartermaster General
+3 _APID 1,2375::929650
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763930
+2 SOUR @S622795812@
+3 PAGE Ohio Department of Health, Office of Vital Statistics; Columnbus, Ohio; Ohio Department of Health, Index to Annual Births
+3 _APID 1,3146::1334554
+2 SOUR @S622795603@
+3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+3 _APID 1,3693::30089834
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133261
+2 SOUR @S622795647@
+3 PAGE National Archives at College Park; College Park, Maryland, USA; Electronic Army Serial Number Merged File, 1938-1946; NAID: 1263923; Record Group Title: Records of the National Archives and Records Administration, 1789-ca. 2007; Record Group: 64; B
+4 CONC ox Numbe
+3 _APID 1,8939::6257048
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945396/edward-charles-jackson
+3 _APID 1,60525::7241365
+2 SOUR @S622795056@
+3 PAGE Dayton Daily News; Publication Date: 14 Aug 2016; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 DATA
+4 WWW https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 _APID 1,61843::732622451
+2 SOUR @S622795795@
+3 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+4 CONC ,0.14378
+3 DATA
+4 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+3 _APID 1,62116::308938014
+1 SEX M
+1 FAMC @F14@
+1 FAMS @F12@
+1 BIRT
+2 DATE 31 Aug 1920
+2 PLAC Montgomery, Ohio, USA
+2 SOUR @S622795805@
+3 PAGE National Archives at St. Louis; St. Louis, Missouri; Draft Registration Cards For Ohio, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 693
+3 _APID 1,2238::200613647
+2 SOUR @S622795606@
+3 PAGE National Archives at Washington DC; Washington DC, USA; Applications for Headstones For U.S. Military Veterans, 1925-1941; NAID: 596118; Record Group Number: 92; Record Group Title: Records of the Office of the Quartermaster General
+3 _APID 1,2375::929650
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763930
+2 SOUR @S622795812@
+3 PAGE Ohio Department of Health, Office of Vital Statistics; Columnbus, Ohio; Ohio Department of Health, Index to Annual Births
+3 _APID 1,3146::1334554
+2 SOUR @S622795603@
+3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+3 _APID 1,3693::30089834
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133261
+2 SOUR @S622795647@
+3 PAGE National Archives at College Park; College Park, Maryland, USA; Electronic Army Serial Number Merged File, 1938-1946; NAID: 1263923; Record Group Title: Records of the National Archives and Records Administration, 1789-ca. 2007; Record Group: 64; B
+4 CONC ox Numbe
+3 _APID 1,8939::6257048
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945396/edward-charles-jackson
+3 _APID 1,60525::7241365
+2 SOUR @S622795795@
+3 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+4 CONC ,0.14378
+3 DATA
+4 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+3 _APID 1,62116::308938014
+1 RESI
+2 DATE 1930
+2 PLAC Dayton, Montgomery, Ohio, USA
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133261
+2 NOTE Marital Status: Single; Relation to Head of House: Son
+1 RESI
+2 DATE 1935
+2 PLAC Dayton, Ohio
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763930
+1 RESI
+2 DATE 1940
+2 PLAC Butler Township, Butler, Montgomery, Ohio, USA
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763930
+2 NOTE Marital Status: Single; Relation to Head of House: Son
+1 RESI
+2 DATE Abt 1941
+2 PLAC Route 5 , Dayton , O.
+2 SOUR @S622795795@
+3 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+4 CONC ,0.14378
+3 DATA
+4 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+3 _APID 1,62116::308938014
+1 EVEN
+2 TYPE Obit in Newspaper
+2 DATE 1 Sep 1948
+2 PLAC Dayton, Ohio
+2 SOUR @S622795746@
+3 PAGE  1 Sep 1948
+3 DATA
+4 WWW https://www.newspapers.com/article/the-dayton-herald/170374529/?xid=637
+3 OBJE @O3@
+2 OBJE @O3@
+1 RESI
+2 DATE Before 1951
+2 PLAC Ohio
+2 SOUR @S622795603@
+3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+3 _APID 1,3693::30089834
+1 RESI
+2 PLAC Dayton, Ohio
+2 SOUR @S622795805@
+3 PAGE National Archives at St. Louis; St. Louis, Missouri; Draft Registration Cards For Ohio, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 693
+3 _APID 1,2238::200613647
+1 DEAT
+2 DATE 25 Jun 1945
+2 PLAC Davao, Philippines
+2 SOUR @S622795606@
+3 PAGE National Archives at Washington DC; Washington DC, USA; Applications for Headstones For U.S. Military Veterans, 1925-1941; NAID: 596118; Record Group Number: 92; Record Group Title: Records of the Office of the Quartermaster General
+3 _APID 1,2375::929650
+2 SOUR @S622795603@
+3 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+3 _APID 1,3693::30089834
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945396/edward-charles-jackson
+3 _APID 1,60525::7241365
+2 OBJE @O3@
+1 BURI
+2 PLAC Dayton, Ohio, USA
+2 SOUR @S622795606@
+3 PAGE National Archives at Washington DC; Washington DC, USA; Applications for Headstones For U.S. Military Veterans, 1925-1941; NAID: 596118; Record Group Number: 92; Record Group Title: Records of the Office of the Quartermaster General
+3 _APID 1,2375::929650
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945396/edward-charles-jackson
+3 _APID 1,60525::7241365
+1 SOUR @S622795641@
+2 PAGE Ancestry Family Tree
+2 _APID 190058623380:1030:35428179
+2 _APID 412320308155:1030:118956511
+1 SOUR @S622795022@
+2 PAGE Publication Place: Warrensburg, Ohio, USA; URL: http://www.tributes.com/obituary/print_selections/103481487?type=1
+2 DATA
+3 WWW http://www.tributes.com/obituary/print_selections/103481487?type=1
+2 _APID 1,2190::150267070
+1 SOUR @S622795805@
+2 PAGE National Archives at St. Louis; St. Louis, Missouri; Draft Registration Cards For Ohio, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 693
+2 _APID 1,2238::200613647
+1 SOUR @S622795606@
+2 PAGE National Archives at Washington DC; Washington DC, USA; Applications for Headstones For U.S. Military Veterans, 1925-1941; NAID: 596118; Record Group Number: 92; Record Group Title: Records of the Office of the Quartermaster General
+2 _APID 1,2375::929650
+1 SOUR @S622795614@
+2 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+2 _APID 1,2442::31763930
+1 SOUR @S622795812@
+2 PAGE Ohio Department of Health, Office of Vital Statistics; Columnbus, Ohio; Ohio Department of Health, Index to Annual Births
+2 _APID 1,3146::1334554
+1 SOUR @S622795603@
+2 PAGE Social Security Administration; Washington D.C., USA; Social Security Death Index, Master File
+2 _APID 1,3693::30089834
+1 SOUR @S622795799@
+2 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+2 _APID 1,6224::70133261
+1 SOUR @S622795647@
+2 PAGE National Archives at College Park; College Park, Maryland, USA; Electronic Army Serial Number Merged File, 1938-1946; NAID: 1263923; Record Group Title: Records of the National Archives and Records Administration, 1789-ca. 2007; Record Group: 64; B
+3 CONC ox Numbe
+2 _APID 1,8939::6257048
+1 SOUR @S622795062@
+2 DATA
+3 WWW https://www.findagrave.com/memorial/53945396/edward-charles-jackson
+2 _APID 1,60525::7241365
+1 SOUR @S622795056@
+2 PAGE Dayton Daily News; Publication Date: 14 Aug 2016; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+2 DATA
+3 WWW https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+2 _APID 1,61843::732622451
+1 SOUR @S622795795@
+2 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+3 CONC ,0.14378
+2 DATA
+3 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+2 _APID 1,62116::308938014
+1 SOUR @S622795746@
+2 PAGE  1 Sep 1948
+2 DATA
+3 WWW https://www.newspapers.com/article/the-dayton-herald/170374529/?xid=637
+2 OBJE @O3@
+1 OBJE @O3@
+0 @I202660989396@ INDI
+1 NAME Edward F /Jackson/
+2 GIVN Edward F
+2 SURN Jackson
+2 SOUR @S622795805@
+3 PAGE National Archives at St. Louis; St. Louis, Missouri; Draft Registration Cards For Ohio, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 693
+3 _APID 1,2238::215613647
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763926
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133268
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945397/edward-franklin-jackson
+3 _APID 1,60525::7241366
+1 SEX M
+1 FAMC @F4@
+1 FAMS @F14@
+1 BIRT
+2 DATE abt 1879
+2 PLAC Ohio
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763926
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133268
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945397/edward-franklin-jackson
+3 _APID 1,60525::7241366
+1 RESI
+2 DATE 1930
+2 PLAC Dayton, Montgomery, Ohio, USA
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133268
+2 NOTE Marital Status: Married; Relation to Head of House: Head; Occupation: Contractor
+1 RESI
+2 DATE 1935
+2 PLAC Dayton, Ohio
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763926
+1 RESI
+2 DATE 1940
+2 PLAC Butler Township, Butler, Montgomery, Ohio, USA
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763926
+2 NOTE Occupation: Painter; Marital Status: Married; Relation to Head of House: Head
+1 DEAT
+2 DATE 18 February 1957
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945397/edward-franklin-jackson
+3 _APID 1,60525::7241366
+1 BURI
+2 PLAC Dayton, Montgomery County, Ohio, United States of America
+2 SOUR @S622795062@
+3 DATA
+4 WWW https://www.findagrave.com/memorial/53945397/edward-franklin-jackson
+3 _APID 1,60525::7241366
+1 SOUR @S622795641@
+2 PAGE Ancestry Family Tree
+2 _APID 192346314141:1030:35428179
+1 SOUR @S622795805@
+2 PAGE National Archives at St. Louis; St. Louis, Missouri; Draft Registration Cards For Ohio, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 693
+2 _APID 1,2238::215613647
+1 SOUR @S622795614@
+2 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+2 _APID 1,2442::31763926
+1 SOUR @S622795799@
+2 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+2 _APID 1,6224::70133268
+1 SOUR @S622795062@
+2 DATA
+3 WWW https://www.findagrave.com/memorial/53945397/edward-franklin-jackson
+2 _APID 1,60525::7241366
+0 @I202660989443@ INDI
+1 NAME Charlotte L /Sobieskl/
+2 GIVN Charlotte L
+2 SURN Sobieskl
+2 SOUR @S622795022@
+3 PAGE Baker hazelsnider; Publication Place: Warrensburg, Ohio, USA; URL: http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+3 DATA
+4 WWW http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+3 _APID 1,2190::501924976
+2 SOUR @S622795056@
+3 PAGE Dayton Daily News; Publication Date: 14 Aug 2016; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 DATA
+4 WWW https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 _APID 1,61843::663595392
+2 SOUR @S622795795@
+3 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+4 CONC ,0.14378
+3 DATA
+4 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+3 _APID 1,62116::299045764
+1 SEX F
+1 FAMC @F2@
+1 FAMS @F12@
+1 BIRT
+2 DATE abt 1920
+2 PLAC  Ohio, USA
+2 SOUR @S622795022@
+3 PAGE Baker hazelsnider; Publication Place: Warrensburg, Ohio, USA; URL: http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+3 DATA
+4 WWW http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+3 _APID 1,2190::501924976
+2 SOUR @S622795056@
+3 PAGE Dayton Daily News; Publication Date: 14 Aug 2016; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 DATA
+4 WWW https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 _APID 1,61843::663595392
+2 SOUR @S622795795@
+3 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+4 CONC ,0.14378
+3 DATA
+4 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+3 _APID 1,62116::299045764
+1 RESI
+2 DATE Abt 1941
+2 PLAC 272 Alton Avenue
+2 SOUR @S622795795@
+3 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+4 CONC ,0.14378
+3 DATA
+4 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+3 _APID 1,62116::299045764
+1 DEAT
+2 DATE 11 Aug 2016
+2 PLAC Spring Meade
+2 SOUR @S622795022@
+3 PAGE Baker hazelsnider; Publication Place: Warrensburg, Ohio, USA; URL: http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+3 DATA
+4 WWW http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+3 _APID 1,2190::501924976
+2 SOUR @S622795056@
+3 PAGE Dayton Daily News; Publication Date: 14 Aug 2016; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 DATA
+4 WWW https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+3 _APID 1,61843::663595392
+1 SOUR @S622795641@
+2 PAGE Ancestry Family Tree
+2 _APID 29105899367:1030:35428179
+2 _APID 412320261253:1030:118956511
+1 SOUR @S622795022@
+2 PAGE Baker hazelsnider; Publication Place: Warrensburg, Ohio, USA; URL: http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+2 DATA
+3 WWW http://www.bakerhazelsnider.com/book-of-memories/2682288/CEKUN-CHARLOTTE/service-details.php
+2 _APID 1,2190::501924976
+1 SOUR @S622795056@
+2 PAGE Dayton Daily News; Publication Date: 14 Aug 2016; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+2 DATA
+3 WWW https://www.newspapers.com/image/430326347/?article=6be6630c-1c95-41ab-aad1-715060bec502&focus=0.8098826,0.15688601,0.9671927,0.27459192&xid=3355
+2 _APID 1,61843::663595392
+1 SOUR @S622795795@
+2 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+3 CONC ,0.14378
+2 DATA
+3 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+2 _APID 1,62116::299045764
+0 @I202661015059@ INDI
+1 NAME Mary E /Jackson/
+2 GIVN Mary E
+2 SURN Jackson
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763928
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133176
+1 SEX F
+1 FAMS @F14@
+1 BIRT
+2 DATE abt 1883
+2 PLAC Ohio
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763928
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133176
+1 RESI
+2 DATE 1930
+2 PLAC Dayton, Montgomery, Ohio, USA
+2 SOUR @S622795799@
+3 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+3 _APID 1,6224::70133176
+2 NOTE Marital Status: Married; Relation to Head of House: Wife
+1 RESI
+2 DATE 1935
+2 PLAC Dayton, Ohio
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763928
+1 RESI
+2 DATE 1940
+2 PLAC Butler Township, Butler, Montgomery, Ohio, USA
+2 SOUR @S622795614@
+3 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+3 _APID 1,2442::31763928
+2 NOTE Marital Status: Married; Relation to Head of House: Wife
+1 SOUR @S622795614@
+2 PAGE Year: 1940; Census Place: Butler, Montgomery, Ohio; Roll: m-t0627-03118; Page: 3A; Enumeration District: 57-3
+2 _APID 1,2442::31763928
+1 SOUR @S622795799@
+2 PAGE Year: 1930; Census Place: Dayton, Montgomery, Ohio; Page: 6B; Enumeration District: 0217; FHL microfilm: 2341590
+2 _APID 1,6224::70133176
+0 @I202661019393@ INDI
+1 NAME Marianna Helen /Konopcynski/
+2 GIVN Marianna Helen
+2 SURN Konopcynski
+1 SEX F
+1 FAMC @F7@
+1 FAMS @F2@
+1 BIRT
+2 DATE 25 MAR 1885
+2 PLAC Warsaw, Poland
+1 DEAT
+2 DATE 24 OCT 1949
+2 PLAC dayton, montgomery, ohio, usa
+1 OBJE @O5@
+2 _PRIM Y
+1 OBJE @O4@
+0 @I202661020007@ INDI
+1 NAME Anthony /Sobieski/
+2 GIVN Anthony
+2 SURN Sobieski
+1 SEX M
+1 FAMC @F1@
+1 FAMS @F2@
+1 BIRT
+2 DATE 23 apr 1884
+2 PLAC Kozice, Poland (Polish Province controlled by Russia at that time)
+1 DEAT
+2 DATE 21 JUN 1953
+2 PLAC Dayton, Ohio
+1 OBJE @O6@
+2 _PRIM Y
+0 @I202661020019@ INDI
+1 NAME Jacob /Konopcynski/
+2 GIVN Jacob
+2 SURN Konopcynski
+1 SEX M
+1 FAMS @F7@
+1 BIRT
+2 DATE abt. 1860
+2 PLAC Poland
+0 @I202661020030@ INDI
+1 NAME Zazona //
+2 GIVN Zazona
+1 SEX F
+1 FAMS @F7@
+1 BIRT
+2 DATE 1860
+2 PLAC Poland
+0 @I202661020043@ INDI
+1 NAME Tekla /Waszkowska/
+2 GIVN Tekla
+2 SURN Waszkowska
+1 SEX F
+1 FAMC @F6@
+1 FAMS @F1@
+1 BIRT
+2 DATE 1854
+2 PLAC Poland
+1 DEAT
+2 DATE aft 1887
+2 PLAC Poland
+0 @I202661020070@ INDI
+1 NAME Kasimir /Sobieski/
+2 GIVN Kasimir
+2 SURN Sobieski
+1 SEX M
+1 FAMS @F1@
+1 BIRT
+2 DATE abt. 1860
+2 PLAC Prussia (Polish province controlled by Russia at that time)
+1 DEAT
+2 DATE before 1900
+0 @I202661020073@ INDI
+1 NAME Agnieszka /Kwiatkowska/
+2 GIVN Agnieszka
+2 SURN Kwiatkowska
+1 SEX F
+1 FAMS @F6@
+1 BIRT
+2 PLAC Poland
+0 @I202661020077@ INDI
+1 NAME Jakub /Waszkowski/
+2 GIVN Jakub
+2 SURN Waszkowski
+1 SEX M
+1 FAMC @F17@
+1 FAMS @F6@
+1 BIRT
+2 DATE 1826
+2 PLAC Przybranówek, Kujawsko-Pomorskie, Poland
+0 @I202661020087@ INDI
+1 NAME Jan /Waszkowski/
+2 GIVN Jan
+2 SURN Waszkowski
+1 SEX M
+1 FAMS @F17@
+1 BIRT
+2 DATE January 8 1805
+2 PLAC wołuszewo, Poland
+0 @I202661020332@ INDI
+1 NAME Charles Marvin /Armentrout/
+2 GIVN Charles Marvin
+2 SURN Armentrout
+2 SOUR @S622796093@
+3 PAGE U.S., Index to Public Records, 1994-2019 Record
+3 _APID 1,62209::301194986
+1 SEX M
+2 SOUR @S622796093@
+3 PAGE U.S., Index to Public Records, 1994-2019 Record
+3 _APID 1,62209::301194986
+1 FAMS @F19@
+1 BIRT
+2 DATE Dec 1942
+2 SOUR @S622796093@
+3 PAGE U.S., Index to Public Records, 1994-2019 Record
+3 _APID 1,62209::301194986
+1 SOUR @S622796093@
+2 PAGE U.S., Index to Public Records, 1994-2019 Record
+2 _APID 1,62209::301194986
+0 @I202661020507@ INDI
+1 NAME Marvin O /Armentrout/
+2 GIVN Marvin O
+2 SURN Armentrout
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862675
+1 SEX M
+1 FAMS @F11@
+1 BIRT
+2 DATE abt 1911
+2 PLAC Missouri
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862675
+1 RESI
+2 DATE 1950
+2 PLAC Goshen, Champaign, Ohio, USA
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862675
+2 NOTE Occupation: Law Implement Salesman; Relation to Head of House: Head; Marital Status: Married
+1 SOUR @S622796144@
+2 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+2 _APID 1,62308::203862675
+0 @I202661020614@ INDI
+1 NAME David /Armentrout/
+2 GIVN David
+2 SURN Armentrout
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862678
+1 SEX M
+1 FAMC @F11@
+1 BIRT
+2 DATE abt 1945
+2 PLAC Ohio
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862678
+1 RESI
+2 DATE 1950
+2 PLAC Goshen, Champaign, Ohio, USA
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862678
+2 NOTE Relation to Head of House: Son; Marital Status: Never Married
+1 RESI
+2 PLAC Goshen, Champaign, Ohio
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862678
+1 SOUR @S622796144@
+2 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+2 _APID 1,62308::203862678
+0 @I202661020615@ INDI
+1 NAME Juanita /Armentrout/
+2 GIVN Juanita
+2 SURN Armentrout
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862676
+1 SEX F
+1 FAMS @F11@
+1 BIRT
+2 DATE abt 1897
+2 PLAC Ohio
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862676
+1 RESI
+2 DATE 1950
+2 PLAC Goshen, Champaign, Ohio, USA
+2 SOUR @S622796144@
+3 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+3 _APID 1,62308::203862676
+2 NOTE Relation to Head of House: Wife; Marital Status: Married
+1 SOUR @S622796144@
+2 PAGE National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Goshen, Champaign, Ohio; Roll: 1544; Page: 12; Enumeration District: 11-5
+2 _APID 1,62308::203862676
+0 @I202661020746@ INDI
+1 NAME Claudine A /Pulfer/
+2 GIVN Claudine A
+2 SURN Pulfer
+2 SOUR @S633704789@
+3 PAGE Ohio Department of Health; Columbus, OH, USA; Ohio Deaths, 1908-1932, 1938-1944, and 1958-2007
+3 _APID 1,5763::7372132
+1 SEX F
+1 FAMC @F13@
+1 FAMS @F18@
+1 BIRT
+2 DATE 18 May 1915
+2 PLAC Ohio
+2 SOUR @S633704789@
+3 PAGE Ohio Department of Health; Columbus, OH, USA; Ohio Deaths, 1908-1932, 1938-1944, and 1958-2007
+3 _APID 1,5763::7372132
+1 RESI
+2 PLAC Logan, Logan, Ohio, USA
+2 SOUR @S633704789@
+3 PAGE Ohio Department of Health; Columbus, OH, USA; Ohio Deaths, 1908-1932, 1938-1944, and 1958-2007
+3 _APID 1,5763::7372132
+2 NOTE Occupation: Occupation Not Classifiable; Marital Status: Widowed
+1 DEAT
+2 DATE 30 Jul 2004
+2 PLAC USA
+2 SOUR @S633704789@
+3 PAGE Ohio Department of Health; Columbus, OH, USA; Ohio Deaths, 1908-1932, 1938-1944, and 1958-2007
+3 _APID 1,5763::7372132
+1 SOUR @S633704789@
+2 PAGE Ohio Department of Health; Columbus, OH, USA; Ohio Deaths, 1908-1932, 1938-1944, and 1958-2007
+2 _APID 1,5763::7372132
+0 @I202801327318@ INDI
+1 NAME Leona Bernadette /ZAREMBA Stefanko/
+2 GIVN Leona Bernadette
+2 SURN ZAREMBA Stefanko
+1 SEX F
+1 FAMC @F3@
+1 FAMS @F10@
+1 BIRT
+2 DATE 20 Oct 1912
+2 PLAC Norfolk Southern Pittsburgh Line, Pa, USA
+1 DEAT
+2 DATE 10 Mar 2007
+2 PLAC 15237 Pittsburgh, Allegheny, Pa. USA
+0 @I202801327340@ INDI
+1 NAME Stephen Joseph /Stefanko/
+2 GIVN Stephen Joseph
+2 SURN Stefanko
+1 SEX M
+1 FAMC @F16@
+1 FAMS @F10@
+1 BIRT
+2 DATE 1 Aug 1912
+2 PLAC Pittsburgh, Allegheny, Pennsylvania, USA
+1 DEAT
+2 DATE 17 Jan 1992
+2 PLAC Pittsburgh, Allegheny, Pennsylvania, USA
+0 @I202801327501@ INDI
+1 NAME Charles Bernard /ZAREMBA/
+2 GIVN Charles Bernard
+2 SURN ZAREMBA
+1 SEX M
+1 FAMC @F15@
+1 FAMS @F3@
+1 BIRT
+2 DATE 28 Jan 1880
+2 PLAC Toysfstal Zemplin Megye Austria Hungary (Czechoslovakia )
+1 DEAT
+2 DATE 7 Mar 1962
+2 PLAC 1122 Hodgkiss St, Pittsburgh, Allegheny, Pa, USA
+0 @I202801327526@ INDI
+1 NAME Rose M /DUDICH Zaremba/
+2 GIVN Rose M
+2 SURN DUDICH Zaremba
+1 SEX F
+1 FAMS @F3@
+1 BIRT
+2 DATE 12 Sep 1887
+2 PLAC Josef Stahl, Czechoslovakia, Hungary
+1 DEAT
+2 DATE 19 Jan 1972
+0 @I202801327544@ INDI
+1 NAME Istvan /Zaremba/
+2 GIVN Istvan
+2 SURN Zaremba
+1 SEX M
+1 FAMS @F15@
+1 BIRT
+2 PLAC Slovakia
+1 DEAT
+2 PLAC Slovakia
+0 @I202801327559@ INDI
+1 NAME Granville J /Jackson/
+2 GIVN Granville J
+2 SURN Jackson
+1 SEX M
+1 FAMS @F4@
+1 BIRT
+2 DATE Nov 1846
+2 PLAC Ohio, USA
+1 DEAT
+2 DATE 22 July 1930
+0 @I202801327564@ INDI
+1 NAME Caroline /Carnes/
+2 GIVN Caroline
+2 SURN Carnes
+1 SEX F
+1 FAMS @F4@
+1 BIRT
+2 DATE 26 July 1850
+2 PLAC Greene County, Ohio, United States of America
+1 DEAT
+2 DATE 1 December 1922
+2 PLAC Fayette County, Ohio, United States of America
+0 @I202801328469@ INDI
+1 NAME Alzbeta /Bakajsa/
+2 GIVN Alzbeta
+2 SURN Bakajsa
+1 SEX F
+1 FAMS @F16@
+1 BIRT
+2 DATE ABT 1877
+2 PLAC Slavonia
+1 DEAT
+2 DATE About 1953
+2 PLAC Pittsburgh, Allegheny, Pennsylvania, USA
+0 @I202801328547@ INDI
+1 NAME arlington /wical/
+2 GIVN arlington
+2 SURN wical
+1 SEX M
+1 FAMS @F13@
+0 @I202801328702@ INDI
+1 NAME Cloe L. /Clayton/
+2 GIVN Cloe L.
+2 SURN Clayton
+1 SEX F
+1 FAMS @F13@
+1 BIRT
+2 DATE JAN 1883
+2 PLAC ?Perry Twp, Shelby Co, OH
+1 DEAT
+2 DATE 29 JUN 1967
+2 PLAC Bellefontain, Logan Co, OH
+0 @F1@ FAM
+1 HUSB @I202661020070@
+1 WIFE @I202661020043@
+1 CHIL @I202661020007@
+0 @F2@ FAM
+1 HUSB @I202661020007@
+1 WIFE @I202661019393@
+1 CHIL @I202660989443@
+0 @F3@ FAM
+1 HUSB @I202801327501@
+1 WIFE @I202801327526@
+1 CHIL @I202801327318@
+0 @F4@ FAM
+1 HUSB @I202801327559@
+1 WIFE @I202801327564@
+1 CHIL @I202660989396@
+0 @F5@ FAM
+1 HUSB @I202133111867@
+1 WIFE @I202372510996@
+1 CHIL @I202133111841@
+0 @F6@ FAM
+1 HUSB @I202661020077@
+1 WIFE @I202661020073@
+1 CHIL @I202661020043@
+0 @F7@ FAM
+1 HUSB @I202661020019@
+1 WIFE @I202661020030@
+1 CHIL @I202661019393@
+0 @F8@ FAM
+1 HUSB @I38162167796@
+1 WIFE @I38162167797@
+1 CHIL @I38162167795@
+0 @F9@ FAM
+1 HUSB @I38162167795@
+1 WIFE @I202133111841@
+1 CHIL @I38162167794@
+0 @F10@ FAM
+1 HUSB @I202801327340@
+1 WIFE @I202801327318@
+1 CHIL @I202133111867@
+0 @F11@ FAM
+1 HUSB @I202661020507@
+1 WIFE @I202661020615@
+1 CHIL @I202661020614@
+1 CHIL @I38162167796@
+0 @F12@ FAM
+1 HUSB @I202660989016@
+1 WIFE @I202660989443@
+1 CHIL @I202372510996@
+1 MARR
+2 DATE Abt 1941
+2 SOUR @S622795795@
+3 PAGE The Dayton Herald; Publication Date: 20/ Feb/ 1941; Publication Place: Dayton, Ohio, USA; URL: https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363
+4 CONC ,0.14378
+3 DATA
+4 WWW https://www.newspapers.com/image/392634094/?article=d7e9b9d6-a88d-41af-99a1-78fe45b57d60/781c40ac-1dd5-47b4-a6c5-09a44f062908&focus=0.018153641,0.6814363,0.14378433,0.74139917&xid=3398
+3 _WPID 1,62116::299045764
+3 _HPID 1,62116::308938014
+0 @F13@ FAM
+1 HUSB @I202801328547@
+1 WIFE @I202801328702@
+1 CHIL @I202661020746@
+0 @F14@ FAM
+1 HUSB @I202660989396@
+1 WIFE @I202661015059@
+1 CHIL @I202660989016@
+0 @F15@ FAM
+1 HUSB @I202801327544@
+1 CHIL @I202801327501@
+0 @F16@ FAM
+1 WIFE @I202801328469@
+1 CHIL @I202801327340@
+0 @F17@ FAM
+1 HUSB @I202661020087@
+1 CHIL @I202661020077@
+0 @F18@ FAM
+1 WIFE @I202661020746@
+1 CHIL @I38162167797@
+0 @F19@ FAM
+1 HUSB @I202661020332@
+1 CHIL @I38162167795@
+0 @O1@ OBJE
+1 FILE
+2 FORM j2k
+3 TYPE image
+3 _MTYPE portrait
+3 _STYPE jpeg
+3 _SIZE 42702
+3 _WDTH 455
+3 _HGHT 551
+2 TITL brent armentrout
+1 _OID 2cfa10a0-cf54-484a-9acc-aaa4b183d37a
+1 _DSCR Ancestry.com. U.S., School Yearbooks, 1900-2016 [database on-line]. Lehi, UT, USA: Ancestry.com Operations, Inc., 2010.
+1 _META <metadataxml><record_source_gid>627378987:1265</record_source_gid></metadataxml>
+1 _CREA 2025-04-15 16:56:32.599
+1 _USER N7OZwaAAFRfAgHqtqz7XatTjVIGKe3/a6eceU0BNvoCIjvRa84dlZejcagCfDFO6uqB1pY1wsxQ9uHu/Sc9/uA==
+2 _ENCR 1
+1 _ORIG u
+1 _ATL Y
+0 @O2@ OBJE
+1 FILE
+2 FORM j2k
+3 TYPE image
+3 _MTYPE portrait
+3 _STYPE jpeg
+3 _SIZE 376682
+3 _WDTH 1784
+3 _HGHT 1178
+2 TITL catherine stefanko
+1 _OID 5e72a3f8-3487-4681-be5b-e79173ed505e
+1 _DSCR Ancestry.com. U.S., School Yearbooks, 1900-2016 [database on-line]. Lehi, UT, USA: Ancestry.com Operations, Inc., 2010.
+1 _META <metadataxml><record_source_gid>1249836323:1265</record_source_gid></metadataxml>
+1 _CREA 2025-04-15 18:29:47.837
+1 _USER K5iYZT8JfKQh1qIVa9VjEBYGPrtrsC7UglmVQfF7V8+7BHECctowoSPMCEMPUo1Gp+vLNuJXp53XbY6/zfOV4w==
+2 _ENCR 1
+1 _ORIG u
+1 _ATL Y
+0 @O3@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _MTYPE document
+3 _STYPE jpeg
+3 _SIZE 29998
+3 _WDTH 400
+3 _HGHT 400
+2 TITL Obit in Newspaper
+1 _OID 664397fe-8893-4077-a8fe-bff709af9f69
+1 DATE 1 Sep 1948
+1 PLAC Dayton, Ohio
+1 _CREA 2025-04-15 17:25:26.033
+1 _USER UXcEZlE+TiGzsLuAOMR7EQagvCBwxx6AxmMOqg/R57J3C/rELHCo27+O4sclhK7/qd2bue7nc3lhKzckN4uOsw==
+2 _ENCR 1
+1 _ORIG newspapers
+2 _URL https://www.newspapers.com/article/the-dayton-herald/170374529/?xid=865
+1 _MSER
+2 _LKID 664397fe-8893-4077-a8fe-bff709af9f69
+1 _ATL N
+0 @O4@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _MTYPE portrait
+3 _STYPE jpeg
+3 _SIZE 407926
+3 _WDTH 1632
+3 _HGHT 1224
+2 TITL anton mary sobieski
+1 _OID 69b2ba29-f74c-413d-9cd2-424624ace711
+1 _META <metadataxml><cemetery /><transcription /></metadataxml>
+1 _CREA 2025-04-15 18:01:13.245
+1 _USER 7JSXllwu545yPUsKqIM4ElFI36+5A7IO5TiZz6kVA3ysKTIf23+CDKt+vxdptTFAOqqXHeMIVg02IGWZOL5xXw==
+2 _ENCR 1
+1 _CLON
+2 _TID 29219599
+2 _PID 12147781435
+2 _OID df377628-b3b6-4977-ba52-e54bd3b078db
+2 _USER 3SKl7k9ufbSKfJYjG2dh+yp1I2S3ZEJy7TCbudmF6m/4yWoQ6K6b7Dla+UJM6Mjfq2i+3dc6YV3ouCd6SBk4ew==
+3 _ENCR 1
+2 _DATE 2016-04-19 17:10:13.767
+1 _ORIG u
+1 _MSER
+2 _LKID df377628-b3b6-4977-ba52-e54bd3b078db
+1 _ATL N
+0 @O5@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _MTYPE portrait
+3 _STYPE jpeg
+3 _SIZE 2451796
+3 _WDTH 2963
+3 _HGHT 4110
+2 TITL fullsizeoutput_6581
+1 _OID a5a3d4a1-be7d-46ef-ba4a-2c3b4446d9fc
+1 DATE Feb. 8, 1904
+1 _CREA 2025-04-15 18:00:55.964
+1 _USER 5ndDt0d4g/3aedJTm/AuATxemhau3butaV4stJD/rHRO8OYeblaLkVapBsRmg+08er/9bwmgnNWZ8WabeM/NBQ==
+2 _ENCR 1
+1 _CLON
+2 _TID 48232348
+2 _PID 12867458319
+2 _OID cb3f3edb-3579-425c-bec0-4f0d205ece0b
+2 _USER wW4pIf7pzaOFzgXXLhxBL8E6/5mEANHWTliL6+HXsR4nGI/hhfsJVTEOLh9TN9wGxJexuLSx3fM8ycdfc4ffrg==
+3 _ENCR 1
+2 _DATE 2018-08-15 13:30:12.875
+1 _ORIG u
+1 _MSER
+2 _LKID cb3f3edb-3579-425c-bec0-4f0d205ece0b
+1 _ATL N
+0 @O6@ OBJE
+1 FILE
+2 FORM jpg
+3 TYPE image
+3 _MTYPE portrait
+3 _STYPE jpeg
+3 _SIZE 407926
+3 _WDTH 1632
+3 _HGHT 1224
+2 TITL anton mary sobieski
+1 _OID bf17a4de-35d8-4b37-8b90-03be68342553
+1 _META <metadataxml><cemetery /><transcription /></metadataxml>
+1 _CREA 2025-04-15 18:08:15.168
+1 _USER XvboMGFUZS2wJq9yRrXaoFEgi7EBGzAjS/0DUHXuC2IFt2Ec6BSitN8rZEGpDRvSCHQdi8PmDFBUjM9C/0z1sQ==
+2 _ENCR 1
+1 _CLON
+2 _TID 29219599
+2 _PID 12147781434
+2 _OID 882da173-903e-4476-b887-4ac2fe5d0b95
+2 _USER I9swU5PuEB6lb1Mu8HKtBuHoyiou3J6jVNt2lSiS35hVVzu+6JxKPUnRVepxJH94ukMxqG9NBXC8u36snSaLFg==
+3 _ENCR 1
+2 _DATE 2016-04-19 17:09:18.290
+1 _ORIG u
+1 _MSER
+2 _LKID 882da173-903e-4476-b887-4ac2fe5d0b95
+1 _ATL N
+0 @S622795013@ SOUR
+1 TITL U.S., School Yearbooks, 1900-2016
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2010
+2 PLAC Lehi, UT, USA
+1 _APID 1,1265::0
+1 REPO @R505892639@
+1 NOTE Various school yearbooks from across the United States.
+0 @S622795022@ SOUR
+1 TITL U.S., Cemetery and Funeral Home Collection, 1847-Current
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations Inc
+2 DATE 2011
+2 PLAC Lehi, UT, USA
+1 _APID 1,2190::0
+1 REPO @R505892639@
+1 NOTE See source information provided with each entry.
+0 @S622795056@ SOUR
+1 TITL U.S., Newspapers.com™ Obituary Index, 1800s-current
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations Inc
+2 DATE 2019
+2 PLAC Lehi, UT, USA
+1 _APID 1,61843::0
+1 REPO @R505892639@
+1 NOTE See newspaper information provided with each entry.
+0 @S622795062@ SOUR
+1 TITL U.S., Find a Grave® Index, 1600s-Current
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2012
+2 PLAC Lehi, UT, USA
+1 _APID 1,60525::0
+1 REPO @R505892639@
+1 NOTE &lt;i&gt;Find a Grave&lt;/i&gt;. Find a Grave®. http://www.findagrave.com/cgi-bin/fg.cgi.
+0 @S622795603@ SOUR
+1 TITL U.S., Social Security Death Index, 1935-2014
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations Inc
+2 DATE 2014
+2 PLAC Provo, UT, USA
+1 _APID 1,3693::0
+1 REPO @R505892639@
+1 NOTE Social Security Administration. &lt;i&gt;Social Security Death Index, Master File&lt;/i&gt;. Social Security Administration.
+0 @S622795606@ SOUR
+1 TITL U.S., Headstone Applications for Military Veterans, 1861-1985
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2012
+2 PLAC Lehi, UT, USA
+1 _APID 1,2375::0
+1 REPO @R505892639@
+1 NOTE &lt;p&gt;&lt;a href="##SearchUrlPrefix##/search/dbextra.aspx?dbid=2375" target="_blank"&gt;View Sources&lt;/a&gt;.&lt;/p&gt;
+0 @S622795614@ SOUR
+1 TITL 1940 United States Federal Census
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2012
+2 PLAC Provo, UT, USA
+1 _APID 1,2442::0
+1 REPO @R505892639@
+1 NOTE United States of America, Bureau of the Census. &lt;i&gt;Sixteenth Census of the United States, 1940&lt;/i&gt;. Washington, D.C.: National Archives and Records Administration, 1940. T627, 4,643 rolls.
+0 @S622795641@ SOUR
+1 TITL Ancestry Family Trees
+1 PUBL Online publication - Provo, UT, USA: Ancestry.com.  Original data:  Family Tree files submitted by Ancestry members.
+1 _APID 1,1030::0
+1 REPO @R505892639@
+0 @S622795647@ SOUR
+1 TITL U.S., World War II Army Enlistment Records, 1938-1946
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2005
+2 PLAC Lehi, UT, USA
+1 _APID 1,8939::0
+1 REPO @R505892639@
+1 NOTE &lt;p&gt;&lt;i&gt;Electronic Army Serial Number Merged File, 1938-1946.&lt;/i&gt;  NAID: &lt;a href="https://catalog.archives.gov/id/1263923" target="_blank"&gt;1263923&lt;/a&gt;. World War II Army Enlistment Records; Records of the National Archiv
+2 CONC es and Records Administration, Record Group 64; National Archives at College Park. College Park, Maryland, U.S.A.&lt;/p&gt;
+0 @S622795746@ SOUR
+1 TITL Newspapers.com - The Dayton Herald - 1 Sep 1948 - 23
+1 PUBL The Dayton Herald
+2 DATE 1 Sep 1948
+2 PLAC Dayton, Ohio
+1 REPO @R505892652@
+0 @S622795795@ SOUR
+1 TITL U.S., Newspapers.com™ Marriage Index, 1800s-current
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations Inc
+2 DATE 2020
+2 PLAC Lehi, UT, USA
+1 _APID 1,62116::0
+1 REPO @R505892639@
+1 NOTE See newspaper information provided with each entry.
+0 @S622795799@ SOUR
+1 TITL 1930 United States Federal Census
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations Inc
+2 DATE 2002
+2 PLAC Provo, UT, USA
+1 _APID 1,6224::0
+1 REPO @R505892639@
+1 NOTE United States of America, Bureau of the Census. &lt;i&gt;Fifteenth Census of the United States, 1930&lt;/i&gt;. Washington, D.C.: National Archives and Records Administration, 1930. T626, 2,667 rolls.
+0 @S622795805@ SOUR
+1 TITL U.S., World War II Draft Cards Young Men, 1940-1947
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2011
+2 PLAC Lehi, UT, USA
+1 _APID 1,2238::0
+1 REPO @R505892639@
+1 NOTE &lt;p&gt;&lt;a href="##SearchUrlPrefix##/search/dbextra.aspx?dbid=2238" target="_blank"&gt;View Sources&lt;/a&gt;.&lt;/p&gt;
+0 @S622795812@ SOUR
+1 TITL Ohio, U.S., Birth Index, 1908-2003
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2012
+2 PLAC Lehi, UT, USA
+1 _APID 1,3146::0
+1 REPO @R505892639@
+1 NOTE &lt;i&gt;Ohio Birth Records&lt;/i&gt;. Columbus, Ohio: Ohio Vital Records Office.
+0 @S622796090@ SOUR
+1 TITL U.S., Public Records Index, 1950-1993, Volume 1
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2010
+2 PLAC Lehi, UT, USA
+1 _APID 1,1788::0
+1 REPO @R505892639@
+1 NOTE &lt;i&gt;Voter Registration Lists, Public Record Filings, Historical Residential Records, and Other Household Database Listings&lt;/i&gt;.
+0 @S622796092@ SOUR
+1 TITL Ohio, U.S., Voter Registration Records, 1900-2023
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations Inc
+2 DATE 2023
+2 PLAC Lehi, UT, USA
+1 _APID 1,62740::0
+1 REPO @R505892639@
+1 NOTE Ohio Voter Registration Records, 1900-2023;
+2 CONT Ohio Secretary of State Office;
+2 CONT Columbus, Ohio.
+0 @S622796093@ SOUR
+1 TITL U.S., Index to Public Records, 1994-2019
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2020
+2 PLAC Lehi, UT, USA
+1 _APID 1,62209::0
+1 REPO @R505892639@
+1 NOTE &lt;i&gt;Voter Registration Lists, Public Record Filings, Historical Residential Records, and Other Household Database Listings&lt;/i&gt;.
+0 @S622796144@ SOUR
+1 TITL 1950 United States Federal Census
+1 AUTH Ancestry.com
+1 PUBL Ancestry.com Operations, Inc.
+2 DATE 2022
+2 PLAC Lehi, UT, USA
+1 _APID 1,62308::0
+1 REPO @R505892639@
+1 NOTE Department of Commerce. Bureau of the Census. 1913-1/1/1972. &lt;i&gt;Population Schedules for the 1950 Census, 1950 - 1950&lt;/i&gt;. Washington, DC: National Archives at Washington, DC. &lt;p&gt;&lt;i&gt;Population Schedules for the 1950 Census
+2 CONC , 1950 - 1950&lt;/i&gt;. NAID: &lt;a href="https://catalog.archives.gov/id/43290879" target="_blank"&gt;43290879&lt;/a&gt;. Records of the Bureau of the Census, 1790 - 2007, Record Group 29. National Archives at Washington, DC., Washington, DC.&lt;
+2 CONC /p&gt;
+0 @S633704789@ SOUR
+1 TITL Ohio, U.S., Death Records, 1908-1932, 1938-2022
+1 AUTH Ancestry.com and Ohio Department of Health
+1 PUBL Ancestry.com Operations Inc
+2 DATE 2010
+2 PLAC Lehi, UT, USA
+1 _APID 1,5763::0
+1 REPO @R505892639@
+0 @R505892639@ REPO
+1 NAME Ancestry.com
+0 @R505892652@ REPO
+1 NAME www.newspapers.com
+0 TRLR

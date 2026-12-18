@@ -1,0 +1,761 @@
+{
+ "subject": "pI38162167794",
+ "source": {
+  "type": "GEDCOM",
+  "file": "sam armentrout Family Tree.ged",
+  "imported": "2026-12-17"
+ },
+ "people": [
+  {
+   "id": "pI38162167794",
+   "given": "sam",
+   "surname": "armentrout",
+   "sex": "M",
+   "birth": {
+    "date": "1997",
+    "place": null
+   },
+   "death": null,
+   "living": true,
+   "father": "pI38162167795",
+   "mother": "pI202133111841",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI38162167795",
+   "given": "Brent A",
+   "surname": "Armentrout",
+   "sex": "M",
+   "birth": {
+    "date": "1968-12-19",
+    "place": "Ohio, USA"
+   },
+   "death": null,
+   "living": true,
+   "father": "pI202661020332",
+   "mother": "pI38162167797",
+   "residences": [
+    {
+     "type": "resi",
+     "date": "1985",
+     "place": "Milford, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "date": "1993",
+     "place": "Tipp City, OH"
+    },
+    {
+     "type": "resi",
+     "date": "1995",
+     "place": "Troy, OH"
+    },
+    {
+     "type": "resi",
+     "date": "1996/2008",
+     "place": "Troy, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "date": "2010/2012",
+     "place": "Dayton, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "place": "Milford, OH"
+    },
+    {
+     "type": "resi",
+     "place": "Tipp City, OH"
+    },
+    {
+     "type": "resi",
+     "place": "Tipp City, Ohio, USA"
+    }
+   ],
+   "notes": "Milford High School yearbook 1985."
+  },
+  {
+   "id": "pI38162167797",
+   "given": "nathalea",
+   "surname": "polfer",
+   "sex": "F",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": null,
+   "living": true,
+   "father": null,
+   "mother": "pI202661020746",
+   "residences": [
+    {
+     "type": "resi",
+     "date": "1967",
+     "place": "milford OH"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "pI202133111841",
+   "given": "Cathy",
+   "surname": "Stefanko",
+   "sex": "F",
+   "birth": {
+    "date": "~1969",
+    "place": null
+   },
+   "death": null,
+   "living": true,
+   "father": "pI202133111867",
+   "mother": "pI202372510996",
+   "residences": [
+    {
+     "type": "resi",
+     "date": "1985",
+     "place": "West Milton, Ohio, USA"
+    }
+   ],
+   "notes": "Milton-Union High School (West Milton) yearbook 1985."
+  },
+  {
+   "id": "pI202133111867",
+   "given": "edward",
+   "surname": "stefanko",
+   "sex": "M",
+   "birth": {
+    "date": "1941",
+    "place": null
+   },
+   "death": {
+    "date": "2016-12-29",
+    "place": "Miami County"
+   },
+   "living": false,
+   "father": "pI202801327340",
+   "mother": "pI202801327318",
+   "residences": [
+    {
+     "type": "resi",
+     "place": "West Milton"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "pI202372510996",
+   "given": "Sandra",
+   "surname": "Stefanko",
+   "sex": "F",
+   "birth": {
+    "date": "1942-05-04",
+    "place": null
+   },
+   "death": null,
+   "living": true,
+   "father": "pI202660989016",
+   "mother": "pI202660989443",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202660989016",
+   "given": "Edward",
+   "surname": "Jackson",
+   "sex": "M",
+   "birth": {
+    "date": "1920-08-31",
+    "place": "Montgomery, Ohio, USA"
+   },
+   "death": {
+    "date": "1945-06-25",
+    "place": "Davao, Philippines"
+   },
+   "living": false,
+   "father": "pI202660989396",
+   "mother": "pI202661015059",
+   "residences": [
+    {
+     "type": "resi",
+     "date": "1930",
+     "place": "Dayton, Montgomery, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "date": "1935",
+     "place": "Dayton, Ohio"
+    },
+    {
+     "type": "resi",
+     "date": "1940",
+     "place": "Butler Township, Butler, Montgomery, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "date": "~1941",
+     "place": "Route 5 , Dayton , O."
+    },
+    {
+     "type": "resi",
+     "date": "1951",
+     "place": "Ohio"
+    },
+    {
+     "type": "resi",
+     "place": "Dayton, Ohio"
+    },
+    {
+     "type": "military",
+     "date": "1945",
+     "place": "Davao, Philippines"
+    }
+   ],
+   "notes": "WWII draft card and Army enlistment record; died Davao, Philippines, 25 Jun 1945; obituary/funeral notice Dayton Herald 1 Sep 1948; buried Dayton; veteran headstone application."
+  },
+  {
+   "id": "pI202660989396",
+   "given": "Edward F",
+   "surname": "Jackson",
+   "sex": "M",
+   "birth": {
+    "date": "~1879",
+    "place": "Ohio"
+   },
+   "death": {
+    "date": "1957-02-18",
+    "place": null
+   },
+   "living": false,
+   "father": "pI202801327559",
+   "mother": "pI202801327564",
+   "residences": [
+    {
+     "type": "resi",
+     "date": "1930",
+     "place": "Dayton, Montgomery, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "date": "1935",
+     "place": "Dayton, Ohio"
+    },
+    {
+     "type": "resi",
+     "date": "1940",
+     "place": "Butler Township, Butler, Montgomery, Ohio, USA"
+    }
+   ],
+   "notes": "1930 census Dayton: Contractor. 1940 census Butler Twp: Painter."
+  },
+  {
+   "id": "pI202660989443",
+   "given": "Charlotte L",
+   "surname": "Sobieski",
+   "sex": "F",
+   "birth": {
+    "date": "~1920",
+    "place": "Ohio, USA"
+   },
+   "death": {
+    "date": "2016-08-11",
+    "place": "Spring Meade"
+   },
+   "living": false,
+   "father": "pI202661020007",
+   "mother": "pI202661019393",
+   "residences": [
+    {
+     "type": "resi",
+     "date": "~1941",
+     "place": "272 Alton Avenue"
+    }
+   ],
+   "notes": "Married name later Cekun (funeral home record). Address ~1941: 272 Alton Avenue (Dayton). Died at Spring Meade (care community)."
+  },
+  {
+   "id": "pI202661015059",
+   "given": "Mary E",
+   "surname": "Jackson",
+   "sex": "F",
+   "birth": {
+    "date": "~1883",
+    "place": "Ohio"
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [
+    {
+     "type": "resi",
+     "date": "1930",
+     "place": "Dayton, Montgomery, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "date": "1935",
+     "place": "Dayton, Ohio"
+    },
+    {
+     "type": "resi",
+     "date": "1940",
+     "place": "Butler Township, Butler, Montgomery, Ohio, USA"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "pI202661019393",
+   "given": "Marianna Helen",
+   "surname": "Konopcynski",
+   "sex": "F",
+   "birth": {
+    "date": "1885-03-25",
+    "place": "Warsaw, Poland"
+   },
+   "death": {
+    "date": "1949-10-24",
+    "place": "dayton, montgomery, ohio, usa"
+   },
+   "living": false,
+   "father": "pI202661020019",
+   "mother": "pI202661020030",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020007",
+   "given": "Anthony",
+   "surname": "Sobieski",
+   "sex": "M",
+   "birth": {
+    "date": "1884-04-23",
+    "place": "Kozice, Poland (Polish Province controlled by Russia at that time)"
+   },
+   "death": {
+    "date": "1953-06-21",
+    "place": "Dayton, Ohio"
+   },
+   "living": false,
+   "father": "pI202661020070",
+   "mother": "pI202661020043",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020019",
+   "given": "Jacob",
+   "surname": "Konopcynski",
+   "sex": "M",
+   "birth": {
+    "date": "~1860",
+    "place": "Poland"
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020030",
+   "given": "Zazona",
+   "surname": null,
+   "sex": "F",
+   "birth": {
+    "date": "1860",
+    "place": "Poland"
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020043",
+   "given": "Tekla",
+   "surname": "Waszkowska",
+   "sex": "F",
+   "birth": {
+    "date": "1854",
+    "place": "Poland"
+   },
+   "death": {
+    "date": "~1887",
+    "place": "Poland"
+   },
+   "living": false,
+   "father": "pI202661020077",
+   "mother": "pI202661020073",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020070",
+   "given": "Kasimir",
+   "surname": "Sobieski",
+   "sex": "M",
+   "birth": {
+    "date": "~1860",
+    "place": "Prussia (Polish province controlled by Russia at that time)"
+   },
+   "death": {
+    "date": "1900",
+    "place": null
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020073",
+   "given": "Agnieszka",
+   "surname": "Kwiatkowska",
+   "sex": "F",
+   "birth": {
+    "date": null,
+    "place": "Poland"
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020077",
+   "given": "Jakub",
+   "surname": "Waszkowski",
+   "sex": "M",
+   "birth": {
+    "date": "1826",
+    "place": "Przybranówek, Kujawsko-Pomorskie, Poland"
+   },
+   "death": null,
+   "living": false,
+   "father": "pI202661020087",
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020087",
+   "given": "Jan",
+   "surname": "Waszkowski",
+   "sex": "M",
+   "birth": {
+    "date": "1805",
+    "place": "wołuszewo, Poland"
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020332",
+   "given": "Charles Marvin",
+   "surname": "Armentrout",
+   "sex": "M",
+   "birth": {
+    "date": "1942",
+    "place": null
+   },
+   "death": null,
+   "living": true,
+   "father": "pI202661020507",
+   "mother": "pI202661020615",
+   "residences": [
+    {
+     "type": "census",
+     "date": "1950",
+     "place": "Goshen, Champaign, Ohio, USA"
+    },
+    {
+     "type": "resi",
+     "date": "1967",
+     "place": "Milford, Ohio, USA"
+    }
+   ],
+   "notes": "Merged with duplicate GEDCOM record @I38162167796@ ('charles armentrout', son in the 1950 census household of Marvin O. and Juanita, Goshen Twp, Champaign Co.) at the user's request. Born Dec 1942."
+  },
+  {
+   "id": "pI202661020746",
+   "given": "Claudine A",
+   "surname": "Pulfer",
+   "sex": "F",
+   "birth": {
+    "date": "1915-05-18",
+    "place": "Ohio"
+   },
+   "death": {
+    "date": "2004-07-30",
+    "place": "USA"
+   },
+   "living": false,
+   "father": "pI202801328547",
+   "mother": "pI202801328702",
+   "residences": [
+    {
+     "type": "resi",
+     "place": "Logan, Logan, Ohio, USA"
+    }
+   ],
+   "notes": "Census: widowed. Lived Logan Co., Ohio."
+  },
+  {
+   "id": "pI202801327318",
+   "given": "Leona Bernadette",
+   "surname": "ZAREMBA Stefanko",
+   "sex": "F",
+   "birth": {
+    "date": "1912-10-20",
+    "place": "Norfolk Southern Pittsburgh Line, Pa, USA"
+   },
+   "death": {
+    "date": "2007-03-10",
+    "place": "15237 Pittsburgh, Allegheny, Pa. USA"
+   },
+   "living": false,
+   "father": "pI202801327501",
+   "mother": "pI202801327526",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801327340",
+   "given": "Stephen Joseph",
+   "surname": "Stefanko",
+   "sex": "M",
+   "birth": {
+    "date": "1912-08-01",
+    "place": "Pittsburgh, Allegheny, Pennsylvania, USA"
+   },
+   "death": {
+    "date": "1992-01-17",
+    "place": "Pittsburgh, Allegheny, Pennsylvania, USA"
+   },
+   "living": false,
+   "father": null,
+   "mother": "pI202801328469",
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801327501",
+   "given": "Charles Bernard",
+   "surname": "ZAREMBA",
+   "sex": "M",
+   "birth": {
+    "date": "1880-01-28",
+    "place": "Toysfstal Zemplin Megye Austria Hungary (Czechoslovakia )"
+   },
+   "death": {
+    "date": "1962-03-07",
+    "place": "1122 Hodgkiss St, Pittsburgh, Allegheny, Pa, USA"
+   },
+   "living": false,
+   "father": "pI202801327544",
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801327526",
+   "given": "Rose M",
+   "surname": "DUDICH Zaremba",
+   "sex": "F",
+   "birth": {
+    "date": "1887-09-12",
+    "place": "Josef Stahl, Czechoslovakia, Hungary"
+   },
+   "death": {
+    "date": "1972-01-19",
+    "place": null
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801327544",
+   "given": "Istvan",
+   "surname": "Zaremba",
+   "sex": "M",
+   "birth": {
+    "date": null,
+    "place": "Slovakia"
+   },
+   "death": {
+    "date": null,
+    "place": "Slovakia"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801327559",
+   "given": "Granville J",
+   "surname": "Jackson",
+   "sex": "M",
+   "birth": {
+    "date": "1846",
+    "place": "Ohio, USA"
+   },
+   "death": {
+    "date": "1930-07-22",
+    "place": null
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801327564",
+   "given": "Caroline",
+   "surname": "Carnes",
+   "sex": "F",
+   "birth": {
+    "date": "1850-07-26",
+    "place": "Greene County, Ohio, United States of America"
+   },
+   "death": {
+    "date": "1922-12-01",
+    "place": "Fayette County, Ohio, United States of America"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801328469",
+   "given": "Alzbeta",
+   "surname": "Bakajsa",
+   "sex": "F",
+   "birth": {
+    "date": "~1877",
+    "place": "Slavonia"
+   },
+   "death": {
+    "date": "1953",
+    "place": "Pittsburgh, Allegheny, Pennsylvania, USA"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801328547",
+   "given": "arlington",
+   "surname": "wical",
+   "sex": "M",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202801328702",
+   "given": "Cloe L.",
+   "surname": "Clayton",
+   "sex": "F",
+   "birth": {
+    "date": "1883",
+    "place": "?Perry Twp, Shelby Co, OH"
+   },
+   "death": {
+    "date": "1967-06-29",
+    "place": "Bellefontain, Logan Co, OH"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [],
+   "notes": null
+  },
+  {
+   "id": "pI202661020507",
+   "given": "Marvin O",
+   "surname": "Armentrout",
+   "sex": "M",
+   "birth": {
+    "date": "~1911",
+    "place": "Missouri, USA"
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [
+    {
+     "type": "census",
+     "date": "1950",
+     "place": "Goshen, Champaign, Ohio, USA"
+    }
+   ],
+   "notes": "1950 census: head of household; occupation transcribed 'Law Implement Salesman' (probably 'Farm' or 'Lawn' implement)."
+  },
+  {
+   "id": "pI202661020615",
+   "given": "Juanita",
+   "surname": "Armentrout",
+   "sex": "F",
+   "birth": {
+    "date": "~1897",
+    "place": "Ohio, USA"
+   },
+   "death": null,
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [
+    {
+     "type": "census",
+     "date": "1950",
+     "place": "Goshen, Champaign, Ohio, USA"
+    }
+   ],
+   "notes": "1950 census: wife. Her estimated birth year is 14 years before her husband's; may be a census age slip."
+  }
+ ],
+ "events": [
+  {
+   "type": "marriage",
+   "people": [
+    "pI202660989016",
+    "pI202660989443"
+   ],
+   "date": "~1941",
+   "place": null
+  }
+ ],
+ "oral_history": [],
+ "review": []
+}

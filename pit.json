@@ -1,0 +1,1220 @@
+{
+ "places": {
+  "pittsburgh": {
+   "name": "Pittsburgh",
+   "qid": "Q1342",
+   "names": {
+    "en": "Pittsburgh",
+    "sk": "Pittsburgh",
+    "hr": "Pittsburgh",
+    "hu": "Pittsburgh",
+    "uk": "Піттсбург"
+   },
+   "raw": [
+    "Pittsburgh, Allegheny, Pennsylvania, USA",
+    "Norfolk Southern Pittsburgh Line, Pa, USA"
+   ],
+   "c": [
+    -80.0,
+    40.4417
+   ],
+   "then": "City and seat of Allegheny County, Pennsylvania; the centre of the American iron and steel industry. Allegheny City across the Allegheny River (today's North Side) was a separate city until Pittsburgh annexed it in 1907.",
+   "now": "Pittsburgh, Allegheny County, Pennsylvania, USA",
+   "people": [
+    "pI202801327340",
+    "pI202801328469",
+    "pI202801327318",
+    "pI202801327501",
+    "pI202133111867"
+   ],
+   "summary": "In 1912, when two of the family were born here, Pittsburgh had about 534,000 people and its mills were worked largely by immigrants from Austria-Hungary on twelve-hour shifts. Slovaks, Rusyns and Croatians built churches and fraternal societies on the North Side, the South Side and in the mill towns, and in May 1918 Czech and Slovak American leaders signed the agreement that helped found Czechoslovakia downtown. The city peaked at 676,806 people in 1950; steel employment was already falling by the 1960s, and between 1979 and 1987 the region lost almost half its manufacturing jobs."
+  },
+  "woods-run": {
+   "name": "Woods Run (Marshall-Shadeland), North Side, Pittsburgh",
+   "qid": "Q6773461",
+   "names": {
+    "en": "Marshall-Shadeland / Woods Run"
+   },
+   "raw": [
+    "1122 Hodgkiss St, Pittsburgh, Allegheny, Pa, USA"
+   ],
+   "c": [
+    -80.0284,
+    40.4672
+   ],
+   "then": "Woods Run, the western end of Allegheny City (annexed to Allegheny in 1870, to Pittsburgh in 1907); in the 20th century, Ward 27 of Pittsburgh's North Side",
+   "now": "Marshall-Shadeland (also called Brightwood) neighbourhood, Pittsburgh, PA 15212",
+   "people": [
+    "pI202801327501"
+   ],
+   "summary": "Hodgkiss Street climbs the hillside above the Ohio River in Marshall-Shadeland, the old Woods Run district of western Allegheny City. Before the First World War, Slovaks from the eastern and central parts of Zemplén County settled in this Manchester-Woods Run section and founded St. Gabriel's Slovak parish (1903). Rusyns founded Holy Ghost Greek Catholic parish next to it in 1902. A 1977 city atlas still called the neighbourhood 'predominately Slovak'."
+  },
+  "north-hills-15237": {
+   "name": "North Hills suburbs (ZIP 15237: Ross and McCandless townships)",
+   "qid": "",
+   "names": {
+    "en": "ZIP 15237, North Hills of Pittsburgh"
+   },
+   "raw": [
+    "15237 Pittsburgh, Allegheny, Pa. USA"
+   ],
+   "c": [
+    -80.035,
+    40.549
+   ],
+   "then": "Suburban townships north of Pittsburgh in Allegheny County that grew rapidly after 1945 (Ross Township Q1184773, McCandless and parts of Franklin Park and Ohio Township share the ZIP code)",
+   "now": "ZIP code 15237, mailing name 'Pittsburgh'; the townships are separate municipalities",
+   "people": [
+    "pI202801327318"
+   ],
+   "summary": "ZIP 15237 is not in the city. It covers the postwar North Hills suburbs along McKnight Road, mainly Ross and McCandless townships. Their populations more than doubled between 1940 and 1960 and kept growing into the 1970s, as families from the old ethnic North Side neighbourhoods moved north."
+  },
+  "dayton-area": {
+   "name": "Dayton region, Ohio (context for the 1960s move)",
+   "qid": "Q34739",
+   "names": {
+    "en": "Dayton / Miami Valley"
+   },
+   "raw": [],
+   "c": [
+    -84.1916,
+    39.7589
+   ],
+   "then": "Industrial city and metro area in the Miami Valley, Montgomery County, Ohio; GM, NCR and Wright-Patterson Air Force Base",
+   "now": "Dayton, Ohio, USA",
+   "people": [
+    "pI202133111867"
+   ],
+   "summary": "Context only, to be merged with the Dayton / West Milton cluster. In the 1960s Dayton was at its industrial peak, with General Motors as its largest employer, NCR at its highest Dayton employment and Wright-Patterson Air Force Base nearby, while Pittsburgh was losing people and steel jobs."
+  }
+ },
+ "claims": [
+  {
+   "id": "pit-c1",
+   "place": "pittsburgh",
+   "when": "1880",
+   "topic": "population",
+   "text": "In the 1880 census Pittsburgh had 156,389 people (12th-largest US city), and Allegheny City across the Allegheny River, a separate city, had another 78,682.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s1"
+   ]
+  },
+  {
+   "id": "pit-c2",
+   "place": "pittsburgh",
+   "when": "1907",
+   "topic": "admin",
+   "text": "Pittsburgh annexed Allegheny City in 1907, and the former city became Pittsburgh's North Side.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s1",
+    "pit-s2"
+   ]
+  },
+  {
+   "id": "pit-c3",
+   "place": "pittsburgh",
+   "when": "1910",
+   "topic": "population",
+   "text": "With Allegheny City added, Pittsburgh counted 533,905 people in 1910 and was the eighth-largest city in the United States, two years before two of this family were born there in August and October 1912.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s1"
+   ],
+   "people": [
+    "pI202801327340",
+    "pI202801327318"
+   ]
+  },
+  {
+   "id": "pit-c4",
+   "place": "pittsburgh",
+   "when": "1950/1990",
+   "topic": "population",
+   "text": "Pittsburgh peaked at 676,806 people in the 1950 census, then fell to 604,332 (1960), 520,117 (1970) and 369,879 (1990).",
+   "confidence": "documented",
+   "sources": [
+    "pit-s1"
+   ]
+  },
+  {
+   "id": "pit-c5",
+   "place": "pittsburgh",
+   "when": "1907-1908",
+   "topic": "economy",
+   "text": "The Pittsburgh Survey described Allegheny County as having been 'for forty years' the producing centre of the American iron and steel industry; by about 1900 the Pittsburgh district made more than half of all US iron and steel.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s4",
+    "pit-s17"
+   ]
+  },
+  {
+   "id": "pit-c6",
+   "place": "pittsburgh",
+   "when": "1908",
+   "topic": "economy",
+   "text": "The district ran on the surrounding bituminous coalfield (Connellsville coke), cheap river transport and Lake Superior ore brought by rail from Lake Erie; in 1908 Allegheny County had 44 blast furnaces employing some 8,000 men.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s4"
+   ]
+  },
+  {
+   "id": "pit-c7",
+   "place": "pittsburgh",
+   "when": "1907-1908",
+   "topic": "economy",
+   "text": "Investigators of the Pittsburgh Survey found that most steelmaking workers worked twelve-hour shifts, and many seven days a week, with a 24-hour 'long turn' every other Sunday when day and night crews changed over.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s4"
+   ]
+  },
+  {
+   "id": "pit-c8",
+   "place": "pittsburgh",
+   "when": "1907-1908",
+   "topic": "migration",
+   "text": "Immigrants from Austria-Hungary did most of the unskilled mill work: of nearly 7,000 men at the Homestead works, more than half were Slavs and two-thirds were foreign-born, and only 2.2 per cent of the Slavs there held skilled jobs.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s4",
+    "pit-s6"
+   ]
+  },
+  {
+   "id": "pit-c9",
+   "place": "pittsburgh",
+   "when": "1907-1908",
+   "topic": "culture",
+   "text": "In 21 courts of Homestead's Second Ward, Margaret Byington found 239 mostly Slavic families sharing yards, toilets and water; 102 took in lodgers, 51 lived in one-room tenements, and only three houses had running water indoors.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s6"
+   ]
+  },
+  {
+   "id": "pit-c10",
+   "place": "pittsburgh",
+   "when": "1906-1907",
+   "topic": "disaster",
+   "text": "Between 1 July 1906 and 30 June 1907, 526 men were killed in work accidents in Allegheny County, 195 of them in steelmaking.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s5"
+   ]
+  },
+  {
+   "id": "pit-c11",
+   "place": "pittsburgh",
+   "when": "1880-1910",
+   "topic": "migration",
+   "text": "Slovaks began arriving in Pittsburgh in the 1880s, at first mostly from Hungary's north-eastern counties, and settled in several separate districts of Pittsburgh and Allegheny City; by 1910 they had one Lutheran and four Roman Catholic churches.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s3"
+   ]
+  },
+  {
+   "id": "pit-c12",
+   "place": "pittsburgh",
+   "when": "1900-1914",
+   "topic": "migration",
+   "text": "Slovak migration to Pittsburgh was chain migration: mill foremen hired through their own workers, so particular mills and even particular departments filled with men from the same Hungarian county or group of villages.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s3"
+   ]
+  },
+  {
+   "id": "pit-c13",
+   "place": "pittsburgh",
+   "when": "1900-1914",
+   "topic": "culture",
+   "text": "Pittsburgh's Slovaks mostly married people from home: in 65 per cent of pre-war Slovak marriages in the city both partners came from the same Hungarian county, and most of those married someone from the same or a neighbouring village.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s3"
+   ]
+  },
+  {
+   "id": "pit-c14",
+   "place": "pittsburgh",
+   "when": "1890-1900s",
+   "topic": "culture",
+   "text": "Pittsburgh was a centre of Slovak and Rusyn fraternal life. The National Slovak Society was founded there in February 1890 and kept its headquarters there; the Rusyn Greek Catholic Union (founded 1892 in Wilkes-Barre) was based for most of the 20th century in nearby Homestead; the city also had its own Slovak newspaper, Amerikánsko-Slovenské Noviny.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s27",
+    "pit-s26",
+    "pit-s3"
+   ]
+  },
+  {
+   "id": "pit-c15",
+   "place": "pittsburgh",
+   "when": "1882-1894",
+   "topic": "migration",
+   "text": "Croatians began settling on Pittsburgh's North Side in 1882. In 1894 they founded St. Nicholas in Allegheny City, the first Croatian national parish in the United States, and in the same year Croatian societies meeting in Allegheny City formed what became the Croatian Fraternal Union, still headquartered in Pittsburgh.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s33",
+    "pit-s21",
+    "pit-s25"
+   ]
+  },
+  {
+   "id": "pit-c16",
+   "place": "pittsburgh",
+   "when": "1900-1907",
+   "topic": "economy",
+   "text": "According to the historian Stjepan Gazi, about 6,000 Croats lived in Allegheny City in 1900, and in 1907 Carnegie Steel employed 1,225 Croats, 1,115 of them in unskilled jobs.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s21"
+   ]
+  },
+  {
+   "id": "pit-c17",
+   "place": "pittsburgh",
+   "when": "c.1900-1953",
+   "topic": "family-context",
+   "text": "The mother born about 1877 in Slavonia, then part of the Hungarian half of Austria-Hungary, would have found the country's oldest Croatian parish and fraternal headquarters on the North Side. Her ethnicity is not recorded, so any link to that community is a guess.",
+   "confidence": "speculative",
+   "sources": [
+    "pit-s33",
+    "pit-s25"
+   ],
+   "people": [
+    "pI202801328469"
+   ]
+  },
+  {
+   "id": "pit-c18",
+   "place": "pittsburgh",
+   "when": "1892-07-06",
+   "topic": "economy",
+   "text": "On 6 July 1892 about 300 Pinkerton agents hired by Carnegie Steel tried to land at the Homestead works; strikers and townspeople drove them off, and seven workers and three Pinkertons were killed. The lost strike broke the steelworkers' union, which by 1901 had been driven from every important mill.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s7",
+    "pit-s4"
+   ]
+  },
+  {
+   "id": "pit-c19",
+   "place": "pittsburgh",
+   "when": "1918-05-30",
+   "topic": "war",
+   "text": "On 30 May 1918, in Pittsburgh, Tomáš Masaryk and leaders of the Slovak League of America and the Czech American organisations signed the Pittsburgh Agreement. It pledged a common state of Czechs and Slovaks in which Slovakia would have its own administration, assembly and courts and Slovak as its official language.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s9",
+    "pit-s10"
+   ]
+  },
+  {
+   "id": "pit-c20",
+   "place": "pittsburgh",
+   "when": "1918-2007",
+   "topic": "heritage",
+   "text": "The Agreement was signed in the Loyal Order of Moose building downtown, demolished in 1984. The original document has been held by the Heinz History Center in Pittsburgh since the Slovak League of America donated it in 2007.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s10"
+   ]
+  },
+  {
+   "id": "pit-c21",
+   "place": "pittsburgh",
+   "when": "1919-09-22",
+   "topic": "economy",
+   "text": "The national steel strike began on 22 September 1919. As many as 350,000 steelworkers walked out (estimates range from about 250,000 to 365,000), many of them immigrants, and Pittsburgh was at its centre; it was called off in defeat on 8 January 1920.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s8"
+   ]
+  },
+  {
+   "id": "pit-c22",
+   "place": "pittsburgh",
+   "when": "1932-1933",
+   "topic": "economy",
+   "text": "In the Depression, Pittsburgh made no attempt to curb its smoke, because clear skies meant idle mills. On 5 January 1932 a Pittsburgh priest, Father James Cox, led more than 6,000 jobless people out of the city to Washington, and by 1933 over 37 per cent of Pennsylvania's workforce was unemployed.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s13",
+    "pit-s14"
+   ]
+  },
+  {
+   "id": "pit-c23",
+   "place": "pittsburgh",
+   "when": "1936-03-17",
+   "topic": "disaster",
+   "text": "In the St. Patrick's Day flood of 17-18 March 1936 the rivers crested at about 46 feet at the Point, more than 20 feet above flood stage. The water reached the North Side and more than half of Downtown, left about 135,000 people homeless and killed between 62 and 69 people in the region (counts differ).",
+   "confidence": "documented",
+   "sources": [
+    "pit-s11",
+    "pit-s12"
+   ]
+  },
+  {
+   "id": "pit-c24",
+   "place": "pittsburgh",
+   "when": "1941-1945",
+   "topic": "war",
+   "text": "In the Second World War, Pittsburgh's steel output rose by more than 200 per cent by 1942, making it the world's leading steel producer, and the district built about 20 per cent of the Navy's LST landing ships. The family's son was born in 1941, just as this boom began.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s15"
+   ],
+   "people": [
+    "pI202133111867"
+   ]
+  },
+  {
+   "id": "pit-c25",
+   "place": "pittsburgh",
+   "when": "1941-1947",
+   "topic": "law",
+   "text": "Pittsburgh passed a smoke-control ordinance in July 1941, put it off during the war, and enforced it from 1 October 1946 for businesses and from 1 October 1947 for homes, as the first step of Mayor David Lawrence's 'Pittsburgh Renaissance'.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s13"
+   ]
+  },
+  {
+   "id": "pit-c26",
+   "place": "pittsburgh",
+   "when": "1950-1960",
+   "topic": "economy",
+   "text": "Steel employment peaked in the 1940s and early 1950s. In 1950 nearly half the Pittsburgh region's workers were in manufacturing and one in five in metal production; by 1960 industrial work had fallen to 30 per cent of jobs.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s18"
+   ]
+  },
+  {
+   "id": "pit-c27",
+   "place": "pittsburgh",
+   "when": "1959-07-15",
+   "topic": "economy",
+   "text": "The 116-day national steel strike of 15 July to 7 November 1959 was fought over the 'Section 2(b)' work-rules clause, which limited the companies' power to cut crews and bring in labour-saving machinery. Imported steel gained ground during the shutdown.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s19"
+   ]
+  },
+  {
+   "id": "pit-c28",
+   "place": "pittsburgh",
+   "when": "1950-1970",
+   "topic": "migration",
+   "text": "Because seniority rules protected older steelworkers, the shrinking job base fell hardest on the young, and many of them left the region. Pittsburgh lost about 157,000 residents between 1950 and 1970.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s18",
+    "pit-s1"
+   ]
+  },
+  {
+   "id": "pit-c29",
+   "place": "pittsburgh",
+   "when": "c.1960-1965",
+   "topic": "family-context",
+   "text": "The son born in 1941 reached working age around 1959-1963, just as Pittsburgh's steel jobs were shrinking and young workers were leaving. Why he moved to the Dayton area is not recorded.",
+   "confidence": "speculative",
+   "sources": [
+    "pit-s18",
+    "pit-s1"
+   ],
+   "people": [
+    "pI202133111867"
+   ]
+  },
+  {
+   "id": "pit-c30",
+   "place": "pittsburgh",
+   "when": "1979-1987",
+   "topic": "economy",
+   "text": "In the steel collapse, manufacturing jobs in the Pittsburgh metropolitan area fell from 283,255 in 1979 to 152,061 in 1987, and in Allegheny County from 159,662 to 84,975, a loss of almost half.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s16"
+   ]
+  },
+  {
+   "id": "pit-c31",
+   "place": "pittsburgh",
+   "when": "1980s",
+   "topic": "migration",
+   "text": "In the 1980s the Pittsburgh metropolitan area lost population faster than any of the nation's 50 largest metro areas, as the young and able-bodied left. Unemployment came down after January 1983 mostly through people leaving rather than new jobs.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s17"
+   ]
+  },
+  {
+   "id": "pit-c32",
+   "place": "pittsburgh",
+   "when": "1912/1992",
+   "topic": "family-context",
+   "text": "The man born in Pittsburgh on 1 August 1912 lived through the city's whole steel century, from the twelve-hour mills to the collapse of the 1980s, and died there in 1992.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s1",
+    "pit-s16"
+   ],
+   "people": [
+    "pI202801327340"
+   ]
+  },
+  {
+   "id": "pit-c33",
+   "place": "pittsburgh",
+   "when": "1912",
+   "topic": "family-context",
+   "text": "The birthplace 'Norfolk Southern Pittsburgh Line, Pa' cannot be a 1912 place name. It is the name of the old Pennsylvania Railroad main line between Harrisburg and Pittsburgh, which got that name under Conrail in the 1980s and passed to Norfolk Southern in 1999, so it is almost certainly a genealogy website's automatic place-matching for 'Pittsburgh'. She was most probably born in the Pittsburgh area.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s20"
+   ],
+   "people": [
+    "pI202801327318"
+   ]
+  },
+  {
+   "id": "pit-c34",
+   "place": "woods-run",
+   "when": "1870-1907",
+   "topic": "admin",
+   "text": "Woods Run was annexed to Allegheny City in 1870, a year after Manchester, and became part of Pittsburgh with the rest of Allegheny City in 1907.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s2"
+   ]
+  },
+  {
+   "id": "pit-c35",
+   "place": "woods-run",
+   "when": "1794-1977",
+   "topic": "heritage",
+   "text": "Woods Run took its name from an early settler, John Woods (from 1794), who lived on the stream. The later name Marshall-Shadeland honours Archibald M. Marshall, an Irish grocer, dry-goods merchant and milling partner.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s21",
+    "pit-s2"
+   ]
+  },
+  {
+   "id": "pit-c36",
+   "place": "woods-run",
+   "when": "1962",
+   "topic": "family-context",
+   "text": "Hodgkiss Street lies in Marshall-Shadeland, the old Woods Run district of the North Side (ZIP 15212, Ward 27), on the hillside above the Ohio River; its houses date from about 1910.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s30",
+    "pit-s2"
+   ],
+   "people": [
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "pit-c37",
+   "place": "woods-run",
+   "when": "1900-1914",
+   "topic": "migration",
+   "text": "Before the First World War, Slovaks from the eastern and central parts of Zemplén County settled in the Manchester-Woods Run section of western Allegheny City and preferred to marry people from their own part of the county.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s3"
+   ]
+  },
+  {
+   "id": "pit-c38",
+   "place": "woods-run",
+   "when": "1880-1962",
+   "topic": "family-context",
+   "text": "The father born in Zemplén County in 1880 died in 1962 on Hodgkiss Street, in the Woods Run district that historians identify as the North Side's Zemplén Slovak settlement, which points to him belonging to that chain migration.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s3",
+    "pit-s2"
+   ],
+   "people": [
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "pit-c39",
+   "place": "woods-run",
+   "when": "1903",
+   "topic": "religion",
+   "text": "Woods Run Slovaks, who had walked to St. Elizabeth's in the Strip District, founded their own parish, St. Gabriel the Archangel, with a first Mass on 8 February 1903 in Liberty Hall. It drew Slovaks mainly from Liptov and Zemplén, and by 1911 a majority of its members came from Hungary's eastern counties.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s23",
+    "pit-s3"
+   ]
+  },
+  {
+   "id": "pit-c40",
+   "place": "woods-run",
+   "when": "1922-1999",
+   "topic": "heritage",
+   "text": "St. Gabriel's school was built in 1922. The church across California Avenue was pulled down in the late 1960s for the Ohio River Boulevard expressway and the parish worshipped in the school until it merged in 1993 and closed in 1999.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s24",
+    "pit-s23"
+   ]
+  },
+  {
+   "id": "pit-c41",
+   "place": "woods-run",
+   "when": "1902-1928",
+   "topic": "religion",
+   "text": "Rusyn Greek Catholics founded Holy Ghost parish in Woods Run on 18 May 1902, in a church on Doer Street opposite the penitentiary, and in 1928 dedicated the domed church on Superior Avenue that still stands.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s22",
+    "pit-s24"
+   ]
+  },
+  {
+   "id": "pit-c42",
+   "place": "woods-run",
+   "when": "1977",
+   "topic": "population",
+   "text": "A 1977 neighbourhood atlas described Marshall-Shadeland as 'predominately Slovak, with Italians, Carpatho-Rusins, Russians, Irish and Germans also represented'; it had 6,926 residents in 1974.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s2"
+   ]
+  },
+  {
+   "id": "pit-c43",
+   "place": "woods-run",
+   "when": "1940s",
+   "topic": "migration",
+   "text": "Croatian families also lived in Woods Run, though they worshipped at St. Nicholas on the eastern North Side, so the neighbourhood mixed Slovaks, Rusyns and Croatians.",
+   "confidence": "tradition",
+   "sources": [
+    "pit-s21"
+   ]
+  },
+  {
+   "id": "pit-c44",
+   "place": "north-hills-15237",
+   "when": "2007",
+   "topic": "admin",
+   "text": "The ZIP code 15237 is a 'Pittsburgh' mailing address outside the city, covering North Hills suburbs, mainly Ross and McCandless townships and parts of Franklin Park and Ohio Township.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s34",
+    "pit-s28"
+   ],
+   "people": [
+    "pI202801327318"
+   ]
+  },
+  {
+   "id": "pit-c45",
+   "place": "north-hills-15237",
+   "when": "1940-1970",
+   "topic": "population",
+   "text": "These townships grew quickly after the war: Ross Township went from 10,827 people in 1940 to 25,952 in 1960 and 32,892 in 1970, and McCandless from 3,494 to 14,582 to 22,404.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s28",
+    "pit-s29"
+   ]
+  },
+  {
+   "id": "pit-c46",
+   "place": "north-hills-15237",
+   "when": "1955-1967",
+   "topic": "economy",
+   "text": "McKnight Road, built in the mid-1950s, opened the North Hills to commuters and shopping. Northway Mall, Pennsylvania's first enclosed mall, opened there on 1 August 1962, and the Big Mac was created at a McDonald's on McKnight Road in 1967.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s29",
+    "pit-s28"
+   ]
+  },
+  {
+   "id": "pit-c47",
+   "place": "north-hills-15237",
+   "when": "1955-1993",
+   "topic": "migration",
+   "text": "Highway building and urban renewal broke up the North Side's Greek, Croatian, Italian, Lithuanian, Slovak and Polish neighbourhoods, and their people were 'scattered to the North Hills and beyond'; one Croatian North Sider recalled families moving to McCandless and Ross Township.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s21"
+   ]
+  },
+  {
+   "id": "pit-c48",
+   "place": "north-hills-15237",
+   "when": "2007",
+   "topic": "family-context",
+   "text": "The woman born in 1912, daughter of a Zemplén Slovak who lived in Woods Run, died in 2007 in the North Hills suburbs (ZIP 15237). This fits the postwar move of North Side ethnic families to Ross and McCandless, though when she moved there is not known.",
+   "confidence": "probable",
+   "sources": [
+    "pit-s21",
+    "pit-s28"
+   ],
+   "people": [
+    "pI202801327318"
+   ]
+  },
+  {
+   "id": "pit-c49",
+   "place": "dayton-area",
+   "when": "1950-1960",
+   "topic": "population",
+   "text": "While Pittsburgh lost about 72,000 people in the 1950s, Dayton grew from 243,872 to its all-time peak of 262,332 in 1960.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s1"
+   ]
+  },
+  {
+   "id": "pit-c50",
+   "place": "dayton-area",
+   "when": "1960-1969",
+   "topic": "economy",
+   "text": "In the early 1960s General Motors was Dayton's largest employer, with about 27,000 workers in four divisions (Frigidaire, Delco, Inland, Delco Moraine). NCR's Dayton workforce reached its all-time high of about 20,000 in 1969, the year Dayton was called the nation's seventh-largest industrial market.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s31"
+   ]
+  },
+  {
+   "id": "pit-c51",
+   "place": "dayton-area",
+   "when": "1950s-1960s",
+   "topic": "economy",
+   "text": "Wright-Patterson Air Force Base employed about 20,000 civilian and military workers in the 1950s and was one of the region's most important employers, next to the auto-parts and appliance plants.",
+   "confidence": "documented",
+   "sources": [
+    "pit-s31"
+   ]
+  },
+  {
+   "id": "pit-c52",
+   "place": "dayton-area",
+   "when": "1960s",
+   "topic": "family-context",
+   "text": "The family's son, born in Pittsburgh in 1941, later lived in West Milton, north of Dayton, and married a woman born in the Dayton area. His move matches the 1960s pull of Dayton's GM, NCR and air-base jobs, but the actual reason is not known.",
+   "confidence": "speculative",
+   "sources": [
+    "pit-s31",
+    "pit-s18"
+   ],
+   "people": [
+    "pI202133111867"
+   ]
+  }
+ ],
+ "world": [
+  {
+   "date": "1892-07-06",
+   "scope": "region",
+   "text": "Battle of Homestead: strikers repel Pinkerton agents at Carnegie's Homestead works; seven workers and three Pinkertons are killed.",
+   "sources": [
+    "pit-s7"
+   ]
+  },
+  {
+   "date": "1907",
+   "scope": "region",
+   "text": "Pittsburgh annexes Allegheny City, which becomes the North Side.",
+   "sources": [
+    "pit-s1",
+    "pit-s2"
+   ]
+  },
+  {
+   "date": "1918-05-30",
+   "scope": "world",
+   "text": "The Pittsburgh Agreement, signed in Pittsburgh by Masaryk and Czech and Slovak American leaders, pledges a joint Czecho-Slovak state.",
+   "sources": [
+    "pit-s9"
+   ]
+  },
+  {
+   "date": "1919-09-22",
+   "scope": "country",
+   "text": "The Great Steel Strike begins; up to 350,000 steelworkers walk out, with Pittsburgh at the centre (called off 8 January 1920).",
+   "sources": [
+    "pit-s8"
+   ]
+  },
+  {
+   "date": "1932-01-05",
+   "scope": "region",
+   "text": "Father James Cox leads jobless Pittsburghers on a march to Washington.",
+   "sources": [
+    "pit-s14"
+   ]
+  },
+  {
+   "date": "1936-03-18",
+   "scope": "region",
+   "text": "The St. Patrick's Day flood crests at about 46 feet at Pittsburgh's Point.",
+   "sources": [
+    "pit-s11",
+    "pit-s12"
+   ]
+  },
+  {
+   "date": "1946-10-01",
+   "scope": "region",
+   "text": "Pittsburgh begins enforcing its 1941 smoke-control ordinance (homes from 1 October 1947), the start of the 'Renaissance'.",
+   "sources": [
+    "pit-s13"
+   ]
+  },
+  {
+   "date": "1959-07-15",
+   "scope": "country",
+   "text": "The 116-day national steel strike begins over work rules and labour-saving machinery.",
+   "sources": [
+    "pit-s19"
+   ]
+  },
+  {
+   "date": "1983-12",
+   "scope": "country",
+   "text": "At the end of 1983 U.S. Steel announces closures cutting 15,436 jobs, including the Homestead works.",
+   "sources": [
+    "pit-s32"
+   ]
+  }
+ ],
+ "sources": {
+  "pit-s1": {
+   "kind": "census",
+   "author": "Campbell Gibson (U.S. Census Bureau)",
+   "title": "Population of the 100 Largest Cities and Other Urban Places in the United States: 1790 to 1990 (Population Division Working Paper 27)",
+   "where": "U.S. Census Bureau",
+   "year": "1998",
+   "url": "https://www.census.gov/library/working-papers/1998/demo/POP-twps0027.html",
+   "accessed": "2026-12-17",
+   "note": "Tables 11 (1880): Pittsburgh 156,389 (rank 12), Allegheny city 78,682 (rank 23); 13 (1900): 321,616 and 129,896; 14 (1910): 533,905 (rank 8); 15 (1920) 588,343; 17 (1940) 671,659; 18 (1950): 676,806, Dayton 243,872; 19 (1960): 604,332, Dayton 262,332; 20 (1970): 520,117, Dayton 243,601; 22 (1990): 369,879. Note on Allegheny: 'Annexed by Pittsburgh in 1907.'"
+  },
+  "pit-s2": {
+   "kind": "archive",
+   "author": "Pittsburgh Neighborhood Atlas / University Center for Urban Research, University of Pittsburgh",
+   "title": "An Atlas of the North Side: Marshall-Shadeland Area Neighborhood of Pittsburgh 1977",
+   "where": "Pittsburgh Neighborhood Alliance (archived copy of the ucsur.pitt.edu PDF)",
+   "year": "1977",
+   "url": "http://web.archive.org/web/20241221185146/https://ucsur.pitt.edu/files/center/1977/north%20side%20marshall%20shadeland%20PNA%201977.pdf",
+   "accessed": "2026-12-17",
+   "note": "p. 1: voting districts in Ward 27; p. 2 (Neighborhood History): the North Side was a city 'until its 1907 annexation to Pittsburgh'; 'Manchester became part of Allegheny in 1869 and Woods Run in 1870'; Croatians, Czechs, Slovaks, Carpatho-Rusins etc. 'drawn by the city's promise of employment'; 'Marshall-Shadeland is predominately Slovak, with Italians, Carpatho-Rusins, Russians, Irish and Germans also represented.' p. 3: population 6,926 (1974)."
+  },
+  "pit-s3": {
+   "kind": "paper",
+   "author": "June Granatir Alexander",
+   "title": "Diversity Within Unity: Regionalism and Social Relationships Among Slovaks in Pre-World War I Pittsburgh",
+   "where": "Western Pennsylvania Historical Magazine 70(4): 317-338",
+   "year": "1987",
+   "url": "https://journals.psu.edu/wph/article/download/4077/3894/3922",
+   "accessed": "2026-12-17",
+   "note": "p. 317: Slovaks began immigrating in the 1880s, mostly from NE Hungarian counties; by 1910 one Lutheran and four Catholic Slovak churches; p. 319: 65% of marriages between partners from the same county; p. 320: 'Slovaks from eastern and central regions of Zemplin County who migrated to the Manchester-Woods Run section of western Allegheny City displayed a decided preference to wed persons from their own section of the county'; p. 321: St. Gabriel in Woods Run drew Slovaks 'primarily [from] the central county of Liptov and Zemplin, in the east'; p. 333: foremen hired through workers, jobs associated with specific regions; Pittsburgh's Slovak newspaper Amerikansko-Slovenske Noviny (26 Dec. 1901); pp. 335-336: 1911 remark that the 'majority' of St. Gabriel's Slovaks were from eastern counties."
+  },
+  "pit-s4": {
+   "kind": "book",
+   "author": "John A. Fitch",
+   "title": "The Steel Workers (The Pittsburgh Survey)",
+   "where": "Russell Sage Foundation / Charities Publication Committee, New York; Internet Archive steelworkers00fitc",
+   "year": "1910",
+   "url": "https://archive.org/details/steelworkers00fitc",
+   "accessed": "2026-12-17",
+   "note": "p. 3: 'of the nearly 7000 men employed at Homestead, more than half are Slavs, and two-thirds are foreign born'; p. 4: Allegheny County 'for forty years has been the producing center of the iron and steel industry'; 'A majority of the employes engaged in processes of making steel work twelve hours. Many work seven days in the week ... twenty-four hours of continuous duty' every other Sunday; the 1892 Homestead strike broke the union, and by 1901 the Amalgamated was 'driven from every important steel mill'; pp. 21-22: coal field and rivers; in 1908, 44 blast furnaces and some 8,000 blast-furnace workmen in Allegheny County."
+  },
+  "pit-s5": {
+   "kind": "book",
+   "author": "Crystal Eastman",
+   "title": "Work-Accidents and the Law (The Pittsburgh Survey)",
+   "where": "Russell Sage Foundation, New York; Internet Archive cu31924019223035",
+   "year": "1910",
+   "url": "https://archive.org/details/cu31924019223035",
+   "accessed": "2026-12-17",
+   "note": "p. 11 (Chapter I): 'from July 1, 1906, to June 30, 1907, - 526 men were killed by work-accidents in Allegheny County'; Table 7: 195 men killed in the steel industry."
+  },
+  "pit-s6": {
+   "kind": "book",
+   "author": "Margaret F. Byington",
+   "title": "Homestead: The Households of a Mill Town (The Pittsburgh Survey)",
+   "where": "Russell Sage Foundation, New York; Internet Archive homesteadhouseho00byinuoft",
+   "year": "1910",
+   "url": "https://archive.org/details/homesteadhouseho00byinuoft",
+   "accessed": "2026-12-17",
+   "note": "p. 13: Slavs 'form over 53 per cent of the total number employed' in the Homestead mill; p. 134: 'Only 2.2 per cent of the Slavs in the mill are skilled'; pp. 135-136: 21 courts in the Second Ward: 239 families, 102 took lodgers, 51 in one-room tenements, 'Only three houses had running water inside'."
+  },
+  "pit-s7": {
+   "kind": "web",
+   "author": "Pennsylvania Historical and Museum Commission",
+   "title": "Homestead Strike (state historical marker, dedicated 1 July 1992)",
+   "where": "ExplorePAHistory.com / HMdb",
+   "year": "1992",
+   "url": "https://explorepahistory.com/hmarker.php?markerId=1-A-235",
+   "accessed": "2026-12-17",
+   "note": "Marker text: 'On the morning of July 6, 1892, on orders of the Carnegie Steel Co., 300 Pinkerton agents attempted to land near here; strikers, citizens repulsed them. Seven workers, three Pinkertons were killed.' A 2016 local marker gives two Pinkertons; counts differ."
+  },
+  "pit-s8": {
+   "kind": "web",
+   "author": "Erin Blakemore (History.com); Encyclopedia.com 'Great Steel Strike' (Dictionary of American History)",
+   "title": "The Steel Strike of 1919",
+   "where": "History.com; Encyclopedia.com",
+   "year": "2019",
+   "url": "https://www.history.com/articles/steel-strike-of-1919-defeat",
+   "accessed": "2026-12-17",
+   "note": "Strike began 22 Sep 1919 with as many as 350,000 steelworkers out (other estimates: about 250,000; W. Z. Foster's 1920 count 365,600); the Pittsburgh district was central; called off 8 Jan 1920 after a conference in Pittsburgh. See also https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/great-steel-strike"
+  },
+  "pit-s9": {
+   "kind": "book",
+   "author": "Encyclopaedia Beliana (Slovak Academy of Sciences)",
+   "title": "Pittsburgh Agreement (1918)",
+   "where": "Encyclopaedia Beliana, Encyclopaedic Institute of the Slovak Academy of Sciences",
+   "year": "",
+   "url": "https://en.beliana.sav.sk/node/20493",
+   "accessed": "2026-12-17",
+   "note": "Signed 30 May 1918 in Pittsburgh by members of the Slovak League of America, the Czech National Association and the Union of Czech Catholics, and by T. G. Masaryk (main author); 17 Slovaks and 12 Czechs; six points, including Slovakia's own administration, assembly and courts and Slovak as the official language there; later a basis for Slovak autonomist claims."
+  },
+  "pit-s10": {
+   "kind": "web",
+   "author": "Wikipedia contributors; Pittsburgh Magazine",
+   "title": "Pittsburgh Agreement; 'Czechoslovakia was Forged in Pittsburgh'",
+   "where": "Wikipedia; Pittsburgh Magazine",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Pittsburgh_Agreement",
+   "accessed": "2026-12-17",
+   "note": "Document dated 30 May 1918 (Pittsburgh Magazine and a Czech museum loan note say signed 31 May); signed in the Loyal Order of Moose building downtown (demolished 1984 per Pittsburgh Magazine); the original was donated by the Slovak League of America to the Heinz History Center on 9 Sep 2007. Pittsburgh Magazine: https://www.pittsburghmagazine.com/czechoslovakia-was-forged-in-pittsburgh/"
+  },
+  "pit-s11": {
+   "kind": "web",
+   "author": "Senator John Heinz History Center",
+   "title": "Western Pennsylvania History: St. Patrick's Day Flood, 1936",
+   "where": "heinzhistorycenter.org (blog), photos from the Detre Library & Archives",
+   "year": "",
+   "url": "https://www.heinzhistorycenter.org/blog/western-pennsylvania-history-st-patricks-day-flood-1936/",
+   "accessed": "2026-12-17",
+   "note": "Rivers 'reached a peak of 46 feet at the Point, more than 20 feet over flood stage'; 62 dead in the region, over 500 injured, 135,000 homeless; water reached the North Side and more than half of Downtown businesses; Flood Control Act of June 1936."
+  },
+  "pit-s12": {
+   "kind": "web",
+   "author": "Wikipedia contributors; WESA (90.5 FM)",
+   "title": "Pittsburgh flood of 1936; 'High-water markers around Pittsburgh' (WESA, 15 Mar 2019)",
+   "where": "Wikipedia; WESA",
+   "year": "2019",
+   "url": "https://en.wikipedia.org/wiki/Pittsburgh_flood_of_1936",
+   "accessed": "2026-12-17",
+   "note": "Wikipedia: at least 69 deaths in western Pennsylvania, 45 in the city. WESA (citing National Weather Service records): the 46-foot crest on March 18, 1936 is the highest on record at the Point. https://www.wesa.fm/arts-sports-culture/2019-03-15/high-water-markers-around-pittsburgh-reminders-of-the-1936-great-st-patricks-day-flood"
+  },
+  "pit-s13": {
+   "kind": "paper",
+   "author": "Stefano Luconi",
+   "title": "The Enforcement of the 1941 Smoke-Control Ordinance and Italian Americans in Pittsburgh",
+   "where": "Pennsylvania History 66(4)",
+   "year": "1999",
+   "url": "https://journals.psu.edu/phj/article/download/25591/25360",
+   "accessed": "2026-12-17",
+   "note": "pp. 580-582: no smoke abatement in the Depression ('clear skies equaled shut-downs and unemployment'); City Council passed the ordinance in early July 1941; the war postponed it; in April 1946 Mayor Lawrence made it effective 'October 1, 1946, for commercial users and one year later for domestic consumers'; part of the Pittsburgh Renaissance."
+  },
+  "pit-s14": {
+   "kind": "web",
+   "author": "ExplorePAHistory.com (WITF / PHMC)",
+   "title": "The Great Depression Strikes Pennsylvania (Pennsylvania and the Great Depression, ch. 1)",
+   "where": "ExplorePAHistory.com",
+   "year": "",
+   "url": "https://explorepahistory.com/story.php?storyId=1-9-1B&chapter=1",
+   "accessed": "2026-12-17",
+   "note": "By 1933 'more than 37 percent of the Commonwealth's workforce was unemployed'; Pennsylvania had the largest relief load in the country in 1932 (324,000 families); Father James Cox led more than 6,000 people out of Pittsburgh on 5 January 1932, arriving in Washington on 7 January with tens of thousands."
+  },
+  "pit-s15": {
+   "kind": "web",
+   "author": "U.S. National Park Service",
+   "title": "Pittsburgh, Pennsylvania (American World War II Heritage City)",
+   "where": "nps.gov",
+   "year": "2023",
+   "url": "https://home.nps.gov/articles/000/pittsburgh-pennsylvania.htm",
+   "accessed": "2026-12-17",
+   "note": "'increasing production by more than 200 percent by 1942, becoming the world's leading producer of steel'; 'producing 20 percent of LSTs (Landing Ship, Tank) built during the war.'"
+  },
+  "pit-s16": {
+   "kind": "dataset",
+   "author": "University Center for Social and Urban Research, University of Pittsburgh (from BEA Regional Economic Information System, table CA25)",
+   "title": "Economic Benchmarks, Table 36: Manufacturing jobs, U.S., Pittsburgh MSA and Allegheny County, 1969-1995",
+   "where": "UCSUR, University of Pittsburgh (Sept. 1998)",
+   "year": "1998",
+   "url": "https://www.ucsur.pitt.edu/sites/default/files/2026-02/table36.pdf",
+   "accessed": "2026-12-17",
+   "note": "Pittsburgh MSA manufacturing jobs: 317,142 (1969), 283,255 (1979), 189,234 (1983), 152,061 (1987); Allegheny County: 187,937 (1969), 159,662 (1979), 111,835 (1983), 84,975 (1987)."
+  },
+  "pit-s17": {
+   "kind": "paper",
+   "author": "Guhan Venkatu",
+   "title": "Rust and Renewal: A Pittsburgh Retrospective (Industrial Heartland Series)",
+   "where": "Federal Reserve Bank of Cleveland",
+   "year": "2018",
+   "url": "https://www.clevelandfed.org/-/media/project/clevelandfedtenant/clevelandfedsite/regional-analysis/industrial-heartland/report-pittsburgh.pdf",
+   "accessed": "2026-12-17",
+   "note": "p. 1: outmigration led to 'the MSA's recording the steepest decline in population during the decade among the nation's 50 largest MSAs' (1980s); p. 3: Allegheny County lost nearly 16,000 steel-related jobs in 1977-82; p. 4: 'By the turn of the [twentieth] century, Pittsburgh would account for more than half of all of the iron and steel made in the United States'; Pennsylvania's share of US raw steel fell from more than 40% (1920) to under 25% (1960); quotes the Post-Gazette (2012): unemployment fell after January 1983 'because the young and able-bodied left the region'."
+  },
+  "pit-s18": {
+   "kind": "paper",
+   "author": "Gabriel Winant",
+   "title": "Deindustrialization, Working-Class Decline, and the Growth of Health Care",
+   "where": "New Labor Forum (CUNY)",
+   "year": "2021",
+   "url": "https://newlaborforum.cuny.edu/2021/04/28/deindustrialization-working-class-decline-and-the-growth-of-health-care/",
+   "accessed": "2026-12-17",
+   "note": "'steel employment rose to its peak during the wars of the 1940s and early 1950s'; 'In 1950, nearly half of the Pittsburgh region's workforce was employed in manufacturing', with metal production one-fifth of all jobs; 'By 1960, industrial work had fallen to 30 percent of the regional labor market'; seniority protected older workers; 'the young emigrated'. Based on his book The Next Shift (Harvard UP, 2021)."
+  },
+  "pit-s19": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Steel strike of 1959",
+   "where": "Wikipedia (cites Metzgar, Striking Steel, 2000; Tiffany, The Decline of American Steel, 1988)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Steel_strike_of_1959",
+   "accessed": "2026-12-17",
+   "note": "15 July - 7 November 1959, 116 days, about 500,000 USWA members; the issue was Section 2(b), which limited management's power to change crew sizes and introduce machinery that cut jobs; imports of steel rose during the shutdown."
+  },
+  "pit-s20": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Pittsburgh Line",
+   "where": "Wikipedia",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Pittsburgh_Line",
+   "accessed": "2026-12-17",
+   "note": "248-mile Norfolk Southern line Harrisburg-Pittsburgh, the former Pennsylvania Railroad main line; named the Pittsburgh Line in the 1980s under Conrail; passed to Norfolk Southern in 1999; western end at CP-West Pitt by Pittsburgh's Amtrak station."
+  },
+  "pit-s21": {
+   "kind": "archive",
+   "author": "Bob Carlin (fieldwork for the Steel Industry Heritage Corporation)",
+   "title": "Final Report - Northside Pittsburgh (folklife fieldwork report, submitted 5 Nov 1993)",
+   "where": "Rivers of Steel National Heritage Area",
+   "year": "1993",
+   "url": "https://www.riversofsteel.com/_uploads/files/northside-final-report.pdf",
+   "accessed": "2026-12-17",
+   "note": "pp. 5-6: residents of the 'traditional Greek, Croatian, Italian, Lithuanian, Slovak and Polish ethnic enclaves ... have been scattered to the North Hills and beyond' after highway building and urban renewal; p. 28 (quoting Stjepan Gazi, Croatian Immigration to Allegheny County 1882-1914): first Croatians settled on the North Side in 1882; 6,000 Croats in Allegheny City in 1900; 1,225 Croats at Carnegie Steel in 1907, 1,115 unskilled; p. 29 (oral history): Croatians also lived in Woods Run but attended St. Nicholas; in the late 1950s/early 1960s young men 'were forced to look elsewhere for jobs, many moving to other parts of the country'; families moved 'to North Hills communities like McCandless and Ross Township'; p. 40: Woods Run named for John Woods, settler from 1 April 1794."
+  },
+  "pit-s22": {
+   "kind": "web",
+   "author": "Byzantine Catholic Archeparchy of Pittsburgh",
+   "title": "Holy Ghost Byzantine Catholic Church (parish history)",
+   "where": "archpitt.org",
+   "year": "",
+   "url": "https://archpitt.org/place/holy-ghost-byzantine-catholic-church/",
+   "accessed": "2026-12-17",
+   "note": "'founded on Pentecost Sunday, May 18, 1902' by Fr. John Korotnoki from the Eparchy of Presov; first church on Doer Street in the Woods Run section, across from the State Penitentiary; property acquired 1921; after a 1925 fire, new church on Superior Avenue, dedicated 1928; 1437 Superior Ave, 15212."
+  },
+  "pit-s23": {
+   "kind": "web",
+   "author": "Diocese of Pittsburgh",
+   "title": "Saint Gabriel Archangel, North Side (closed parish history)",
+   "where": "diopitt.org (page refused automated access; contents from a search-engine extract)",
+   "year": "",
+   "url": "https://diopitt.org/saint-gabriel-archangel-north-side",
+   "accessed": "2026-12-17",
+   "note": "Established as a Slovak parish in 1903; local Slovaks had planned a parish from 1901 and had attended St. Elizabeth in the Strip District; first Mass 8 February 1903 in Liberty Hall; merged in 1993 into Risen Lord parish; closed 1999. Not read directly: check the page."
+  },
+  "pit-s24": {
+   "kind": "web",
+   "author": "Father Pitt (photographer-blogger)",
+   "title": "St. Gabriel's School, Marshall-Shadeland (17 Jan 2026); Holy Ghost Greek Catholic Church, Marshall-Shadeland (25 Jan 2026)",
+   "where": "fatherpitt.com",
+   "year": "2026",
+   "url": "https://fatherpitt.com/category/marshall-shadeland/",
+   "accessed": "2026-12-17",
+   "note": "School built 1922 (cornerstone 'A.D. 1922') for St. Gabriel's Slovak parish; the church across California Avenue was demolished in the late 1960s for the Ohio River Boulevard expressway and the congregation moved into the school. Holy Ghost cornerstone 'erected A.D. 1928', architect Carlton Strong."
+  },
+  "pit-s25": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Croatian Fraternal Union",
+   "where": "Wikipedia (cites Schmidt, Fraternal Organizations; Axelrod, International Encyclopedia of Secret Societies, 1997, p. 57)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Croatian_Fraternal_Union",
+   "accessed": "2026-12-17",
+   "note": "Convention of about 300 on 14 January 1894 in Allegheny City; on 2 September 1894 six Croatian societies merged into the Croatian Federation (National Croatian Society from 1897); headquarters Pittsburgh; about 110,000 members in the late 1960s."
+  },
+  "pit-s26": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Greek Catholic Union of the USA",
+   "where": "Wikipedia (cites Magocsi and Pop, Encyclopedia of Rusyn History and Culture, 2005)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Greek_Catholic_Union_of_the_USA",
+   "accessed": "2026-12-17",
+   "note": "Founded 14 February 1892 in Wilkes-Barre as the Greek Catholic Union of Rusyn Brotherhoods; headquartered for most of the 20th century in Homestead, in Pittsburgh's steel valley; over 130,000 members in more than 1,000 lodges at its 1920s peak; newspaper Amerikansky Russky Viestnik."
+  },
+  "pit-s27": {
+   "kind": "archive",
+   "author": "Historical Society of Pennsylvania",
+   "title": "National Slovak Society of the United States of America records (catalogue description)",
+   "where": "Historical Society of Pennsylvania, Balch collection",
+   "year": "",
+   "url": "https://discover.hsp.org/Record/ead-3447/Details",
+   "accessed": "2026-12-17",
+   "note": "Fraternal society founded in February 1890 (15 or 16 Feb.; sources say Pittsburgh or Allegheny) by Peter V. Rovnianek; headquartered in Pittsburgh."
+  },
+  "pit-s28": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "Ross Township, Allegheny County, Pennsylvania",
+   "where": "Wikipedia (census table from U.S. Census Bureau)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Ross_Township,_Allegheny_County,_Pennsylvania",
+   "accessed": "2026-12-17",
+   "note": "Census: 10,827 (1940), 15,744 (1950), 25,952 (1960), 32,892 (1970), 35,102 (1980), 33,482 (1990), 32,662 (2000). Northway Mall opened 1 August 1962 with 62 stores, the first enclosed mall in Pennsylvania; the Big Mac was invented in 1967 at a McDonald's on McKnight Road."
+  },
+  "pit-s29": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "McCandless, Pennsylvania",
+   "where": "Wikipedia (census table from U.S. Census Bureau)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/McCandless,_Pennsylvania",
+   "accessed": "2026-12-17",
+   "note": "Census: 3,494 (1940), 6,488 (1950), 14,582 (1960), 22,404 (1970), 26,191 (1980); McKnight Road, built in the mid-1950s, became the main route into the north suburbs; North Park (county park, 1927) partly in the township."
+  },
+  "pit-s30": {
+   "kind": "map",
+   "author": "OpenStreetMap contributors (Nominatim geocoder)",
+   "title": "Hodgkiss Street, Marshall-Shadeland, Pittsburgh, 15212",
+   "where": "OpenStreetMap",
+   "year": "2026",
+   "url": "https://nominatim.openstreetmap.org/search?street=Hodgkiss%20Street&city=Pittsburgh&state=Pennsylvania&format=json",
+   "accessed": "2026-12-17",
+   "note": "Street name only (no house number) geocodes to 40.4672, -80.0284, 'Hodgkiss Street, Marshall-Shadeland, Pittsburgh, Allegheny County, Pennsylvania, 15212'. Real-estate listings put Hodgkiss St houses in 'Marshall Shadeland, PA 15212', built from about 1910."
+  },
+  "pit-s31": {
+   "kind": "archive",
+   "author": "Nathalie Wright",
+   "title": "Historic Context (Ohio Modern: Dayton survey, 1940-1970)",
+   "where": "Ohio History Connection / State Historic Preservation Office, report rp-23",
+   "year": "",
+   "url": "https://www.ohiohistory.org/wp-content/uploads/2022/01/rp-23.pdf",
+   "accessed": "2026-12-17",
+   "note": "PDF p. 25 (printed 49): the city grew by 18,460 in the 1950s; Wright-Patterson AFB 'employed approximately 20,000 civilian and military workers during the 1950s'; p. 28: Frigidaire, NCR and Delco 'combined employed 42.6% of Dayton's work force, representing over 50,000'; pp. 44-45 (printed 66): 'In 1969, Dayton was considered the seventh largest industrial market in the country'; 'By the early 1960s, GM was Dayton's largest employer, representing 27,000 employees'; Frigidaire employed 15,000 in 1968; 'NCR's Dayton employment numbers reached an all time high of 20,000 in 1969.'"
+  },
+  "pit-s32": {
+   "kind": "newspaper",
+   "author": "Time magazine",
+   "title": "Grim Tradition: More U.S. Steel Layoffs",
+   "where": "Time, 9 January 1984",
+   "year": "1984",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,952309,00.html",
+   "accessed": "2026-12-17",
+   "note": "U.S. Steel announced 'last week' closures cutting 'companywide employment by 15,436, to 66,000'; mills, foundries and blast furnaces at Gary, Fairless and Homestead, Pa., and South Works, Chicago, to be shut down."
+  },
+  "pit-s33": {
+   "kind": "web",
+   "author": "Wikipedia contributors",
+   "title": "St. Nicholas Croatian Church (Troy Hill, Pennsylvania)",
+   "where": "Wikipedia; Pennsylvania historical marker at the site",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/St._Nicholas_Croatian_Church_(Troy_Hill,_Pennsylvania)",
+   "accessed": "2026-12-17",
+   "note": "Parish formed in 1894 in Allegheny City, the first Croatian national parish in the United States; church on East Ohio Street (built c. 1900-1904) razed January 2013; a sister parish in Millvale has the Maxo Vanka murals."
+  },
+  "pit-s34": {
+   "kind": "web",
+   "author": "zip-codes.com / uszip.com",
+   "title": "ZIP Code 15237 (Pittsburgh, PA)",
+   "where": "zip-codes.com",
+   "year": "2026",
+   "url": "https://www.zip-codes.com/zip-code/15237/zip-code-15237.asp",
+   "accessed": "2026-12-17",
+   "note": "15237 is a 'Pittsburgh' mailing address covering parts of Ross, McCandless, Franklin Park and Ohio townships (and smaller parts of neighbouring places), not the city of Pittsburgh."
+  }
+ },
+ "open_questions": [
+  "Where in Pittsburgh exactly was the woman born on 20 Oct 1912? The record's 'Norfolk Southern Pittsburgh Line' is a place-matching artefact. Her Pennsylvania birth certificate (Pennsylvania Division of Vital Records / Pennsylvania State Archives, births from 1906) or a baptism entry would settle it. If the family was Slovak Catholic in Woods Run, check the St. Gabriel sacramental registers, now with the Diocese of Pittsburgh archives or the successor parish.",
+  "When did the Zemplén-born father (b. 1880) arrive, and did he live in Woods Run before 1962? Naturalization files (Allegheny County Court of Common Pleas; NARA Philadelphia), Pittsburgh city directories (Carnegie Library) and the 1910-1950 censuses would show this, but these are name-based searches that need the family's consent.",
+  "Who was the Slavonia-born mother (b. ~1877, d. 1953) ethnically: Croatian, or from one of Slavonia's Slovak, Rusyn, German or Hungarian settler villages? Her parish in Pittsburgh (St. Nicholas Croatian, a Slovak or a Greek Catholic church) and her Slavonian home parish registers (Croatian State Archives; FamilySearch) are the likely sources.",
+  "The St. Gabriel parish's own history, the 1953 Golden Jubilee album (Pamätník zlatého jubilea ... sv. Gabriela, N.S.) cited by June Granatir Alexander, is probably held by the Heinz History Center (Detre Library) or the University of Pittsburgh archives. The diocesan page on the parish refused automated access and should be checked by hand.",
+  "When did the Hodgkiss Street house come into the family? The Allegheny County Recorder of Deeds and the Polk city directories would show it; the 1977 atlas gives the neighbourhood context only.",
+  "Why and when did the son (b. 1941) move to the Dayton area: a job at GM, NCR or another Dayton employer, service at Wright-Patterson AFB, or marriage? The Ohio marriage record (Miami or Montgomery County probate court) and any military service file would date the move.",
+  "The FHA's 1965 'Analysis of the Dayton, Ohio Housing Market' (HUD User, scanned PDF) and the official Wright-Patterson AFB centennial history (DTIC AD1024524) could not be downloaded; both would give 1960s employment figures for the Dayton pull."
+ ],
+ "images": [
+  [
+   "pit-slovak-steelworker",
+   "File:A Slovak steel-worker, Homestead, Pennsylvania - DPLA - a1f793bfbf21af1e2308d359b54a2165.jpg",
+   "Public domain",
+   "Portrait of a Slovak steelworker at Homestead by Lewis Hine for the Pittsburgh Survey, 1907-1909"
+  ],
+  [
+   "pit-boarding-house",
+   "File:Laborers at a Russian boarding house by Lewis Hines, Homestead, PA, 1909.jpg",
+   "Public domain",
+   "Lewis Hine: immigrant labourers at a boarding house in Homestead, 1909 (Pittsburgh Survey)"
+  ],
+  [
+   "pit-converters-1906",
+   "File:The light of the converters - In the Pittsburgh Mills - estampe - Jean Emile Laboureur - btv1b10536346h.jpg",
+   "Public domain",
+   "'The light of the converters', etching of a Pittsburgh steel mill by Jean-Émile Laboureur, 1906 (BnF)"
+  ],
+  [
+   "pit-strip-mills-1906",
+   "File:Mills in Strip District, Pittsburgh (84.41.70).jpg",
+   "Public domain",
+   "Mills in the Strip District seen from the roof of Union Station, Pittsburgh, 1906"
+  ],
+  [
+   "pit-fowler-1902",
+   "File:Thaddeus M. Fowler - Pittsburgh, Pennsylvania 1902.jpg",
+   "Public domain",
+   "Thaddeus M. Fowler's bird's-eye view of Pittsburgh and Allegheny City, 1902"
+  ],
+  [
+   "pit-homestead-1892",
+   "File:Homestead Strike - Barges on fire.jpg",
+   "Public domain",
+   "'The burning barges' at Homestead, Harper's Weekly, 16 July 1892"
+  ],
+  [
+   "pit-flood-1936",
+   "File:1936 Flood Scene (715.3627435.CP).png",
+   "Public domain",
+   "Pittsburgh street under water in the St. Patrick's Day flood, March 1936 (Pittsburgh City Photographer)"
+  ],
+  [
+   "pit-smoke-1940",
+   "File:Rows of frame houses in a hilly area of Pittsburgh, with the smoke-shrouded city in the background, ca. 1940 - NARA - 518066.jpg",
+   "Public domain",
+   "Frame houses on a Pittsburgh hillside with the smoke-covered city behind, c. 1940 (NARA)"
+  ],
+  [
+   "pit-point-1950s",
+   "File:Point Park, and Gateway Center, Pittsburgh, Pa (89390).jpg",
+   "Public domain",
+   "Postcard of Point Park and the new Gateway Center towers, early 1950s (Tichnor Brothers, Boston Public Library)"
+  ],
+  [
+   "pit-holy-ghost",
+   "File:Holy Ghost Greek Catholic Church, Marshall-Shadeland, 2026-01-07.jpg",
+   "CC0",
+   "Holy Ghost Greek Catholic (Rusyn) church in Woods Run/Marshall-Shadeland, dedicated 1928 (photo 2026)"
+  ],
+  [
+   "pit-agreement-plaque",
+   "File:Pittsburgh Agreement Creates Czechoslovakia 1918 Plaque in 2004.jpg",
+   "CC BY-SA 3.0",
+   "Plaque marking the signing of the Pittsburgh Agreement of 30 May 1918, Pittsburgh (photo 2004)"
+  ]
+ ]
+}

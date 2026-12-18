@@ -1,0 +1,1257 @@
+{
+ "places": {
+  "josefsthal": {
+   "name": "Josefsthal (Zemplínske Hámre)",
+   "qid": "Q189402",
+   "names": {
+    "en": "Zemplínske Hámre (Josefsthal)",
+    "de": "Josefsthal",
+    "hu": "Józsefvölgy, from 1844 Szinnahámor (today Józsefhámor)",
+    "sk": "Zemplínske Hámre (earlier Jozefova dolina, Sninské Hámre)"
+   },
+   "raw": [
+    "Toysfstal Zemplin Megye Austria Hungary (Czechoslovakia )",
+    "Josef Stahl, Czechoslovakia, Hungary",
+    "Slovakia"
+   ],
+   "c": [
+    22.1525,
+    48.9519
+   ],
+   "then": "Józsefvölgy / Szinnahámor (German: Josefsthal), an ironworks and charcoal-burners' settlement belonging to Snina (Szinna), Szinna district, Zemplén County, Kingdom of Hungary (Austria-Hungary); in Czechoslovakia from 1918-1920 as Sninské Hámre",
+   "now": "Zemplínske Hámre, Snina District, Prešov Region, Slovakia (an independent village since 1956)",
+   "people": [
+    "pI202801327501",
+    "pI202801327526",
+    "pI202801327544"
+   ],
+   "summary": "Both garbled birthplaces, 'Toysfstal' and 'Josef Stahl', most probably stand for Josefsthal. That was the German name of a small ironworks settlement founded about 1809 in the 'Joseph valley' below Snina Rock in northern Zemplén, settled by Catholic miners and smelters from Spiš. Its ironworks closed in the crisis that began in 1873, so the children born there in 1880 and 1887 grew up in a village of charcoal burners. Its people were already leaving for the United States, as was much of the county, which by one count had the largest net loss to emigration of any county in Hungary in 1899-1913. The mapped point is the present village; if the reading proves wrong, the fallback is Zemplén County (seat Sátoraljaújhely)."
+  },
+  "slavonia": {
+   "name": "Slavonia (mapped at Našice)",
+   "qid": "Q681964",
+   "names": {
+    "en": "Slavonia",
+    "hr": "Slavonija",
+    "hu": "Szlavónia",
+    "sk": "Slavónsko",
+    "de": "Slawonien"
+   },
+   "raw": [
+    "Slavonia"
+   ],
+   "c": [
+    18.1,
+    45.4833
+   ],
+   "then": "Slavonia, the eastern part of the Kingdom of Croatia-Slavonia, an autonomous land of the Hungarian crown under the 1868 Settlement; civil counties of Virovitica (seat Osijek, with the Našice and Đakovo districts), Požega and Srijem, plus the Military Frontier strip along the Sava until 1881",
+   "now": "Eastern Croatia (Osijek-Baranja, Vukovar-Srijem, Požega-Slavonia, Brod-Posavina and Virovitica-Podravina counties)",
+   "people": [
+    "pI202801328469"
+   ],
+   "summary": "Around 1877 Slavonia was a fertile, thinly peopled land of oak forests and big noble estates. It was itself receiving settlers: Germans, Hungarians, Czechs and Slovaks came to clear forest and farm, many of the Slovaks on the Pejačević estates around Našice from 1877 on. Its own overseas emigration began in the 1890s and was smaller than that of the Croatian karst counties. Even so, Pennsylvania drew 42% of the emigrants from Croatia-Slavonia who went to the US in 1900-1909. The map point is Našice, the centre of Slovak settlement in Slavonia, chosen because the woman born here belongs to a Slovak branch of the family; Osijek, the county seat about 50 km east, is the alternative."
+  }
+ },
+ "claims": [
+  {
+   "id": "hu-c1",
+   "place": "josefsthal",
+   "when": "1880",
+   "topic": "admin",
+   "text": "The garbled birthplace 'Toysfstal, Zemplin megye' is best read as 'Josefstal' (a cursive J misread as T), i.e. Josefsthal, which a 1964 local monograph gives as the German name of the 'Joseph valley' settlement (Slovak Jozefova dolina, Hungarian Józsefvölgy) south of Snina in Zemplén, today Zemplínske Hámre.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s1",
+    "hu-s2"
+   ],
+   "people": [
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "hu-c2",
+   "place": "josefsthal",
+   "when": "1887",
+   "topic": "family-context",
+   "text": "The wife's birthplace 'Josef Stahl, Czechoslovakia, Hungary' is a second, independent mishearing of the same name 'Josefstal', which suggests that husband and wife came from the same village, as was common in chain migration from Upper Hungary to Pennsylvania.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s1",
+    "hu-s21"
+   ],
+   "people": [
+    "pI202801327526",
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "hu-c3",
+   "place": "josefsthal",
+   "when": "1880",
+   "topic": "admin",
+   "text": "In the family's years the settlement belonged to the town of Snina (Szinna) in the Szinna district of Zemplén County. Its official Hungarian names were Józsefvölgy and, from 1844, Szinnahámor, and it became the separate village of Zemplínske Hámre only in 1956.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s1",
+    "hu-s3",
+    "hu-s5"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c4",
+   "place": "josefsthal",
+   "when": "1880",
+   "topic": "population",
+   "text": "The 1880 Hungarian census, the year the eldest family member was born there, listed Józsefvölgy in the Szinna district as a village of 343 people in 48 houses, of whom 76 could read.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s4"
+   ],
+   "people": [
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "hu-c5",
+   "place": "josefsthal",
+   "when": "1809-1841",
+   "topic": "economy",
+   "text": "The settlement grew up around 1809 when the entrepreneur Joseph Rholl found iron ore in the Vihorlat foothills. He brought miners, smelters and charcoal burners from around Gelnica, Margecany and Rolova Huta in Spiš to work it, and in 1841 their foundry cast the iron Hercules that still stands in Snina.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s1",
+    "hu-s5",
+    "hu-s6"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c6",
+   "place": "josefsthal",
+   "when": "1868-1880",
+   "topic": "economy",
+   "text": "Undercut from the 1860s by cheaper rolled iron, the works ran one furnace for only 8 weeks in 1868 and closed in the market crisis that began in 1873. In 1880 the mining office revoked the owners' mining rights.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s1",
+    "hu-s5",
+    "hu-s7"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c7",
+   "place": "josefsthal",
+   "when": "1873-1946",
+   "topic": "economy",
+   "text": "After the closure the men of Hámre lived by burning charcoal and felling timber, and women grew only potatoes and beans. The villagers had to buy most of their food, and Hámre charcoal burners were known in mountain villages from Svidník to the Uh river.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s1",
+    "hu-s7"
+   ],
+   "people": [
+    "pI202801327501",
+    "pI202801327526",
+    "pI202801327544"
+   ]
+  },
+  {
+   "id": "hu-c8",
+   "place": "josefsthal",
+   "when": "1877-1903",
+   "topic": "migration",
+   "text": "Emigration from Hámre, first of all to the United States, began after the factory closed: the population fell from 417 in 1877 to 323 in 1898-1903, even though 20-22 children were born each year.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s1",
+    "hu-s2"
+   ],
+   "people": [
+    "pI202801327501",
+    "pI202801327526"
+   ]
+  },
+  {
+   "id": "hu-c9",
+   "place": "josefsthal",
+   "when": "1857-1901",
+   "topic": "religion",
+   "text": "Descended from Catholic workers from Spiš and Gemer, Hámre was and is a Roman Catholic island (91% in 2011) among the Greek Catholic Rusyn villages around Snina. It got its first school on 27 February 1857 but a chapel only in 1901, so baptisms were recorded in the parish of Snina.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s3",
+    "hu-s5",
+    "hu-s2"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c10",
+   "place": "josefsthal",
+   "when": "1907",
+   "topic": "admin",
+   "text": "The only other 'Joseph valley' in the county is weaker: Juskova Voľa near Vranov, a Greek Catholic Slovak village of 268 people in 1910. It was officially renamed Józsefvölgy only in 1907, under the Magyarization of place names, and a child born there in 1880 would have known it as Juszkóvolya.",
+   "confidence": "speculative",
+   "sources": [
+    "hu-s8",
+    "hu-s9"
+   ],
+   "people": [
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "hu-c11",
+   "place": "josefsthal",
+   "when": "1880",
+   "topic": "admin",
+   "text": "Other readings fit worse. Józseffalva, a German Catholic colony absorbed into Sárospatak in 1912, is a '-falva/-dorf' name and stayed in Hungary after 1920. The Josefsthals of Bohemia (e.g. Josefův Důl) were in Austria, not Hungary. Tó-, Tolcs- or Tót- names such as Tolcsva cannot account for the '-stal' ending.",
+   "confidence": "speculative",
+   "sources": [
+    "hu-s34"
+   ],
+   "people": [
+    "pI202801327501",
+    "pI202801327526"
+   ]
+  },
+  {
+   "id": "hu-c12",
+   "place": "josefsthal",
+   "when": "1910",
+   "topic": "population",
+   "text": "Zemplén County had 343,194 inhabitants in 1910: by mother tongue 56.5% Hungarian, 27.1% Slovak, 11.4% Rusyn and 2.8% German; by religion 38.6% Roman Catholic, 30.0% Greek Catholic, 19.7% Reformed and 9.6% Jewish.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s10",
+    "hu-s11"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c13",
+   "place": "josefsthal",
+   "when": "1903",
+   "topic": "economy",
+   "text": "The county monograph of 1903-1905 noted that in the Snina district smallholders farmed with no rotation at all and that most estate land was forest. By 1918-1919, 51% of the district's farmland and forest belonged to large estates.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c14",
+   "place": "josefsthal",
+   "when": "1872-1873",
+   "topic": "disaster",
+   "text": "In the cholera epidemic of 1872-1873, which began in Hungary's north-east, Zemplén had more deaths than any other county: about 13,800 (13,766 or 13,896 by different counts), some 5% of its people. In 1873 the Sztropkó, Varannó and Homonna districts also went hungry when the potatoes rotted.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s13",
+    "hu-s14"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c15",
+   "place": "josefsthal",
+   "when": "1873",
+   "topic": "disaster",
+   "text": "Contemporaries called 1873 'the year of the three Ks': krach (the stock-market crash), kolera (cholera) and kiállítás (the Vienna World Exhibition). The crash was the same crisis in which the Josefsthal ironworks closed.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s14",
+    "hu-s1"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c16",
+   "place": "josefsthal",
+   "when": "1875-1897",
+   "topic": "disaster",
+   "text": "Phylloxera, first found in Hungary in 1875, had destroyed 391,217 of the country's 666,820 cadastral holds of vineyard by 1897. Officials described emigration from the phylloxera-stricken wine districts of Zemplén (the Tokaj hills) as 'a real blessing'.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s15",
+    "hu-s12"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c17",
+   "place": "josefsthal",
+   "when": "1879-1901",
+   "topic": "migration",
+   "text": "Emigration from Zemplén to America began in 1879, with more than 8,000 leaving in the first four years. By the end of 1901, 42,328 people had gone and 14,395 had come back, and the Varannó, Homonna, Nagymihály and Gálszécs districts were hit hardest.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s12"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c18",
+   "place": "josefsthal",
+   "when": "1899-1913",
+   "topic": "migration",
+   "text": "In 1899-1913, 82,584 people emigrated from Zemplén, mainly to America, and 26,763 returned. Its net loss of 55,821 was the largest of Hungary's 63 counties.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s11"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c19",
+   "place": "josefsthal",
+   "when": "1900-1913",
+   "topic": "migration",
+   "text": "Of the emigrants from present-day Slovakia in 1900-1913, 219,930 came from the four north-eastern counties of Spiš, Šariš, Abov and Zemplín, against 148,144 from the other eleven counties. By 1914 about 500,000 Slovaks, nearly a quarter of the nation, lived in the United States.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s20",
+    "hu-s21"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c20",
+   "place": "josefsthal",
+   "when": "1900-03-09",
+   "topic": "war",
+   "text": "So many young men were in America that at the Sátoraljaújhely draft of 9-10 March 1900 only 162 of 280 conscripts appeared. At one call-up 33% of conscripts were missing in the Szinna (Snina) district and 59% in the Gálszécs district.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s12"
+   ],
+   "people": [
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "hu-c21",
+   "place": "josefsthal",
+   "when": "1900",
+   "topic": "economy",
+   "text": "Around 1900 a Slovak farmhand earned 20-40 cents a day at home against $1.35-2.36 in American steel yards and coal mines. Emigrating took about 300 crowns according to Thirring; Stolárik puts the trip at $80, which a Slovak worker usually paid off in four months.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s12",
+    "hu-s21"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c22",
+   "place": "josefsthal",
+   "when": "1879-1914",
+   "topic": "migration",
+   "text": "Many went back and forth: early on about three in four Slovak emigrants returned, later about three in ten, and in Zemplén's Homonna and Varannó districts over 40% returned by 1901. The returnees, called 'Americans' (Amerikáni), built brick houses with slate roofs and wore American suits ('áncuk') to church.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s20",
+    "hu-s12"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c23",
+   "place": "josefsthal",
+   "when": "1904",
+   "topic": "migration",
+   "text": "Until 1904 most emigrants from Hungary sailed from Bremen or Hamburg, reached by rail across Germany. Thirring wrote in 1904 that some returning emigrants without money walked home from the German port.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s12"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c24",
+   "place": "josefsthal",
+   "when": "1904-04-20",
+   "topic": "law",
+   "text": "Hungary's emigration law (Act IV of 1903), in force from 20 April 1904, required a passport for the country of destination and a licence for every carrier. Men liable for military service needed written permission, and the route via Fiume was made the fixed route for overseas emigration, with Cunard holding the concession.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s18",
+    "hu-s19",
+    "hu-s12"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c25",
+   "place": "josefsthal",
+   "when": "1903-11-10",
+   "topic": "migration",
+   "text": "Cunard's Fiume–New York service began when the Aurania left Fiume on 10 November 1903, followed by the new Carpathia on 18 December. A ship sailed every other Friday, the crossing took about 18 days, and steerage cost 180-200 crowns.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s16"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c26",
+   "place": "josefsthal",
+   "when": "1904-07-25",
+   "topic": "law",
+   "text": "The ten-year Cunard contract, laid before parliament on 25 July 1904, had Hungary guarantee Cunard 30,000 emigrants a year. Border police turned back emigrants heading for German ports, because Prime Minister Széll wanted the traffic that 'enriched the German ports' to go through Fiume.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s16",
+    "hu-s17"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c27",
+   "place": "josefsthal",
+   "when": "1880-1910",
+   "topic": "law",
+   "text": "Budapest never banned emigration, partly because non-Magyars left in large numbers. The Magyar share of Hungary's population rose from 46.6% (1880) to 54.5% (1910) while the Slovak share fell from 13.5% to 10.7%, and a second emigration act followed in 1909.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s17",
+    "hu-s26"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c28",
+   "place": "josefsthal",
+   "when": "1874-1907",
+   "topic": "culture",
+   "text": "In 1874-1875 the Slovak gymnasiums and the Matica slovenská were closed, and under Kálmán Tisza's long government Magyarization deepened. By 1907 the non-Magyar 48% of Hungary's population had only 19% of its elementary schools, and even village names were Magyarized (Juszkóvolya became Józsefvölgy in 1907).",
+   "confidence": "documented",
+   "sources": [
+    "hu-s21",
+    "hu-s8"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c29",
+   "place": "josefsthal",
+   "when": "1899-1910",
+   "topic": "migration",
+   "text": "Pennsylvania was the goal. Of 377,527 Slovaks entering the US in 1899-1910, 195,632 named Pennsylvania as their destination, and it was said that every village in 'Slovakland' had fifty families or more with a man in Pennsylvania's industries or in 'Spitzburg' (Pittsburgh).",
+   "confidence": "documented",
+   "sources": [
+    "hu-s21",
+    "hu-s12"
+   ],
+   "people": [
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "hu-c30",
+   "place": "josefsthal",
+   "when": "1904",
+   "topic": "economy",
+   "text": "Thirring reported in 1904 that around Pittsburgh the coke ovens were worked mostly by Slovaks from Hungary, who were taken for the cheapest labour at the mines and railways.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s12"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c31",
+   "place": "josefsthal",
+   "when": "1885-1890",
+   "topic": "culture",
+   "text": "Pittsburgh was the first capital of Slovak America: the first Slovak newspaper in the US, a Bulletin, appeared there in 1885, and on 15 February 1890 P. V. Rovnianek founded the National Slovak Society in Pittsburgh.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s21"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c32",
+   "place": "josefsthal",
+   "when": "1918-05-30",
+   "topic": "war",
+   "text": "On 30 May 1918, in Pittsburgh, 17 Slovaks and 12 Czechs of the American Slovak and Czech organisations signed with T. G. Masaryk the Pittsburgh Agreement for a common state with Slovak self-government. Czechoslovakia was established on 28 October 1918.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s22",
+    "hu-s21"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c33",
+   "place": "josefsthal",
+   "when": "1920-06-04",
+   "topic": "admin",
+   "text": "The Treaty of Trianon (4 June 1920) gave Czechoslovakia northern Zemplén, 373 villages with 209,763 people, including Snina and Hámre. Hungary kept only 1,775 km² (28.3%), with the larger part of the divided county seat, Sátoraljaújhely.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s11",
+    "hu-s10"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c34",
+   "place": "josefsthal",
+   "when": "1930",
+   "topic": "law",
+   "text": "This is why American records say 'Czechoslovakia': the 1930 US census told enumerators to give, for a birthplace transferred after the war, the country it now belonged to (a Bohemian-born person was entered as born in Czechoslovakia).",
+   "confidence": "documented",
+   "sources": [
+    "hu-s23"
+   ],
+   "people": [
+    "pI202801327501",
+    "pI202801327526"
+   ]
+  },
+  {
+   "id": "hu-c35",
+   "place": "josefsthal",
+   "when": "1880-1912",
+   "topic": "family-context",
+   "text": "The family file gives 'Slovakia' as the birth and death place of the 1880 man's father, so the father apparently stayed home (or came back) while the son left for Pittsburgh by 1912. Sons going while the father kept the cottage and land was the usual pattern in north-east Hungary.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s20",
+    "hu-s12"
+   ],
+   "people": [
+    "pI202801327544",
+    "pI202801327501"
+   ]
+  },
+  {
+   "id": "hu-c36",
+   "place": "slavonia",
+   "when": "1868-09-24",
+   "topic": "admin",
+   "text": "When the woman was born around 1877, Slavonia was part of the Kingdom of Croatia-Slavonia, autonomous within the Hungarian crown under the Settlement (Nagodba) that the Croatian Sabor accepted on 24 September 1868. Finance and railways were shared with Hungary, and only 45% of the taxes collected in Croatia stayed there.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s31",
+    "hu-s27"
+   ],
+   "people": [
+    "pI202801328469"
+   ]
+  },
+  {
+   "id": "hu-c37",
+   "place": "slavonia",
+   "when": "1881-07-15",
+   "topic": "admin",
+   "text": "The Croatian-Slavonian Military Frontier, the strip along the Sava ruled by the army, was merged into civil Croatia-Slavonia on 15 July 1881.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s30"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c38",
+   "place": "slavonia",
+   "when": "1910",
+   "topic": "population",
+   "text": "Virovitica County, seat Osijek, which included the Našice and Đakovo districts, had 272,430 people in 1910: 50.4% Croatian, 17.1% Serbian, 15.0% German, 13.8% Hungarian and 1.4% Slovak by language. Croatia-Slavonia as a whole had 2,621,954 people (62.5% Croats, 24.6% Serbs).",
+   "confidence": "probable",
+   "sources": [
+    "hu-s29",
+    "hu-s30"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c39",
+   "place": "slavonia",
+   "when": "1834-1910",
+   "topic": "migration",
+   "text": "Slovaks settled in Slavonia in waves: Ilok from 1834, the Slatina and Orahovica area c.1835-1855, then Count Ladislav Pejačević's Našice estates. They reached Markovac in 1877 (from Kysuce), Josipovac Punitovački in 1881, Jurjevac in 1882 and Jelisavac in 1889 (80 families on 110 jutro), mostly by chain migration, travelling partly by river to the Drava–Danube confluence.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s28"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c40",
+   "place": "slavonia",
+   "when": "1877",
+   "topic": "family-context",
+   "text": "Because the family file places her in a Slovak branch, the woman born in Slavonia around 1877 may have been the child of Slovak settlers. Before 1877 Slovaks lived mainly around Ilok, Slatina and Orahovica and in a few older villages near Našice (Martin, Ledenik), and the big Našice colonies date from that very year.",
+   "confidence": "speculative",
+   "sources": [
+    "hu-s28"
+   ],
+   "people": [
+    "pI202801328469"
+   ]
+  },
+  {
+   "id": "hu-c41",
+   "place": "slavonia",
+   "when": "1870-1914",
+   "topic": "economy",
+   "text": "Slavonia's great oak forests were sold off by the big estates: the woods were full of sawmills and makers of staves for French barrels, the French Société d'Importation de Chêne became the main buyer of the Valpovo estate's timber, and later the Našice tannin factory took it. The profits went mostly to foreign firms, and local people earned only day wages.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s32"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c42",
+   "place": "slavonia",
+   "when": "1885-1895",
+   "topic": "economy",
+   "text": "In 1890, 84.6% of the people of civil Croatia-Slavonia lived from farming. The old joint households (zadruga) were breaking up (67,632 of 400,000 farmsteads in 1885), and the agrarian crisis from the 1870s to 1895 and doubled taxes squeezed the peasants.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s27"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c43",
+   "place": "slavonia",
+   "when": "1890-1905",
+   "topic": "disaster",
+   "text": "At the end of the 19th century phylloxera destroyed the vineyards of Srijem, including Ilok's 5,460 jutro, and farmers replanted them on resistant American rootstock over the following two to three decades.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s33"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c44",
+   "place": "slavonia",
+   "when": "1890-1907",
+   "topic": "migration",
+   "text": "Mass emigration from civil Croatia and Slavonia began in the 1890s, under Ban Khuen-Héderváry (1883-1903), and peaked in 1905-1907: 90,282 emigrants by one count, about 64,000 overseas by the official yearbook. Contemporaries blamed debt, tiny holdings and Magyarization through the railways and schools.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s27",
+    "hu-s25",
+    "hu-s24",
+    "hu-s26"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c45",
+   "place": "slavonia",
+   "when": "1901-1910",
+   "topic": "migration",
+   "text": "Slavonia itself sent comparatively few people overseas: in 1901-1910, Virovitica County sent 8,174, Požega 7,291 and Srijem 2,989 of the 122,649 overseas emigrants from Croatia-Slavonia. In 1909-1910 more people moved into Virovitica County (Hungarians, Germans, workers for Osijek's industry) than left it.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s26",
+    "hu-s25"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c46",
+   "place": "slavonia",
+   "when": "1900-1909",
+   "topic": "migration",
+   "text": "Of the 270,215 people from Croatia-Slavonia who entered the US in 1900-1909, 114,305 (42.3%) went to Pennsylvania. In April 1906, of 1,913 who left Croatia-Slavonia for America, 1,011 sailed from Bremen and 403 from Rijeka (Fiume).",
+   "confidence": "documented",
+   "sources": [
+    "hu-s24"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c47",
+   "place": "slavonia",
+   "when": "1906-02-23",
+   "topic": "culture",
+   "text": "Slavonian newspapers printed warning letters from Pennsylvania. A nephew wrote from Pittsburgh on 23 February 1906 that he had to work every day, holy days too, and would come home after four or five months' pay before the work killed him. A friend wrote from Allegheny on 10 January 1908 to a man in Čepin that he had been nine weeks without work in the worst crisis since 1893.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s24"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c48",
+   "place": "slavonia",
+   "when": "1903-1909",
+   "topic": "migration",
+   "text": "One of Cunard's regular ships on the Fiume–New York emigrant run was named Slavonia. She ran onto rocks off Flores in the Azores in June 1909, and her passengers were taken off by other ships before she was lost.",
+   "confidence": "documented",
+   "sources": [
+    "hu-s16"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c49",
+   "place": "slavonia",
+   "when": "1894",
+   "topic": "religion",
+   "text": "Croats in Pittsburgh founded St Nicholas in Allegheny City (now the North Side) in 1894, the first Croatian national parish in the United States.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s35"
+   ],
+   "people": []
+  },
+  {
+   "id": "hu-c50",
+   "place": "slavonia",
+   "when": "1918-10-29",
+   "topic": "war",
+   "text": "On 29 October 1918 the Croatian Sabor broke with Hungary and joined the State of Slovenes, Croats and Serbs, so Slavonia became part of the later Yugoslavia.",
+   "confidence": "probable",
+   "sources": [
+    "hu-s30"
+   ],
+   "people": []
+  }
+ ],
+ "world": [
+  {
+   "date": "1868-09-24",
+   "scope": "region",
+   "text": "The Croatian Sabor accepts the Croatian–Hungarian Settlement (Nagodba): Croatia-Slavonia becomes an autonomous land of the Hungarian crown.",
+   "sources": [
+    "hu-s31"
+   ]
+  },
+  {
+   "date": "1872-10-18",
+   "scope": "country",
+   "text": "A cholera epidemic begins that lasts a year and kills 181,672 people in Hungary; Zemplén suffers most.",
+   "sources": [
+    "hu-s13",
+    "hu-s14"
+   ]
+  },
+  {
+   "date": "1881-07-15",
+   "scope": "region",
+   "text": "The Croatian-Slavonian Military Frontier is merged into civil Croatia-Slavonia.",
+   "sources": [
+    "hu-s30"
+   ]
+  },
+  {
+   "date": "1890-02-15",
+   "scope": "region",
+   "text": "The National Slovak Society is founded in Pittsburgh.",
+   "sources": [
+    "hu-s21"
+   ]
+  },
+  {
+   "date": "1903-11-10",
+   "scope": "country",
+   "text": "Cunard's first emigrant sailing from Fiume to New York (the Aurania) opens Hungary's direct transatlantic line.",
+   "sources": [
+    "hu-s16"
+   ]
+  },
+  {
+   "date": "1904-04-20",
+   "scope": "country",
+   "text": "Hungary's emigration law (Act IV of 1903) comes into force; overseas emigrants are to sail from Fiume.",
+   "sources": [
+    "hu-s18"
+   ]
+  },
+  {
+   "date": "1914-10-26",
+   "scope": "country",
+   "text": "Hungary ends its contract with Cunard; the Fiume–New York line closes.",
+   "sources": [
+    "hu-s17"
+   ]
+  },
+  {
+   "date": "1918-05-30",
+   "scope": "world",
+   "text": "The Pittsburgh Agreement between American Slovaks and Czechs, signed with Masaryk, promises a common state with Slovak self-government.",
+   "sources": [
+    "hu-s22"
+   ]
+  },
+  {
+   "date": "1918-10-28",
+   "scope": "world",
+   "text": "Czechoslovakia is established.",
+   "sources": [
+    "hu-s22"
+   ]
+  },
+  {
+   "date": "1918-10-29",
+   "scope": "region",
+   "text": "The Croatian Sabor severs ties with Hungary and joins the State of Slovenes, Croats and Serbs.",
+   "sources": [
+    "hu-s30"
+   ]
+  },
+  {
+   "date": "1920-06-04",
+   "scope": "world",
+   "text": "The Treaty of Trianon divides Zemplén County: the north, with Snina, goes to Czechoslovakia.",
+   "sources": [
+    "hu-s10",
+    "hu-s11"
+   ]
+  }
+ ],
+ "sources": {
+  "hu-s1": {
+   "kind": "book",
+   "author": "Vladimír Slimák (English translation by Bill Tarkulich and Mark Sabol, 2002)",
+   "title": "Pod Sninským kameňom (Below Snina Rock)",
+   "where": "Snina, 1964; translation hosted by iabsi.com",
+   "year": "1964",
+   "url": "https://www.iabsi.com/gen/public/Documents/BELOW_SNINA_ROCK_English.pdf",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Translation pp. 2-4 (orig. pp. 9-12): Rholl from Rolova Huta; 1840 furnace; 1868 only 8 weeks' work; 'during a market crisis that began in the year 1873, the metal works in Joseph's Forge closed'; Sninske Hamre belonged to Snina until 1956; 'first mention of the settlement name was Jozefova Dolina (Joseph's Valley; German: Josefsthal; Magyar: Jozsef volgy)'; workers from Gelnica, Margecany, Rolova Huta; charcoal burning; 'began the Hamre emigration... first of all to the United States'; inhabitants 128 (1819), 417 (1877), 323 (1898-1903) despite 20-22 births a year. p. 6 (orig. p. 15, quoting the 1903-05 county monograph p. 172): free farming in the Snina district, most estate land forest. p. 7 (orig. p. 21): 51% of land and forests held by large estates, 1918-19."
+  },
+  "hu-s2": {
+   "kind": "web",
+   "author": "Wikipedia (de)",
+   "title": "Zemplínske Hámre",
+   "where": "de.wikipedia.org",
+   "year": "2026",
+   "url": "https://de.wikipedia.org/wiki/Josefhammer",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "'Ab 1809 hieß der Ort amtlich Josefsthal (slowakisch Jozefova dolina, ungarisch Józsefvölgy)'; workers from Göllnitz, Margarethen, Rhollhütte; population 1877: 417, 1903: 323, 1918: 128; decline of the works and emigration."
+  },
+  "hu-s3": {
+   "kind": "web",
+   "author": "Wikipedia (hu)",
+   "title": "Józsefhámor",
+   "where": "hu.wikipedia.org",
+   "year": "2026",
+   "url": "https://hu.wikipedia.org/wiki/J%C3%B3zsefh%C3%A1mor",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Founded as 'Rhollhuta' by Jozef Rholl in the Józsefvölgy c.1809; renamed Szinnahámor 1844; '1920 előtt Zemplén vármegye Szinnai járásához tartozott'; independent 1954, Slovak name 1956; 2011: 1,158 Roman Catholics of 1,272."
+  },
+  "hu-s4": {
+   "kind": "dataset",
+   "author": "Fórum Kisebbségkutató Intézet",
+   "title": "Szlovákiai Magyar Adatbank – Települések: Józsefvölgy [Jozefova Dolina]",
+   "where": "telepulesek.adatbank.sk (1880 census data)",
+   "year": "2026",
+   "url": "https://telepulesek.adatbank.sk/telepules/jozsefvolgy-jozefova-dolina/",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "1880 census: község, Zemplén county, Szinnai district, 343 inhabitants, 48 houses, 76 literate."
+  },
+  "hu-s5": {
+   "kind": "web",
+   "author": "Obec Zemplínske Hámre",
+   "title": "Časová os (village timeline)",
+   "where": "old.zemplinskehamre.sk",
+   "year": "2026",
+   "url": "https://old.zemplinskehamre.sk/casova_os.php",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "1809 settlement founded (after V. Latta); 1815 Jozef Rholl founds the ironworks in Jozefova dolina (Josefsthal); 1841 Hercules foundry; 'Dňa 27. februára 1857 sa otvára prvá škola'; 1880 'Banský úrad odoberá majiteľom oprávnenie na ťažbu'; 1956 'sa odčleňuje od Sniny'; up to 120 charcoal burners."
+  },
+  "hu-s6": {
+   "kind": "newspaper",
+   "author": "Marián Šimkulič",
+   "title": "Železiarske hámre v Jozefovej doline",
+   "where": "Slovenské národné noviny (snn.sk), 28 June 2016",
+   "year": "2016",
+   "url": "https://snn.sk/zeleziarske-hamre-v-jozefovej-doline/",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Settlement Jozefsthal founded by Jozef Rholl de Udvarnok; first mention 1809; ironworks from 1815; specialists from Gelnica; Hercules statue; products sold in Galicia and Sátoraljaújhely."
+  },
+  "hu-s7": {
+   "kind": "newspaper",
+   "author": "TASR",
+   "title": "Zemplínske Hámre preslávila železiarska výroba a pálenie uhlia",
+   "where": "teraz.sk, 8 March 2014",
+   "year": "2014",
+   "url": "https://www.teraz.sk/presovsky-kraj/zemplinske-hamre-historia-obec/76605-clanok.html",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "'V 60-tych rokoch 19. storočia prichádzali aj do týchto oblastí lacnejšie valcované výrobky'; charcoal burning and logging became the new income; Hámre charcoal burners known 'od Svidníka až po rieku Uh'."
+  },
+  "hu-s8": {
+   "kind": "dataset",
+   "author": "Vélemjáró",
+   "title": "Településtár: Józsefvölgy (Juskova Voľa) – name forms",
+   "where": "velemjaro.sk",
+   "year": "2026",
+   "url": "https://velemjaro.sk/telepulestar/jozsefvolgy",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Name forms: 1773 Juszko-Volya ... 1888 Juszkóvolya; 1907 Józsefvölgy; 1920 Jusko Voľa; 1927 Juskova Voľa."
+  },
+  "hu-s9": {
+   "kind": "web",
+   "author": "Wikipedia (hu)",
+   "title": "Józsefvölgy (Juskova Voľa)",
+   "where": "hu.wikipedia.org",
+   "year": "2026",
+   "url": "https://hu.wikipedia.org/wiki/J%C3%B3zsefv%C3%B6lgy",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Varannó district of Zemplén until 1920; Borovszky: Slovak village, 46 houses, 231 Greek Catholic inhabitants; 1910: 268 inhabitants, mostly Slovak."
+  },
+  "hu-s10": {
+   "kind": "web",
+   "author": "Wikipedia (en)",
+   "title": "Zemplén County",
+   "where": "en.wikipedia.org (census tables citing the 1900 and 1910 Hungarian censuses)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Zempl%C3%A9n_County",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "1910: 343,194; Hungarian 193,794 (56.47%), Slovak 92,943 (27.08%), Ruthenian 39,033 (11.37%), German 9,749 (2.84%); RC 38.58%, Greek Catholic 30.05%, Calvinist 19.68%, Jewish 9.63%; Trianon 4 June 1920 gave the north to Czechoslovakia; districts incl. Szinna (Snina)."
+  },
+  "hu-s11": {
+   "kind": "book",
+   "author": "Diós István (ed.)",
+   "title": "Magyar Katolikus Lexikon, 'Zemplén vármegye'",
+   "where": "Szent István Társulat, Budapest, 1993-2013 (lexikon.katolikus.hu)",
+   "year": "2013",
+   "url": "https://lexikon.katolikus.hu/Z/Zempl%C3%A9n%20v%C3%A1rmegye.html",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "'1899–1913: kivándorolt (főként Amerikába), 82.584 fő ..., visszatért 26.763 fő'; 'az 55.821 fős népvesztesége a 63 vm. között a legnagyobb'; 1910 mother tongue and religion figures; Trianon: '373 községgel ... össz. 209.763 lakossal Csehszl-nak juttatta'; 'A meghagyott 1775 km² (28,3 %), 1920: 136.159 lakossal'. The 'kivándorlás' entry adds 'Zemplén vm-ből (1914-ig kb. 90 ezer fő)'."
+  },
+  "hu-s12": {
+   "kind": "book",
+   "author": "Gusztáv Thirring",
+   "title": "A magyarországi kivándorlás és a külföldi magyarság",
+   "where": "Budapest: Kilián Frigyes utóda",
+   "year": "1904",
+   "url": "https://mtda.hu/books/thirring_gusztav_a_magyarorszagi_kivandorlas_Optimized.pdf",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 16: Slovaks from Hungary the cheapest labour, 'Pittsburg környékén a koksz-kemenczékben többnyire ők dolgoznak'; p. 80: 'A magyar kivándorlók túlnyomó része Brémában vagy Hamburgban száll hajóra'; p. 100: Zemplén 1879-1901, 14,395 of 42,328 returned, over 40% in Homonna and Varannó districts; pp. 107-109: emigration first in 1879, >8,000 in four years, 1879-1901: 42,328 left, net loss 27,933, worst districts Varannó, Homonna, Nagymihály, Gálszécs; 300 crowns needed to emigrate; returnees walking home from the German port; absent conscripts Gálszécs 59%, Nagymihály 58%, Sztropkó 52%, Homonna 47%, Szinna 33%; Sátoraljaújhely draft 9-10 March 1900: 162 of 280 appeared; p. 194: phylloxera districts of Zemplén, emigration 'valóságos jótétemény', remittances 600,000-3,000,000 crowns per county a year; pp. 202-203: 1881-1900 losses Zemplén 39,331; p. 339: of 290,470 Magyar, Slovak, Croat and Rusyn immigrants, 141,845 went to Pennsylvania (Slovaks 61,005). Preface: the 1903 Act IV."
+  },
+  "hu-s13": {
+   "kind": "book",
+   "author": "Gazda István (comp.)",
+   "title": "Magyar közegészségügyi kronológia 1867–1896 (A Magyar Tudománytörténeti Intézet Tudományos Közleményei 93)",
+   "where": "Magyar Tudománytörténeti és Egészségtudományi Intézet, Budapest (real.mtak.hu)",
+   "year": "2017",
+   "url": "https://real.mtak.hu/55785/1/kozeu_kronologia_1867_1896.pdf",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "PDF p. 11 (year 1872): 'Az 1872. okt. 18-tól egy éven át uralkodott kolerajárvány ... 431406 főnél okozott megbetegedést, s ebből 181672 fő hunyt el. A legtöbb halálozás Zemplénben (13766 fő)'; PDF p. 10: the first wave hit the north-eastern counties."
+  },
+  "hu-s14": {
+   "kind": "paper",
+   "author": "Éva Bodovics",
+   "title": "1873 – egy nehéz év a közigazgatás szemével",
+   "where": "Régiónk története III, Eger: Eszterházy Károly Egyetem, pp. 9–23",
+   "year": "2018",
+   "url": "http://publikacio.uni-eszterhazy.hu/7441/1/9_23_Bodovics.pdf",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 9: 'a „három K éve”: krach, kolera, kiállítás'; p. 10: first case in Zemplén at Szerencs on 5 November 1872 (MNL BAZML IV.2402.b 74/1873); p. 15: most deaths nationally in Zemplén, 13,896, 5% of the population; p. 18: famine reported by the Sztropkó, Varannó and Homonna district officials, potatoes rotted. Publication year assumed from the series."
+  },
+  "hu-s15": {
+   "kind": "book",
+   "author": "Ortutay Gyula (ed.)",
+   "title": "Magyar Néprajzi Lexikon, 'filoxéra'",
+   "where": "Akadémiai Kiadó, Budapest, 1977-1982 (mek.oszk.hu)",
+   "year": "1979",
+   "url": "https://mek.oszk.hu/02100/02115/html/2-316.html",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "'Mo.-on 1875-ben észlelték először Pancsován'; '1897-ig 666 820 kh szőlőből 391 217 kh pusztult el'; 'Közülük került ki az Amerikába kivándoroltak egy tekintélyes része is'."
+  },
+  "hu-s16": {
+   "kind": "paper",
+   "author": "Martin Boček",
+   "title": "Cunard Line and its operations within the Habsburg Monarchy",
+   "where": "Zgodovinski časopis 75 (2021), no. 3-4 (164)",
+   "year": "2021",
+   "url": "https://zgodovinskicasopis.si/zc/article/download/3952/4347",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 427: Hungarian talks with Cunard 1903, Gonda in Rijeka; p. 429: service began November 1903, ship every other Friday, about 18 days; Aurania left Trieste and Rijeka 10 Nov 1903; Carpathia left Rijeka 18 Dec 1903; p. 431: 'The ships Pannonia and Slavonia sailed the route most frequently', Slavonia wrecked off Flores, Azores, June 1909; p. 432: fares 180/200 crowns; Tisza laid the final 10-year agreement before parliament 25 July 1904; p. 433: border police forced emigrants to use Rijeka."
+  },
+  "hu-s17": {
+   "kind": "paper",
+   "author": "István Kornél Vida",
+   "title": "Death of a Nation? Debating the Great Transatlantic Emigration from Hungary, 1900-1914",
+   "where": "Hungarian Cultural Studies 7 (2014), pp. 127-",
+   "year": "2014",
+   "url": "https://ahea.pitt.edu/ojs/ahea/article/download/144/198",
+   "doi": "10.5195/ahea.2014.144",
+   "accessed": "2026-12-17",
+   "note": "p. 128: 1-1.5 million from Hungary; peak years 1905-1907; Magyars 46.6% (1880) to 54.5% (1910), Slovaks 13.5% to 10.7%; p. 129: laws of 1903 and 1909; Cunard contract, government guaranteeing 30,000 emigrants a year; Széll: emigrants 'who till now enriched the German ports' should go to Fiume; p. 140: contract terminated 26 October 1914."
+  },
+  "hu-s18": {
+   "kind": "archive",
+   "author": "Bellamy Storer, US Minister at Vienna, to Secretary of State John Hay, No. 134, 20 May 1904",
+   "title": "Papers Relating to the Foreign Relations of the United States, 1904, document 51 (enclosing Hungarian Interior Ministry order No. 40000/1904 of 13 April 1904)",
+   "where": "US Department of State, Office of the Historian, FRUS 1904, doc. 51",
+   "year": "1904",
+   "url": "https://history.state.gov/historicaldocuments/frus1904/d51",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Law IV of 1903 put 'into effect on the 20th April of this year'; passport for the country of destination; men liable to military service need permission; 'route via Fiume is laid down first of all'; Cunard temporary concession No. 112732/IIIa of 24 Nov 1903; carriers licensed by the minister of the interior."
+  },
+  "hu-s19": {
+   "kind": "archive",
+   "author": "Bellamy Storer to John Hay, No. 37, 18 May 1903",
+   "title": "FRUS 1904, document 47: proposed Hungarian emigration bill (Budapest, 5 Nov 1902, signed Koloman Széll) with explanatory report",
+   "where": "US Department of State, Office of the Historian, FRUS 1904, doc. 47",
+   "year": "1903",
+   "url": "https://history.state.gov/historicaldocuments/frus1904/d47",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Sec. 2(a) men subject to military service; Sec. 3 'Every emigrant must supply himself with a passport'; Sec. 7 carriers 'must have a license'; Secs. 14-18 agents (no clergymen or schoolteachers); report prefers embarkation 'from one of our native ports, especially from Fiume'."
+  },
+  "hu-s20": {
+   "kind": "paper",
+   "author": "Elena Jakešová",
+   "title": "The Impact of Emigrants and Reemigrants on Slovak Society (1880's - 1920's)",
+   "where": "Društvena istraživanja 7 (1998), no. 1-2 (33-34), pp. 27-42",
+   "year": "1998",
+   "url": "https://hrcak.srce.hr/file/32583",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 28: 219,930 emigrants from Spiš, Šariš, Abov and Zemplín versus 148,144 from the other eleven Slovak counties, 1900-1913; about 500,000 Slovaks in the USA by 1914, nearly a quarter of the nation; p. 29: early documents show 75% returning, later about 30%; returnees called 'Americans'; p. 30: houses of stone and brick, slate roofs, American 'áncuks'."
+  },
+  "hu-s21": {
+   "kind": "thesis",
+   "author": "M. Mark Stolárik",
+   "title": "The Role of American Slovaks in the Creation of Czecho-Slovakia, 1914-1918",
+   "where": "MA thesis, University of Ottawa",
+   "year": "1967",
+   "url": "https://ruor.uottawa.ca/bitstream/10393/21461/1/EC55523.PDF",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "pp. 8-9: Tisza closed the Slovak gymnasiums and the Slovak Academy (Matica); by 1907 the non-Magyar 48% had 19% of elementary schools; p. 10: farmhand 20-40 cents a day at home vs $1.35-2.36 in steel and mines; p. 11: over half a million Slovaks in the US in 1914 (1920 census 619,866); enumerators sometimes wrote Slovaks as 'Slavish' or 'Slavonian'; pp. 12-13: trip $80, repaid in four months; of 377,527 Slovaks entering 1899-1910, 195,632 headed for Pennsylvania, 'fifty families or more each with at least one representative in the industries of Pennsylvania, or in Spitzburg'; p. 18: Bulletin, the first Slovak newspaper, Pittsburgh 1885; National Slovak Society founded at Pittsburgh 15 February 1890."
+  },
+  "hu-s22": {
+   "kind": "book",
+   "author": "Encyclopaedia Beliana (Encyclopaedic Institute, Slovak Academy of Sciences)",
+   "title": "Pittsburgh Agreement (1918)",
+   "where": "en.beliana.sav.sk",
+   "year": "2024",
+   "url": "https://en.beliana.sav.sk/node/20493",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Signed 30 May 1918 in Pittsburgh by the Slovak League in America, the Czech National Association and the Union of Czech Catholics with T. G. Masaryk; 17 Slovaks and 12 Czechs; Czechoslovakia established 28 October 1918. Other sources give 31 May for the signing."
+  },
+  "hu-s23": {
+   "kind": "archive",
+   "author": "US Bureau of the Census (transcribed by IPUMS USA)",
+   "title": "Fifteenth Census of the United States, 1930: Instructions to Enumerators, paragraphs 167-168",
+   "where": "IPUMS USA, University of Minnesota",
+   "year": "1930",
+   "url": "https://usa.ipums.org/usa/voliii/inst1930.shtml",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "§167 lists Austria and Hungary as having lost territory to Czechoslovakia; §168: ask whether the birthplace is within the present area of the country, if not 'find out to what country it has been transferred'; Bohemia-born persons to be returned as born in 'Czechoslovakia'."
+  },
+  "hu-s24": {
+   "kind": "paper",
+   "author": "Ivan Balta",
+   "title": "Iseljavanje iz Slavonije u Ameriku od 1905. do 1910. godine",
+   "where": "Radovi Zavoda za povijesne znanosti HAZU u Zadru 45 (2003), pp. 393-417",
+   "year": "2003",
+   "url": "https://hrcak.srce.hr/file/18702",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 393: causes (small holdings, population growth, Magyarization through railways and schools, the 'Julian action'), destinations the mining districts of Pennsylvania and Ohio; p. 398, table 3: 270,215 immigrants from Croatia-Slavonia in the US 1900-1909, Pennsylvania 114,305 (42.3%); p. 403: April 1906, of 1,913 to America '403 prieko Rieke ... 1.011 Bremena'; letter 'Pittsburg, 23. februara 1906'; p. 408: letter from Allegheny, PA, 10 January 1908, nine weeks without work, crisis worst since 1893."
+  },
+  "hu-s25": {
+   "kind": "paper",
+   "author": "Ivan Balta",
+   "title": "Iseljavanje iz Slavonije pred Prvi svjetski rat",
+   "where": "Život i škola 13 (1/2005), pp. 34-49",
+   "year": "2005",
+   "url": "https://hrcak.srce.hr/file/39677",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 35: 'Kulminacija iseljavanja (90.282 iseljenika) iz Hrvatske i Slavonije bila je u razdoblju 1905-1907'; Magyarization through schools and railways; p. 38: 60,000-80,000 returned workers (Zagreb chamber of commerce); p. 41: 1909: 13,441 emigrants (11,384 to America), 1910: 16,104, 1911: 8,218; p. 43: Slavonian counties 1909-1911; more immigrants than emigrants in Virovitica County, owing to Osijek's industry."
+  },
+  "hu-s26": {
+   "kind": "paper",
+   "author": "Branimir Banović",
+   "title": "Emigracijska politika Austro-Ugarske i iseljavanje iz Hrvatske u razdoblju 1867-1914.",
+   "where": "Migracijske teme 3 (1987), no. 3-4, pp. 313-323",
+   "year": "1987",
+   "url": "https://hrcak.srce.hr/file/190056",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 319, table 1 (from the Statistički godišnjak Kraljevine Hrvatske i Slavonije): overseas emigration 1901-1910, Požega 7,291, Virovitica 8,174, Srijem 2,989, Croatia-Slavonia 122,649; p. 320: the Hungarian emigration law of 1909; emigration service in Zagreb set up by the Ban's order No. 8391 of 28 February 1909."
+  },
+  "hu-s27": {
+   "kind": "paper",
+   "author": "Ljubomir Antić",
+   "title": "The Economic Causes of Emigration from Croatia in the Period from the 1880's to the First World War",
+   "where": "Povijesni prilozi 14 (1995), pp. 291-300",
+   "year": "1995",
+   "url": "https://hrcak.srce.hr/file/157961",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 292: mass emigration from the Banate of Croatia and Slavonia began in the 1890s, under Ban Khuen-Héderváry (1883-1903); p. 293: of all taxes, '45 percent remained ... while 55 percent went for joint projects'; 1890: 84.64% in agriculture; Osijek 28,505 in 1910; p. 296: 1885, 67,632 joint households out of 400,000 farmsteads; p. 297: agrarian crisis from the 1870s to 1895, taxes up 'nominally one hundred percent'."
+  },
+  "hu-s28": {
+   "kind": "paper",
+   "author": "Filip Škiljan, Kristian Lewis, Sandra Kralj Vukšić",
+   "title": "Školstvo pripadnika nacionalnih manjina u Hrvatskoj – primjer Slovaka u Slavoniji",
+   "where": "Institut za hrvatski jezik / RENA project (rena.jezik.hr)",
+   "year": "2024",
+   "url": "https://rena.jezik.hr/wp-content/uploads/2024/12/Skiljan_Lewis_Kralj-Vuksic_Skolstvo-Slovaka-u-Slavoniji.pdf",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "pp. 145-146 (after Kučerova 2005 and others): Slovaks in Ilok 1834; Martin (near Našice) mid-18th c.; Ledenik 1810; Miljevci 1835; Zokov Gaj etc. c.1850-55; Ladislav Pejačević settled Slovaks on his estates; 'Iz Kysuca su se doselili Slovaci u Markovac (1877.)'; Jelisavac 1889 from Bistrica and Zborov, 110 jutro for 80 families; Josipovac 1881, Jurjevac 1882; Lipovljani 1883, mostly 1900-1910 from Prievidza; chain migration; by river to the Drava–Danube confluence."
+  },
+  "hu-s29": {
+   "kind": "web",
+   "author": "Wikipedia (en)",
+   "title": "Virovitica County (former)",
+   "where": "en.wikipedia.org (tables from the 1900 and 1910 censuses)",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Virovitica_County_(former)",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Seat Osijek; districts Donji Miholjac, Đakovo, Osijek, Našice, Slatina, Virovitica; 1910: 272,430: Croatian 50.4%, Serbian 17.1%, German 15.0%, Hungarian 13.8%, Slovak 3,691 (1.4%); Roman Catholic 77.5%."
+  },
+  "hu-s30": {
+   "kind": "web",
+   "author": "Wikipedia (en)",
+   "title": "Kingdom of Croatia-Slavonia",
+   "where": "en.wikipedia.org",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Croatia-Slavonia",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Military Frontier incorporated 15 July 1881 (infobox; the same date in a Zagreb study at repozitorij.hrstud.unizg.hr); 1910 census 2,621,954: Croats 62.5%, Serbs 24.6%, Germans 5.0%, Hungarians 4.1%; 29 October 1918 the Sabor proclaimed independence and entry into the State of Slovenes, Croats and Serbs."
+  },
+  "hu-s31": {
+   "kind": "web",
+   "author": "Wikipedia (en)",
+   "title": "Croatian–Hungarian Settlement",
+   "where": "en.wikipedia.org",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/Croatian%E2%80%93Hungarian_Settlement",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "The Sabor accepted the Nagodba on 24 September 1868; Hungarian Act XXX of 1868."
+  },
+  "hu-s32": {
+   "kind": "paper",
+   "author": "Mira Kolar-Dimitrijević",
+   "title": "Kratak osvrt na povijest šuma Hrvatske i Slavonije od 1850. godine do Prvoga svjetskog rata",
+   "where": "Ekonomska i ekohistorija 4 (2008), no. 4, pp. 71-93",
+   "year": "2008",
+   "url": "https://hrcak.srce.hr/file/77830",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 81: forests full of traders, sawmills 'i izrađivačima dužica za francuske bačve'; Valpovo (Prandau-Normann) estate timber sold to Lorenz Jäger, then S. H. Gutmann, then the French Société d'Importation de Chêne, later the Našice tannin factory and steam sawmill (Neuschloss); p. 92: oak in demand for railway sleepers and barrels; profits to foreigners, 'od eksploatacije šuma narod nije imao gotovo nikakve koristi, osim kroz nadnice'."
+  },
+  "hu-s33": {
+   "kind": "paper",
+   "author": "Zlata Živaković-Kerže",
+   "title": "Srijemska županija u drugoj polovici 19. i početkom 20. stoljeća (Osvrt na gospodarstvo i društveni život)",
+   "where": "Scrinia Slavonica 10 (2010), pp. 197-",
+   "year": "2010",
+   "url": "https://hrcak.srce.hr/file/115616",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "p. 201: Ilok vineyards 5,460 jutro; 'Krajem 19. stoljeća Srijem je zahvatila filoksera i uništila vinograde'; replanted with American varieties in the following two to three decades."
+  },
+  "hu-s34": {
+   "kind": "web",
+   "author": "Wikipedia (hu)",
+   "title": "Józseffalva (egyértelműsítő lap)",
+   "where": "hu.wikipedia.org",
+   "year": "2026",
+   "url": "https://hu.wikipedia.org/wiki/J%C3%B3zseffalva_(egy%C3%A9rtelm%C5%B1s%C3%ADt%C5%91_lap)",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Józseffalva, Zemplén: a separate village until 1912, then part of Sárospatak (Hungary); Fényes (1851): German Catholic village. Bohemian Josefsthal = Josefův Důl (GOV gov.genealogy.net object_291092)."
+  },
+  "hu-s35": {
+   "kind": "web",
+   "author": "Wikipedia (en)",
+   "title": "St. Nicholas Croatian Church (Pittsburgh, Pennsylvania)",
+   "where": "en.wikipedia.org",
+   "year": "2026",
+   "url": "https://en.wikipedia.org/wiki/St._Nicholas_Croatian_Church_(Pittsburgh,_Pennsylvania)",
+   "doi": "",
+   "accessed": "2026-12-17",
+   "note": "Founded 1894 in Allegheny City (North Side) as the first Croatian national parish in the US; the congregation split in 1900 (Millvale); the North Side church was demolished in 2013."
+  }
+ },
+ "open_questions": [
+  "Confirm Josefsthal = Zemplínske Hámre from a primary record. Look for the baptisms of 28 Jan 1880 and 12 Sep 1887 in the Roman Catholic registers of Snina (Szinna), which served Hámre/Józsefvölgy; they are held at the Štátny archív v Prešove and filmed by FamilySearch ('Slovakia Church and Synagogue Books, 1592-1935', browsable by parish without a name search). If they are absent, try the Greek Catholic parishes nearby and Juskova Voľa (Vranov).",
+  "The 1880 man's US naturalization papers (Declaration of Intention / Petition, Allegheny County courts or the US District Court in Pittsburgh, NARA Philadelphia) and his Ellis Island manifest (c.1900-1912) would give the village as written at the time (e.g. 'Szinna-Hámor', 'Józsefvölgy', 'Hamor') and the port and ship (Bremen, Hamburg or Fiume). These are name-based searches, to be run with the family's agreement.",
+  "Was the wife born in the same Josefsthal? Her Pittsburgh marriage record (probably a Slovak Catholic parish) or her own manifest should name her home parish.",
+  "Which village in Slavonia, and was the woman born c.1877 Slovak, Croatian or German? Her 1953 Pennsylvania death certificate, her naturalization file and her son's 1912 baptism register in Pittsburgh may name it. Croatian parish registers (Državni arhiv u Osijeku; Našice, Đakovo, Ilok, Slatina parishes) are on FamilySearch. Stolárik notes that US clerks sometimes wrote 'Slavonian' or 'Slavish' loosely for Slovaks, so the original document behind 'Slavonia' is worth seeing, even though the family confirms Slavonia.",
+  "The 1899-1913 Zemplén emigration figure (82,584 out, 26,763 back) comes from a reference work. The official source is Hungarian Statistical Publications, new series vol. 67 (A magyar szent korona országainak kivándorlása és visszavándorlása 1899-1913, Budapest 1918), on Hungaricana. Terebessy Sápos Aranka's study of central Zemplén's migration (Fórum Társadalomtudományi Szemle, 2001) could not be reached.",
+  "The date phylloxera reached Tokaj-Hegyalja (usually given as 1885) was not checked against a primary source. Robert Nemes, Austrian History Yearbook 52 (2021) 131-146, covers Tokaj, phylloxera and emigration but is paywalled.",
+  "No list of emigrants from Hámre was found. The village museum on the Hámorský náučný chodník and the Korzár article 'Zemplínske Hámre preslávili železné huty a pálenie uhlia' (paywalled) may hold local memories of who went to Pittsburgh."
+ ],
+ "images": [
+  [
+   "hercules_snina",
+   "File:Snina Herkules.jpg",
+   "CC0",
+   "Cast-iron Hercules fighting the Hydra, cast in 1841 in the Rholl foundry at Josefsthal (Zemplínske Hámre), standing at the Snina manor; photo 2022"
+  ],
+  [
+   "zemplen_map",
+   "File:Zemplen county map.jpg",
+   "Public domain",
+   "Map of Zemplén County in the Kingdom of Hungary before 1920 (c.1910, attributed to Gönczy Pál)"
+  ],
+  [
+   "zemplen_ethnic",
+   "File:Zemplén ethnic map.png",
+   "CC BY-SA 4.0",
+   "Ethnic map of Zemplén County from 1910 census data (Hungarians, Slovaks, Rusyns); modern map by Zello, 2016"
+  ],
+  [
+   "michalovce_1905",
+   "File:Nagymihály - Michalovce. Jewish shops, Synagogue.jpg",
+   "Public domain",
+   "Postcard of Nagymihály (Michalovce), a Zemplén district town, with Jewish shops and the synagogue, 1905"
+  ],
+  [
+   "fiume_quay",
+   "File:Kikötő, Baross Gábor rakpart, jobbra az Adria-palota. Fortepan 17708.jpg",
+   "Public domain (Fortepan, as tagged on Commons)",
+   "Fiume harbour, the Baross quay, with the palace of the Adria shipping company (Cunard's Hungarian partner) on the right, c.1900"
+  ],
+  [
+   "carpathia_1903",
+   "File:Carpathia személyszállító hajó a kikötőben. Fortepan 17709.jpg",
+   "Public domain (Fortepan, as tagged on Commons)",
+   "Cunard's Carpathia in port, 1903, the year she opened the Fiume–New York emigrant run (port not named; same Fortepan series as the Fiume harbour views)"
+  ],
+  [
+   "osijek_1904",
+   "File:Magyar Királyság, Eszék látképe, háttérben a Szent Péter és Pál székesegyház. Fortepan 86972.jpg",
+   "Public domain (Fortepan, as tagged on Commons)",
+   "Osijek (Eszék), seat of Virovitica County in Slavonia, with the cathedral of Sts Peter and Paul, 1904"
+  ]
+ ]
+}
